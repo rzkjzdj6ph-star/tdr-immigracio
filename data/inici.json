@@ -1,0 +1,42 @@
+{
+  "_nota": "Textos de la portada. Canvia el que vulguis entre cometes. Si una frase porta cometes a dins, escriu-les així: \\\"",
+
+  "titol": "L'impacte de la immigració a Catalunya",
+  "subtitol": "dades, percepció i discurs polític",
+  "lema": "Una manera més visual d'entrar al treball: mapes que pots tocar, xifres que pots comparar i veus que pots escoltar.",
+
+  "autor": "Biel Cañas Vila",
+  "tutor": "Enric Lorente",
+  "centre": "Col·legi La Presentació, Arenys de Mar",
+  "curs": "2n de Batxillerat · 2026-2027",
+  "data_presentacio": "21 de desembre de 2026",
+
+  "pregunta": "Quin impacte té la immigració a Catalunya?",
+  "resum": [
+    "Aquest treball de recerca analitza l'impacte de la immigració a Catalunya des d'una perspectiva demogràfica, econòmica i social: l'evolució de la població, el mercat laboral, els serveis públics, la seguretat i la convivència.",
+    "Es basa en dades estadístiques oficials (sobretot de l'Idescat i l'INE), en informes, en dues entrevistes i en una enquesta a 86 persones, i contrasta el que diuen les dades amb el que percep la població i amb el discurs polític."
+  ],
+  "hipotesi": "L'augment de la immigració a Catalunya, sobretot durant les últimes dècades, ha tingut un impacte significatiu i amb efectes visibles i mesurables, que es poden observar en la demografia, l'economia, la societat i la percepció de la seguretat i la convivència.",
+
+  "xifres_portada": [
+    {
+      "id": "naixement",
+      "pestanya": "Nascuts a l'estranger",
+      "percentatge": 25.1,
+      "persones": 2039015,
+      "text": "de cada 100 persones que viuen a Catalunya han nascut a l'estranger.",
+      "font": "Idescat, Cens de població i habitatges",
+      "any": "1 de gener de 2025"
+    },
+    {
+      "id": "nacionalitat",
+      "pestanya": "Nacionalitat estrangera",
+      "percentatge": 18.7,
+      "persones": 1522819,
+      "text": "de cada 100 tenen una nacionalitat que no és l'espanyola.",
+      "font": "Idescat, Cens de població i habitatges",
+      "any": "1 de gener de 2025"
+    }
+  ],
+  "poblacio_total": 8124126
+}

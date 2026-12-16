@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Comparador de dades · Immigració a Catalunya</title>
+  <meta name="description" content="Compara la població estrangera de Catalunya entre dos anys, dues comarques o dues nacionalitats.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="comparador">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">05 · Comparador</p>
+    <h1>Comparador de dades</h1>
+    <p class="entrada">Tria què vols comparar: dos anys, dues comarques o dues nacionalitats. Veuràs les xifres de cada opció, la diferència entre les dues i un gràfic amb l'evolució.</p>
+  </header>
+
+  <section class="contenidor cp-app">
+    <div class="commutador cp-modes" role="radiogroup" aria-label="Què vols comparar">
+      <button type="button" role="radio" aria-checked="true" data-mode="anys">Dos anys</button>
+      <button type="button" role="radio" aria-checked="false" data-mode="comarques">Dues comarques</button>
+      <button type="button" role="radio" aria-checked="false" data-mode="grups">Dues nacionalitats</button>
+    </div>
+
+    <form class="cp-controls" id="cp-controls" onsubmit="return false"></form>
+
+    <div aria-live="polite">
+      <p class="cp-resum" id="cp-resum"></p>
+      <div class="cp-targetes" id="cp-targetes"></div>
+    </div>
+
+    <figure class="xf-figura cp-figura">
+      <figcaption class="xf-subtitol" id="cp-titol-grafic"></figcaption>
+      <div class="xf-llegenda" id="cp-llegenda"></div>
+      <div class="xf-grafic" id="cp-grafic"></div>
+      <p class="xf-peu" id="cp-peu"></p>
+    </figure>
+  </section>
+
+  <section class="contenidor mapa-notes">
+    <details>
+      <summary>Com es calculen les diferències</summary>
+      <ul>
+        <li><strong>Diferència en persones:</strong> la xifra de B menys la d'A.</li>
+        <li><strong>Diferència en %:</strong> quant ha canviat B respecte d'A, en percentatge (B − A) / A × 100.</li>
+        <li><strong>Punts percentuals:</strong> quan es comparen dos percentatges (per exemple, del 10% al 15%), la diferència és de 5 punts, no d'un 5%.</li>
+        <li id="cp-nota-serie"></li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<div class="xf-tooltip" id="xf-tooltip" role="status" hidden></div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="js/comu.js"></script>
+<script src="js/comparador.js"></script>
+</body>
+</html>

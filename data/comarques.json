@@ -1,0 +1,7694 @@
+{
+ "descripcio": "Població total i població de nacionalitat estrangera a 1 de gener.",
+ "definicio": "Població estrangera = població total menys població de nacionalitat espanyola.",
+ "fonts": {
+  "2000-2020": "Idescat, a partir del Padró continu de l'INE",
+  "2021-2025": "Idescat, a partir del Cens de població anual de l'INE"
+ },
+ "avis_serie": "El 2021 canvia la font (del padró continu al cens anual). Les xifres d'aquell any no són exactament comparables amb les de l'any anterior.",
+ "url": "https://www.idescat.cat/dades/taules/",
+ "descarregat": "2026-12-15",
+ "darrer_any": 2025,
+ "nota_territori": "El Moianès existeix des del 2015 i el Lluçanès des del 2023 (dades des del 2024). Abans no hi ha dades pròpies, i les comarques de les quals es van separar (Bages, Osona, Vallès Oriental, Berguedà) van canviar de límits aquells anys.",
+ "nacionalitats_any": 2025,
+ "comarques": [
+  {
+   "codi": "01",
+   "nom": "Alt Camp",
+   "serie": {
+    "2000": {
+     "total": 35443,
+     "estrangers": 636,
+     "pct": 1.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 35777,
+     "estrangers": 896,
+     "pct": 2.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 36639,
+     "estrangers": 1424,
+     "pct": 3.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 37744,
+     "estrangers": 2086,
+     "pct": 5.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 38824,
+     "estrangers": 2577,
+     "pct": 6.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 40017,
+     "estrangers": 3341,
+     "pct": 8.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 41081,
+     "estrangers": 3719,
+     "pct": 9.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 42586,
+     "estrangers": 4509,
+     "pct": 10.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 44178,
+     "estrangers": 5592,
+     "pct": 12.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 45001,
+     "estrangers": 6263,
+     "pct": 13.92,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 45326,
+     "estrangers": 6485,
+     "pct": 14.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 45189,
+     "estrangers": 6201,
+     "pct": 13.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 45299,
+     "estrangers": 6199,
+     "pct": 13.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 44771,
+     "estrangers": 5781,
+     "pct": 12.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 44578,
+     "estrangers": 5387,
+     "pct": 12.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 44306,
+     "estrangers": 5125,
+     "pct": 11.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 44107,
+     "estrangers": 5023,
+     "pct": 11.39,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 43995,
+     "estrangers": 4968,
+     "pct": 11.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 44065,
+     "estrangers": 5117,
+     "pct": 11.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 44296,
+     "estrangers": 5465,
+     "pct": 12.34,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 44695,
+     "estrangers": 5848,
+     "pct": 13.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 45078,
+     "estrangers": 6016,
+     "pct": 13.35,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 45469,
+     "estrangers": 6006,
+     "pct": 13.21,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 46076,
+     "estrangers": 6450,
+     "pct": 14.0,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 46388,
+     "estrangers": 6599,
+     "pct": 14.23,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 47138,
+     "estrangers": 7046,
+     "pct": 14.95,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 2664
+    },
+    {
+     "pais": "Romania",
+     "persones": 804
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 636
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 348
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 201
+    }
+   ]
+  },
+  {
+   "codi": "02",
+   "nom": "Alt Empordà",
+   "serie": {
+    "2000": {
+     "total": 101028,
+     "estrangers": 8807,
+     "pct": 8.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 103631,
+     "estrangers": 10538,
+     "pct": 10.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 106840,
+     "estrangers": 13244,
+     "pct": 12.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 110743,
+     "estrangers": 16682,
+     "pct": 15.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 112439,
+     "estrangers": 17399,
+     "pct": 15.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 118950,
+     "estrangers": 22640,
+     "pct": 19.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 123983,
+     "estrangers": 26460,
+     "pct": 21.34,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 129158,
+     "estrangers": 30577,
+     "pct": 23.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 135413,
+     "estrangers": 35757,
+     "pct": 26.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 138501,
+     "estrangers": 38140,
+     "pct": 27.54,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 140262,
+     "estrangers": 39258,
+     "pct": 27.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 140428,
+     "estrangers": 38928,
+     "pct": 27.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 141517,
+     "estrangers": 39743,
+     "pct": 28.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 141351,
+     "estrangers": 39212,
+     "pct": 27.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 140214,
+     "estrangers": 37328,
+     "pct": 26.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 139838,
+     "estrangers": 35584,
+     "pct": 25.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 140118,
+     "estrangers": 34948,
+     "pct": 24.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 139705,
+     "estrangers": 33592,
+     "pct": 24.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 140569,
+     "estrangers": 33656,
+     "pct": 23.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 141339,
+     "estrangers": 34205,
+     "pct": 24.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 142624,
+     "estrangers": 35162,
+     "pct": 24.65,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 143397,
+     "estrangers": 35294,
+     "pct": 24.61,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 143950,
+     "estrangers": 35252,
+     "pct": 24.49,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 146766,
+     "estrangers": 37244,
+     "pct": 25.38,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 148732,
+     "estrangers": 38482,
+     "pct": 25.87,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 150044,
+     "estrangers": 38933,
+     "pct": 25.95,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 11679
+    },
+    {
+     "pais": "França",
+     "persones": 3555
+    },
+    {
+     "pais": "Romania",
+     "persones": 2574
+    },
+    {
+     "pais": "Hondures",
+     "persones": 2046
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1914
+    }
+   ]
+  },
+  {
+   "codi": "03",
+   "nom": "Alt Penedès",
+   "serie": {
+    "2000": {
+     "total": 77622,
+     "estrangers": 1962,
+     "pct": 2.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 79712,
+     "estrangers": 3057,
+     "pct": 3.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 82678,
+     "estrangers": 4311,
+     "pct": 5.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 86306,
+     "estrangers": 5937,
+     "pct": 6.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 89444,
+     "estrangers": 7188,
+     "pct": 8.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 93408,
+     "estrangers": 9132,
+     "pct": 9.78,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 96779,
+     "estrangers": 10736,
+     "pct": 11.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 98856,
+     "estrangers": 11122,
+     "pct": 11.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 101758,
+     "estrangers": 12167,
+     "pct": 11.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 104353,
+     "estrangers": 13411,
+     "pct": 12.85,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 104589,
+     "estrangers": 13011,
+     "pct": 12.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 105670,
+     "estrangers": 13140,
+     "pct": 12.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 106252,
+     "estrangers": 12939,
+     "pct": 12.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 106242,
+     "estrangers": 12437,
+     "pct": 11.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 106262,
+     "estrangers": 11741,
+     "pct": 11.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 106168,
+     "estrangers": 10882,
+     "pct": 10.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 106275,
+     "estrangers": 10699,
+     "pct": 10.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 106930,
+     "estrangers": 10738,
+     "pct": 10.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 108122,
+     "estrangers": 11304,
+     "pct": 10.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 108411,
+     "estrangers": 11669,
+     "pct": 10.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 109606,
+     "estrangers": 12337,
+     "pct": 11.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 110198,
+     "estrangers": 11993,
+     "pct": 10.88,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 110810,
+     "estrangers": 11866,
+     "pct": 10.71,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 112460,
+     "estrangers": 12790,
+     "pct": 11.37,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 114189,
+     "estrangers": 13473,
+     "pct": 11.8,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 116098,
+     "estrangers": 14599,
+     "pct": 12.57,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 5766
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1044
+    },
+    {
+     "pais": "Perú",
+     "persones": 873
+    },
+    {
+     "pais": "Romania",
+     "persones": 483
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 477
+    }
+   ]
+  },
+  {
+   "codi": "04",
+   "nom": "Alt Urgell",
+   "serie": {
+    "2000": {
+     "total": 19315,
+     "estrangers": 608,
+     "pct": 3.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 19466,
+     "estrangers": 749,
+     "pct": 3.85,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 19848,
+     "estrangers": 1025,
+     "pct": 5.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 20106,
+     "estrangers": 1310,
+     "pct": 6.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 20315,
+     "estrangers": 1579,
+     "pct": 7.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 20936,
+     "estrangers": 2101,
+     "pct": 10.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 21257,
+     "estrangers": 2485,
+     "pct": 11.69,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 21566,
+     "estrangers": 2777,
+     "pct": 12.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 21942,
+     "estrangers": 3226,
+     "pct": 14.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 22037,
+     "estrangers": 3364,
+     "pct": 15.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 22005,
+     "estrangers": 3346,
+     "pct": 15.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 22008,
+     "estrangers": 3329,
+     "pct": 15.13,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 21386,
+     "estrangers": 2839,
+     "pct": 13.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 21128,
+     "estrangers": 2666,
+     "pct": 12.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 20878,
+     "estrangers": 2356,
+     "pct": 11.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 20695,
+     "estrangers": 2307,
+     "pct": 11.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 20548,
+     "estrangers": 2293,
+     "pct": 11.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 20296,
+     "estrangers": 2211,
+     "pct": 10.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 20224,
+     "estrangers": 2266,
+     "pct": 11.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 20177,
+     "estrangers": 2355,
+     "pct": 11.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 20231,
+     "estrangers": 2539,
+     "pct": 12.55,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 20444,
+     "estrangers": 2656,
+     "pct": 12.99,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 20458,
+     "estrangers": 2675,
+     "pct": 13.08,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 20762,
+     "estrangers": 2947,
+     "pct": 14.19,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 21128,
+     "estrangers": 3277,
+     "pct": 15.51,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 21477,
+     "estrangers": 3630,
+     "pct": 16.9,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Colòmbia",
+     "persones": 669
+    },
+    {
+     "pais": "Portugal",
+     "persones": 432
+    },
+    {
+     "pais": "Marroc",
+     "persones": 348
+    },
+    {
+     "pais": "Perú",
+     "persones": 255
+    },
+    {
+     "pais": "Andorra",
+     "persones": 192
+    }
+   ]
+  },
+  {
+   "codi": "05",
+   "nom": "Alta Ribagorça",
+   "serie": {
+    "2000": {
+     "total": 3612,
+     "estrangers": 41,
+     "pct": 1.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 3617,
+     "estrangers": 64,
+     "pct": 1.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 3655,
+     "estrangers": 116,
+     "pct": 3.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 3687,
+     "estrangers": 193,
+     "pct": 5.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 3796,
+     "estrangers": 288,
+     "pct": 7.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 4004,
+     "estrangers": 450,
+     "pct": 11.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 4074,
+     "estrangers": 511,
+     "pct": 12.54,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 4123,
+     "estrangers": 582,
+     "pct": 14.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 4332,
+     "estrangers": 759,
+     "pct": 17.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 4375,
+     "estrangers": 782,
+     "pct": 17.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 4278,
+     "estrangers": 735,
+     "pct": 17.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 4284,
+     "estrangers": 738,
+     "pct": 17.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 4235,
+     "estrangers": 695,
+     "pct": 16.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 4097,
+     "estrangers": 642,
+     "pct": 15.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 3873,
+     "estrangers": 456,
+     "pct": 11.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 3884,
+     "estrangers": 437,
+     "pct": 11.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 3867,
+     "estrangers": 430,
+     "pct": 11.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 3827,
+     "estrangers": 428,
+     "pct": 11.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 3774,
+     "estrangers": 410,
+     "pct": 10.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 3802,
+     "estrangers": 437,
+     "pct": 11.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 3825,
+     "estrangers": 468,
+     "pct": 12.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 3960,
+     "estrangers": 505,
+     "pct": 12.75,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 3989,
+     "estrangers": 516,
+     "pct": 12.94,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 4019,
+     "estrangers": 561,
+     "pct": 13.96,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 4040,
+     "estrangers": 569,
+     "pct": 14.08,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 4051,
+     "estrangers": 580,
+     "pct": 14.32,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 120
+    },
+    {
+     "pais": "Romania",
+     "persones": 105
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 54
+    },
+    {
+     "pais": "Hondures",
+     "persones": 36
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 33
+    }
+   ]
+  },
+  {
+   "codi": "06",
+   "nom": "Anoia",
+   "serie": {
+    "2000": {
+     "total": 89876,
+     "estrangers": 1085,
+     "pct": 1.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 92263,
+     "estrangers": 1781,
+     "pct": 1.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 95103,
+     "estrangers": 2825,
+     "pct": 2.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 98581,
+     "estrangers": 4493,
+     "pct": 4.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 101748,
+     "estrangers": 5755,
+     "pct": 5.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 105376,
+     "estrangers": 7180,
+     "pct": 6.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 109198,
+     "estrangers": 8662,
+     "pct": 7.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 111655,
+     "estrangers": 9325,
+     "pct": 8.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 114810,
+     "estrangers": 10812,
+     "pct": 9.42,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 117114,
+     "estrangers": 11878,
+     "pct": 10.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 118057,
+     "estrangers": 11939,
+     "pct": 10.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 118509,
+     "estrangers": 11522,
+     "pct": 9.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 118817,
+     "estrangers": 11332,
+     "pct": 9.54,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 118467,
+     "estrangers": 10623,
+     "pct": 8.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 117842,
+     "estrangers": 9902,
+     "pct": 8.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 117444,
+     "estrangers": 9201,
+     "pct": 7.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 117504,
+     "estrangers": 8982,
+     "pct": 7.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 118277,
+     "estrangers": 9039,
+     "pct": 7.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 119089,
+     "estrangers": 9284,
+     "pct": 7.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 120738,
+     "estrangers": 10073,
+     "pct": 8.34,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 123024,
+     "estrangers": 11445,
+     "pct": 9.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 124130,
+     "estrangers": 11837,
+     "pct": 9.54,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 125073,
+     "estrangers": 11865,
+     "pct": 9.49,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 126752,
+     "estrangers": 12844,
+     "pct": 10.13,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 128432,
+     "estrangers": 13749,
+     "pct": 10.71,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 129956,
+     "estrangers": 14582,
+     "pct": 11.22,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 5808
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1074
+    },
+    {
+     "pais": "Romania",
+     "persones": 1029
+    },
+    {
+     "pais": "Perú",
+     "persones": 492
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 483
+    }
+   ]
+  },
+  {
+   "codi": "39",
+   "nom": "Aran",
+   "serie": {
+    "2000": {
+     "total": 7779,
+     "estrangers": 273,
+     "pct": 3.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 7938,
+     "estrangers": 257,
+     "pct": 3.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 8087,
+     "estrangers": 397,
+     "pct": 4.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 8373,
+     "estrangers": 633,
+     "pct": 7.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 8832,
+     "estrangers": 874,
+     "pct": 9.9,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 9219,
+     "estrangers": 1238,
+     "pct": 13.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 9554,
+     "estrangers": 1577,
+     "pct": 16.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 9815,
+     "estrangers": 1842,
+     "pct": 18.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 10194,
+     "estrangers": 2221,
+     "pct": 21.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 10295,
+     "estrangers": 2371,
+     "pct": 23.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 10206,
+     "estrangers": 2249,
+     "pct": 22.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 10192,
+     "estrangers": 2141,
+     "pct": 21.01,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 10056,
+     "estrangers": 2011,
+     "pct": 20.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 10090,
+     "estrangers": 1981,
+     "pct": 19.63,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 9993,
+     "estrangers": 1675,
+     "pct": 16.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 9926,
+     "estrangers": 1556,
+     "pct": 15.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 9930,
+     "estrangers": 1572,
+     "pct": 15.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 9985,
+     "estrangers": 1498,
+     "pct": 15.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 9983,
+     "estrangers": 1504,
+     "pct": 15.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 10093,
+     "estrangers": 1614,
+     "pct": 15.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 10175,
+     "estrangers": 1694,
+     "pct": 16.65,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 10361,
+     "estrangers": 1724,
+     "pct": 16.64,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 10243,
+     "estrangers": 1673,
+     "pct": 16.33,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 10496,
+     "estrangers": 1865,
+     "pct": 17.77,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 10545,
+     "estrangers": 2014,
+     "pct": 19.1,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 10651,
+     "estrangers": 2163,
+     "pct": 20.31,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 519
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 399
+    },
+    {
+     "pais": "Marroc",
+     "persones": 180
+    },
+    {
+     "pais": "Veneçuela",
+     "persones": 180
+    },
+    {
+     "pais": "Algèria",
+     "persones": 150
+    }
+   ]
+  },
+  {
+   "codi": "07",
+   "nom": "Bages",
+   "serie": {
+    "2000": {
+     "total": 153776,
+     "estrangers": 1948,
+     "pct": 1.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 155118,
+     "estrangers": 3071,
+     "pct": 1.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 157870,
+     "estrangers": 5219,
+     "pct": 3.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 161561,
+     "estrangers": 7706,
+     "pct": 4.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 165123,
+     "estrangers": 9670,
+     "pct": 5.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 169114,
+     "estrangers": 12244,
+     "pct": 7.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 173236,
+     "estrangers": 14379,
+     "pct": 8.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 176846,
+     "estrangers": 16431,
+     "pct": 9.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 181346,
+     "estrangers": 19660,
+     "pct": 10.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 184642,
+     "estrangers": 22021,
+     "pct": 11.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 185117,
+     "estrangers": 22011,
+     "pct": 11.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 185865,
+     "estrangers": 22262,
+     "pct": 11.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 186084,
+     "estrangers": 22465,
+     "pct": 12.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 185718,
+     "estrangers": 21965,
+     "pct": 11.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 184403,
+     "estrangers": 20067,
+     "pct": 10.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 174604,
+     "estrangers": 17901,
+     "pct": 10.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 174381,
+     "estrangers": 17490,
+     "pct": 10.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 175095,
+     "estrangers": 17798,
+     "pct": 10.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 176485,
+     "estrangers": 18775,
+     "pct": 10.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 178885,
+     "estrangers": 20817,
+     "pct": 11.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 180575,
+     "estrangers": 22743,
+     "pct": 12.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 180687,
+     "estrangers": 22987,
+     "pct": 12.72,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 180449,
+     "estrangers": 22539,
+     "pct": 12.49,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 183265,
+     "estrangers": 24611,
+     "pct": 13.43,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 185352,
+     "estrangers": 26055,
+     "pct": 14.06,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 187620,
+     "estrangers": 28113,
+     "pct": 14.98,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 10416
+    },
+    {
+     "pais": "Romania",
+     "persones": 2178
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1629
+    },
+    {
+     "pais": "Hondures",
+     "persones": 1581
+    },
+    {
+     "pais": "Veneçuela",
+     "persones": 1353
+    }
+   ]
+  },
+  {
+   "codi": "08",
+   "nom": "Baix Camp",
+   "serie": {
+    "2000": {
+     "total": 143462,
+     "estrangers": 4429,
+     "pct": 3.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 146522,
+     "estrangers": 6257,
+     "pct": 4.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 150762,
+     "estrangers": 8952,
+     "pct": 5.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 156312,
+     "estrangers": 12623,
+     "pct": 8.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 161090,
+     "estrangers": 15707,
+     "pct": 9.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 167889,
+     "estrangers": 20749,
+     "pct": 12.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 173539,
+     "estrangers": 24418,
+     "pct": 14.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 180196,
+     "estrangers": 29327,
+     "pct": 16.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 187403,
+     "estrangers": 34913,
+     "pct": 18.63,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 189226,
+     "estrangers": 35921,
+     "pct": 18.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 190440,
+     "estrangers": 36317,
+     "pct": 19.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 191947,
+     "estrangers": 36388,
+     "pct": 18.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 193535,
+     "estrangers": 36673,
+     "pct": 18.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 193455,
+     "estrangers": 36091,
+     "pct": 18.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 190249,
+     "estrangers": 32275,
+     "pct": 16.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 188026,
+     "estrangers": 29838,
+     "pct": 15.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 188358,
+     "estrangers": 29360,
+     "pct": 15.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 187471,
+     "estrangers": 28129,
+     "pct": 15.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 188841,
+     "estrangers": 29128,
+     "pct": 15.42,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 190973,
+     "estrangers": 30487,
+     "pct": 15.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 194127,
+     "estrangers": 32536,
+     "pct": 16.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 195096,
+     "estrangers": 32504,
+     "pct": 16.66,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 197690,
+     "estrangers": 33341,
+     "pct": 16.87,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 201647,
+     "estrangers": 36075,
+     "pct": 17.89,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 204458,
+     "estrangers": 37180,
+     "pct": 18.18,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 207529,
+     "estrangers": 38949,
+     "pct": 18.77,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 11757
+    },
+    {
+     "pais": "Romania",
+     "persones": 4191
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 3381
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 1467
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 1347
+    }
+   ]
+  },
+  {
+   "codi": "09",
+   "nom": "Baix Ebre",
+   "serie": {
+    "2000": {
+     "total": 66274,
+     "estrangers": 1418,
+     "pct": 2.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 67031,
+     "estrangers": 2260,
+     "pct": 3.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 68227,
+     "estrangers": 3642,
+     "pct": 5.34,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 70373,
+     "estrangers": 5823,
+     "pct": 8.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 71708,
+     "estrangers": 7216,
+     "pct": 10.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 74962,
+     "estrangers": 10165,
+     "pct": 13.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 76368,
+     "estrangers": 11396,
+     "pct": 14.92,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 78590,
+     "estrangers": 13363,
+     "pct": 17.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 81304,
+     "estrangers": 16081,
+     "pct": 19.78,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 81724,
+     "estrangers": 16490,
+     "pct": 20.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 82222,
+     "estrangers": 16621,
+     "pct": 20.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 82634,
+     "estrangers": 16928,
+     "pct": 20.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 83125,
+     "estrangers": 17583,
+     "pct": 21.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 81514,
+     "estrangers": 16132,
+     "pct": 19.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 80637,
+     "estrangers": 14824,
+     "pct": 18.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 79748,
+     "estrangers": 13933,
+     "pct": 17.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 78977,
+     "estrangers": 13296,
+     "pct": 16.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 78180,
+     "estrangers": 12589,
+     "pct": 16.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 77868,
+     "estrangers": 12687,
+     "pct": 16.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 77596,
+     "estrangers": 12773,
+     "pct": 16.46,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 78011,
+     "estrangers": 13328,
+     "pct": 17.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 78967,
+     "estrangers": 13745,
+     "pct": 17.41,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 79945,
+     "estrangers": 14392,
+     "pct": 18.0,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 81334,
+     "estrangers": 15556,
+     "pct": 19.13,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 82399,
+     "estrangers": 16475,
+     "pct": 19.99,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 84077,
+     "estrangers": 17752,
+     "pct": 21.11,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 5319
+    },
+    {
+     "pais": "Romania",
+     "persones": 2280
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 1551
+    },
+    {
+     "pais": "Regne Unit",
+     "persones": 774
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 648
+    }
+   ]
+  },
+  {
+   "codi": "10",
+   "nom": "Baix Empordà",
+   "serie": {
+    "2000": {
+     "total": 103091,
+     "estrangers": 7617,
+     "pct": 7.39,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 105726,
+     "estrangers": 9472,
+     "pct": 8.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 108910,
+     "estrangers": 11995,
+     "pct": 11.01,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 112553,
+     "estrangers": 14793,
+     "pct": 13.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 115566,
+     "estrangers": 16564,
+     "pct": 14.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 120302,
+     "estrangers": 20225,
+     "pct": 16.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 124055,
+     "estrangers": 22840,
+     "pct": 18.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 126450,
+     "estrangers": 24418,
+     "pct": 19.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 130738,
+     "estrangers": 27946,
+     "pct": 21.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 132973,
+     "estrangers": 29644,
+     "pct": 22.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 133221,
+     "estrangers": 29428,
+     "pct": 22.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 133116,
+     "estrangers": 28733,
+     "pct": 21.58,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 133754,
+     "estrangers": 28970,
+     "pct": 21.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 133787,
+     "estrangers": 28567,
+     "pct": 21.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 132886,
+     "estrangers": 26315,
+     "pct": 19.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 132355,
+     "estrangers": 25331,
+     "pct": 19.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 132598,
+     "estrangers": 25332,
+     "pct": 19.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 132906,
+     "estrangers": 25046,
+     "pct": 18.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 133461,
+     "estrangers": 25679,
+     "pct": 19.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 134359,
+     "estrangers": 26350,
+     "pct": 19.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 135805,
+     "estrangers": 27437,
+     "pct": 20.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 137033,
+     "estrangers": 26954,
+     "pct": 19.67,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 138195,
+     "estrangers": 27427,
+     "pct": 19.85,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 141329,
+     "estrangers": 30066,
+     "pct": 21.27,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 143443,
+     "estrangers": 31277,
+     "pct": 21.8,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 144818,
+     "estrangers": 32298,
+     "pct": 22.3,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 10002
+    },
+    {
+     "pais": "Romania",
+     "persones": 2166
+    },
+    {
+     "pais": "Hondures",
+     "persones": 2145
+    },
+    {
+     "pais": "Rússia",
+     "persones": 2049
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 1815
+    }
+   ]
+  },
+  {
+   "codi": "11",
+   "nom": "Baix Llobregat",
+   "serie": {
+    "2000": {
+     "total": 678724,
+     "estrangers": 16501,
+     "pct": 2.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 692260,
+     "estrangers": 22768,
+     "pct": 3.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 710612,
+     "estrangers": 33166,
+     "pct": 4.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 730111,
+     "estrangers": 45786,
+     "pct": 6.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 741024,
+     "estrangers": 53151,
+     "pct": 7.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 757814,
+     "estrangers": 64897,
+     "pct": 8.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 767967,
+     "estrangers": 72851,
+     "pct": 9.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 771516,
+     "estrangers": 76634,
+     "pct": 9.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 781749,
+     "estrangers": 85336,
+     "pct": 10.92,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 793655,
+     "estrangers": 94236,
+     "pct": 11.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 798468,
+     "estrangers": 95471,
+     "pct": 11.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 803705,
+     "estrangers": 93708,
+     "pct": 11.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 806799,
+     "estrangers": 92017,
+     "pct": 11.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 808644,
+     "estrangers": 89353,
+     "pct": 11.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 806249,
+     "estrangers": 81139,
+     "pct": 10.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 806651,
+     "estrangers": 74844,
+     "pct": 9.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 809883,
+     "estrangers": 74320,
+     "pct": 9.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 813996,
+     "estrangers": 74874,
+     "pct": 9.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 819168,
+     "estrangers": 78717,
+     "pct": 9.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 825963,
+     "estrangers": 84681,
+     "pct": 10.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 834653,
+     "estrangers": 91519,
+     "pct": 10.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 832374,
+     "estrangers": 89854,
+     "pct": 10.79,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 832079,
+     "estrangers": 90288,
+     "pct": 10.85,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 840572,
+     "estrangers": 99044,
+     "pct": 11.78,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 848827,
+     "estrangers": 105382,
+     "pct": 12.42,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 856867,
+     "estrangers": 110819,
+     "pct": 12.93,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 18354
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 9027
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 6756
+    },
+    {
+     "pais": "Perú",
+     "persones": 6168
+    },
+    {
+     "pais": "Xina",
+     "persones": 6153
+    }
+   ]
+  },
+  {
+   "codi": "12",
+   "nom": "Baix Penedès",
+   "serie": {
+    "2000": {
+     "total": 56843,
+     "estrangers": 2447,
+     "pct": 4.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 60369,
+     "estrangers": 3497,
+     "pct": 5.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 64612,
+     "estrangers": 4730,
+     "pct": 7.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 69083,
+     "estrangers": 6286,
+     "pct": 9.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 73665,
+     "estrangers": 7527,
+     "pct": 10.22,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 79967,
+     "estrangers": 9654,
+     "pct": 12.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 85756,
+     "estrangers": 11399,
+     "pct": 13.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 90891,
+     "estrangers": 12905,
+     "pct": 14.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 95644,
+     "estrangers": 14691,
+     "pct": 15.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 98861,
+     "estrangers": 15966,
+     "pct": 16.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 99786,
+     "estrangers": 15753,
+     "pct": 15.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 101115,
+     "estrangers": 15872,
+     "pct": 15.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 101138,
+     "estrangers": 15503,
+     "pct": 15.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 101100,
+     "estrangers": 15024,
+     "pct": 14.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 100262,
+     "estrangers": 14220,
+     "pct": 14.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 99934,
+     "estrangers": 13313,
+     "pct": 13.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 99813,
+     "estrangers": 13155,
+     "pct": 13.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 100850,
+     "estrangers": 13299,
+     "pct": 13.19,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 102409,
+     "estrangers": 14085,
+     "pct": 13.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 104991,
+     "estrangers": 15283,
+     "pct": 14.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 107803,
+     "estrangers": 16793,
+     "pct": 15.58,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 110157,
+     "estrangers": 16842,
+     "pct": 15.29,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 112260,
+     "estrangers": 17266,
+     "pct": 15.38,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 115701,
+     "estrangers": 19194,
+     "pct": 16.59,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 118350,
+     "estrangers": 20431,
+     "pct": 17.26,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 120720,
+     "estrangers": 21523,
+     "pct": 17.83,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 6261
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1554
+    },
+    {
+     "pais": "Romania",
+     "persones": 1533
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 1308
+    },
+    {
+     "pais": "Brasil",
+     "persones": 831
+    }
+   ]
+  },
+  {
+   "codi": "13",
+   "nom": "Barcelonès",
+   "serie": {
+    "2000": {
+     "total": 2096571,
+     "estrangers": 58020,
+     "pct": 2.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 2105302,
+     "estrangers": 92847,
+     "pct": 4.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 2130092,
+     "estrangers": 145028,
+     "pct": 6.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 2192450,
+     "estrangers": 217267,
+     "pct": 9.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 2193380,
+     "estrangers": 253848,
+     "pct": 11.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 2215581,
+     "estrangers": 303515,
+     "pct": 13.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 2226913,
+     "estrangers": 338497,
+     "pct": 15.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 2212658,
+     "estrangers": 345611,
+     "pct": 15.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 2235578,
+     "estrangers": 381308,
+     "pct": 17.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 2251600,
+     "estrangers": 404868,
+     "pct": 17.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 2251029,
+     "estrangers": 404900,
+     "pct": 17.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 2246280,
+     "estrangers": 399140,
+     "pct": 17.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 2254052,
+     "estrangers": 404972,
+     "pct": 17.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 2240437,
+     "estrangers": 397976,
+     "pct": 17.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 2227238,
+     "estrangers": 382218,
+     "pct": 17.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 2225144,
+     "estrangers": 361070,
+     "pct": 16.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 2232833,
+     "estrangers": 365751,
+     "pct": 16.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 2248227,
+     "estrangers": 386470,
+     "pct": 17.19,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 2254642,
+     "estrangers": 402279,
+     "pct": 17.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 2278437,
+     "estrangers": 437681,
+     "pct": 19.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 2314620,
+     "estrangers": 486655,
+     "pct": 21.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 2269922,
+     "estrangers": 460206,
+     "pct": 20.27,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 2259035,
+     "estrangers": 461212,
+     "pct": 20.42,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 2313975,
+     "estrangers": 521942,
+     "pct": 22.56,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 2354301,
+     "estrangers": 561534,
+     "pct": 23.85,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 2398280,
+     "estrangers": 596807,
+     "pct": 24.88,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Itàlia",
+     "persones": 55227
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 42300
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 41712
+    },
+    {
+     "pais": "Xina",
+     "persones": 37179
+    },
+    {
+     "pais": "Marroc",
+     "persones": 34818
+    }
+   ]
+  },
+  {
+   "codi": "14",
+   "nom": "Berguedà",
+   "serie": {
+    "2000": {
+     "total": 38051,
+     "estrangers": 460,
+     "pct": 1.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 38087,
+     "estrangers": 691,
+     "pct": 1.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 38593,
+     "estrangers": 1271,
+     "pct": 3.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 38955,
+     "estrangers": 1860,
+     "pct": 4.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 39224,
+     "estrangers": 2083,
+     "pct": 5.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 39746,
+     "estrangers": 2556,
+     "pct": 6.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 40064,
+     "estrangers": 2908,
+     "pct": 7.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 40479,
+     "estrangers": 3221,
+     "pct": 7.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 41488,
+     "estrangers": 4091,
+     "pct": 9.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 41744,
+     "estrangers": 4309,
+     "pct": 10.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 41683,
+     "estrangers": 4265,
+     "pct": 10.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 41540,
+     "estrangers": 4008,
+     "pct": 9.65,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 41202,
+     "estrangers": 3816,
+     "pct": 9.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 40555,
+     "estrangers": 3455,
+     "pct": 8.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 40039,
+     "estrangers": 3287,
+     "pct": 8.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 39517,
+     "estrangers": 2934,
+     "pct": 7.42,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 39178,
+     "estrangers": 2832,
+     "pct": 7.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 39013,
+     "estrangers": 2680,
+     "pct": 6.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 39104,
+     "estrangers": 2942,
+     "pct": 7.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 39446,
+     "estrangers": 3293,
+     "pct": 8.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 39980,
+     "estrangers": 3945,
+     "pct": 9.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 39986,
+     "estrangers": 3901,
+     "pct": 9.76,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 40306,
+     "estrangers": 4053,
+     "pct": 10.06,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 40618,
+     "estrangers": 4425,
+     "pct": 10.89,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 41058,
+     "estrangers": 4871,
+     "pct": 11.86,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 41523,
+     "estrangers": 5270,
+     "pct": 12.69,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 1557
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 654
+    },
+    {
+     "pais": "Veneçuela",
+     "persones": 645
+    },
+    {
+     "pais": "Romania",
+     "persones": 582
+    },
+    {
+     "pais": "Hondures",
+     "persones": 222
+    }
+   ]
+  },
+  {
+   "codi": "15",
+   "nom": "Cerdanya",
+   "serie": {
+    "2000": {
+     "total": 14055,
+     "estrangers": 331,
+     "pct": 2.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 14516,
+     "estrangers": 530,
+     "pct": 3.65,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 15266,
+     "estrangers": 955,
+     "pct": 6.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 15540,
+     "estrangers": 1293,
+     "pct": 8.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 16065,
+     "estrangers": 1654,
+     "pct": 10.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 16862,
+     "estrangers": 2216,
+     "pct": 13.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 17235,
+     "estrangers": 2434,
+     "pct": 14.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 17744,
+     "estrangers": 2828,
+     "pct": 15.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 18658,
+     "estrangers": 3420,
+     "pct": 18.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 18656,
+     "estrangers": 3284,
+     "pct": 17.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 18549,
+     "estrangers": 3080,
+     "pct": 16.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 18783,
+     "estrangers": 3036,
+     "pct": 16.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 19047,
+     "estrangers": 3036,
+     "pct": 15.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 18630,
+     "estrangers": 3008,
+     "pct": 16.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 18063,
+     "estrangers": 2572,
+     "pct": 14.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 17870,
+     "estrangers": 2454,
+     "pct": 13.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 17704,
+     "estrangers": 2310,
+     "pct": 13.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 17623,
+     "estrangers": 2226,
+     "pct": 12.63,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 17882,
+     "estrangers": 2389,
+     "pct": 13.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 18192,
+     "estrangers": 2580,
+     "pct": 14.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 18525,
+     "estrangers": 2876,
+     "pct": 15.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 19248,
+     "estrangers": 2779,
+     "pct": 14.44,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 19469,
+     "estrangers": 2711,
+     "pct": 13.92,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 19885,
+     "estrangers": 3149,
+     "pct": 15.84,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 20115,
+     "estrangers": 3410,
+     "pct": 16.95,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 20111,
+     "estrangers": 3496,
+     "pct": 17.38,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Colòmbia",
+     "persones": 888
+    },
+    {
+     "pais": "Bolívia",
+     "persones": 270
+    },
+    {
+     "pais": "Marroc",
+     "persones": 267
+    },
+    {
+     "pais": "Romania",
+     "persones": 216
+    },
+    {
+     "pais": "Portugal",
+     "persones": 156
+    }
+   ]
+  },
+  {
+   "codi": "16",
+   "nom": "Conca de Barberà",
+   "serie": {
+    "2000": {
+     "total": 18541,
+     "estrangers": 208,
+     "pct": 1.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 18780,
+     "estrangers": 350,
+     "pct": 1.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 19163,
+     "estrangers": 618,
+     "pct": 3.22,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 19401,
+     "estrangers": 971,
+     "pct": 5.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 19589,
+     "estrangers": 1137,
+     "pct": 5.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 20057,
+     "estrangers": 1502,
+     "pct": 7.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 20388,
+     "estrangers": 1809,
+     "pct": 8.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 20714,
+     "estrangers": 2084,
+     "pct": 10.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 21161,
+     "estrangers": 2486,
+     "pct": 11.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 21502,
+     "estrangers": 2787,
+     "pct": 12.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 21437,
+     "estrangers": 2763,
+     "pct": 12.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 21290,
+     "estrangers": 2687,
+     "pct": 12.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 21148,
+     "estrangers": 2658,
+     "pct": 12.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 20992,
+     "estrangers": 2654,
+     "pct": 12.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 20723,
+     "estrangers": 2466,
+     "pct": 11.9,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 20482,
+     "estrangers": 2303,
+     "pct": 11.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 20220,
+     "estrangers": 2162,
+     "pct": 10.69,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 20036,
+     "estrangers": 2103,
+     "pct": 10.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 20103,
+     "estrangers": 2212,
+     "pct": 11.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 20042,
+     "estrangers": 2285,
+     "pct": 11.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 19947,
+     "estrangers": 2346,
+     "pct": 11.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 20159,
+     "estrangers": 2439,
+     "pct": 12.1,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 20211,
+     "estrangers": 2411,
+     "pct": 11.93,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 20480,
+     "estrangers": 2637,
+     "pct": 12.88,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 20569,
+     "estrangers": 2712,
+     "pct": 13.18,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 20748,
+     "estrangers": 2848,
+     "pct": 13.73,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 930
+    },
+    {
+     "pais": "Romania",
+     "persones": 555
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 318
+    },
+    {
+     "pais": "Xina",
+     "persones": 120
+    },
+    {
+     "pais": "Senegal",
+     "persones": 117
+    }
+   ]
+  },
+  {
+   "codi": "17",
+   "nom": "Garraf",
+   "serie": {
+    "2000": {
+     "total": 103467,
+     "estrangers": 4053,
+     "pct": 3.92,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 107147,
+     "estrangers": 5323,
+     "pct": 4.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 111816,
+     "estrangers": 7512,
+     "pct": 6.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 117436,
+     "estrangers": 10325,
+     "pct": 8.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 122229,
+     "estrangers": 12414,
+     "pct": 10.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 127928,
+     "estrangers": 15503,
+     "pct": 12.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 133117,
+     "estrangers": 18101,
+     "pct": 13.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 136328,
+     "estrangers": 19299,
+     "pct": 14.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 140412,
+     "estrangers": 21812,
+     "pct": 15.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 143066,
+     "estrangers": 23019,
+     "pct": 16.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 144657,
+     "estrangers": 23490,
+     "pct": 16.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 146469,
+     "estrangers": 23786,
+     "pct": 16.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 147107,
+     "estrangers": 23534,
+     "pct": 16.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 146609,
+     "estrangers": 22214,
+     "pct": 15.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 145886,
+     "estrangers": 20049,
+     "pct": 13.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 145983,
+     "estrangers": 19216,
+     "pct": 13.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 146876,
+     "estrangers": 19182,
+     "pct": 13.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 147504,
+     "estrangers": 19040,
+     "pct": 12.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 149103,
+     "estrangers": 20025,
+     "pct": 13.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 150887,
+     "estrangers": 20945,
+     "pct": 13.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 152801,
+     "estrangers": 22168,
+     "pct": 14.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 154207,
+     "estrangers": 22622,
+     "pct": 14.67,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 156331,
+     "estrangers": 23475,
+     "pct": 15.02,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 159124,
+     "estrangers": 25757,
+     "pct": 16.19,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 161907,
+     "estrangers": 27500,
+     "pct": 16.99,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 164223,
+     "estrangers": 28969,
+     "pct": 17.64,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 3270
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 2634
+    },
+    {
+     "pais": "Regne Unit",
+     "persones": 2184
+    },
+    {
+     "pais": "França",
+     "persones": 1974
+    },
+    {
+     "pais": "Romania",
+     "persones": 1596
+    }
+   ]
+  },
+  {
+   "codi": "18",
+   "nom": "Garrigues",
+   "serie": {
+    "2000": {
+     "total": 19269,
+     "estrangers": 667,
+     "pct": 3.46,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 19355,
+     "estrangers": 614,
+     "pct": 3.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 19432,
+     "estrangers": 807,
+     "pct": 4.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 19315,
+     "estrangers": 965,
+     "pct": 5.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 19210,
+     "estrangers": 1070,
+     "pct": 5.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 19974,
+     "estrangers": 1671,
+     "pct": 8.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 20032,
+     "estrangers": 1855,
+     "pct": 9.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 19979,
+     "estrangers": 1790,
+     "pct": 8.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 20350,
+     "estrangers": 2240,
+     "pct": 11.01,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 20479,
+     "estrangers": 2492,
+     "pct": 12.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 20413,
+     "estrangers": 2616,
+     "pct": 12.82,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 20306,
+     "estrangers": 2642,
+     "pct": 13.01,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 20212,
+     "estrangers": 2683,
+     "pct": 13.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 20058,
+     "estrangers": 2671,
+     "pct": 13.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 19762,
+     "estrangers": 2522,
+     "pct": 12.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 19342,
+     "estrangers": 2264,
+     "pct": 11.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 19090,
+     "estrangers": 2255,
+     "pct": 11.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 18975,
+     "estrangers": 2293,
+     "pct": 12.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 18771,
+     "estrangers": 2274,
+     "pct": 12.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 18833,
+     "estrangers": 2432,
+     "pct": 12.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 18873,
+     "estrangers": 2581,
+     "pct": 13.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 19032,
+     "estrangers": 2757,
+     "pct": 14.49,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 19027,
+     "estrangers": 2810,
+     "pct": 14.77,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 18935,
+     "estrangers": 2865,
+     "pct": 15.13,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 19075,
+     "estrangers": 3027,
+     "pct": 15.87,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 19268,
+     "estrangers": 3267,
+     "pct": 16.96,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 984
+    },
+    {
+     "pais": "Marroc",
+     "persones": 921
+    },
+    {
+     "pais": "Gàmbia",
+     "persones": 234
+    },
+    {
+     "pais": "Senegal",
+     "persones": 228
+    },
+    {
+     "pais": "Perú",
+     "persones": 123
+    }
+   ]
+  },
+  {
+   "codi": "19",
+   "nom": "Garrotxa",
+   "serie": {
+    "2000": {
+     "total": 47464,
+     "estrangers": 1653,
+     "pct": 3.48,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 47940,
+     "estrangers": 2159,
+     "pct": 4.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 48796,
+     "estrangers": 2848,
+     "pct": 5.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 49625,
+     "estrangers": 3634,
+     "pct": 7.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 50616,
+     "estrangers": 4553,
+     "pct": 9.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 51786,
+     "estrangers": 5548,
+     "pct": 10.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 52834,
+     "estrangers": 6435,
+     "pct": 12.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 53507,
+     "estrangers": 7073,
+     "pct": 13.22,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 54437,
+     "estrangers": 7814,
+     "pct": 14.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 55339,
+     "estrangers": 8517,
+     "pct": 15.39,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 55439,
+     "estrangers": 8600,
+     "pct": 15.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 55597,
+     "estrangers": 8520,
+     "pct": 15.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 55855,
+     "estrangers": 8346,
+     "pct": 14.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 56106,
+     "estrangers": 8346,
+     "pct": 14.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 56036,
+     "estrangers": 7808,
+     "pct": 13.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 56063,
+     "estrangers": 7534,
+     "pct": 13.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 55999,
+     "estrangers": 7490,
+     "pct": 13.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 56184,
+     "estrangers": 7630,
+     "pct": 13.58,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 56613,
+     "estrangers": 7908,
+     "pct": 13.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 57590,
+     "estrangers": 8892,
+     "pct": 15.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 58620,
+     "estrangers": 9843,
+     "pct": 16.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 59014,
+     "estrangers": 10014,
+     "pct": 16.97,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 59694,
+     "estrangers": 10487,
+     "pct": 17.57,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 61363,
+     "estrangers": 11878,
+     "pct": 19.36,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 62449,
+     "estrangers": 12780,
+     "pct": 20.46,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 63339,
+     "estrangers": 13479,
+     "pct": 21.28,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Índia",
+     "persones": 2199
+    },
+    {
+     "pais": "Marroc",
+     "persones": 1680
+    },
+    {
+     "pais": "Hondures",
+     "persones": 1503
+    },
+    {
+     "pais": "Gàmbia",
+     "persones": 1137
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1086
+    }
+   ]
+  },
+  {
+   "codi": "20",
+   "nom": "Gironès",
+   "serie": {
+    "2000": {
+     "total": 135482,
+     "estrangers": 8543,
+     "pct": 6.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 138659,
+     "estrangers": 7031,
+     "pct": 5.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 142978,
+     "estrangers": 10024,
+     "pct": 7.01,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 149297,
+     "estrangers": 14235,
+     "pct": 9.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 154274,
+     "estrangers": 17545,
+     "pct": 11.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 160838,
+     "estrangers": 22987,
+     "pct": 14.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 166079,
+     "estrangers": 27107,
+     "pct": 16.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 169624,
+     "estrangers": 30266,
+     "pct": 17.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 175148,
+     "estrangers": 35109,
+     "pct": 20.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 179742,
+     "estrangers": 38227,
+     "pct": 21.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 181153,
+     "estrangers": 38507,
+     "pct": 21.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 182916,
+     "estrangers": 38562,
+     "pct": 21.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 184187,
+     "estrangers": 38478,
+     "pct": 20.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 185085,
+     "estrangers": 38346,
+     "pct": 20.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 185085,
+     "estrangers": 36382,
+     "pct": 19.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 184993,
+     "estrangers": 35051,
+     "pct": 18.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 186178,
+     "estrangers": 35085,
+     "pct": 18.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 188083,
+     "estrangers": 35676,
+     "pct": 18.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 190786,
+     "estrangers": 37102,
+     "pct": 19.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 193908,
+     "estrangers": 39626,
+     "pct": 20.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 197104,
+     "estrangers": 41604,
+     "pct": 21.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 196278,
+     "estrangers": 39866,
+     "pct": 20.31,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 197447,
+     "estrangers": 39703,
+     "pct": 20.11,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 201615,
+     "estrangers": 41747,
+     "pct": 20.71,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 205573,
+     "estrangers": 43113,
+     "pct": 20.97,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 208967,
+     "estrangers": 44574,
+     "pct": 21.33,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 10674
+    },
+    {
+     "pais": "Hondures",
+     "persones": 7221
+    },
+    {
+     "pais": "Romania",
+     "persones": 3534
+    },
+    {
+     "pais": "Gàmbia",
+     "persones": 2556
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 2106
+    }
+   ]
+  },
+  {
+   "codi": "43",
+   "nom": "Lluçanès",
+   "serie": {
+    "2024": {
+     "total": 5718,
+     "estrangers": 471,
+     "pct": 8.24,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 5723,
+     "estrangers": 531,
+     "pct": 9.28,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 99
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 78
+    },
+    {
+     "pais": "Hondures",
+     "persones": 78
+    },
+    {
+     "pais": "Romania",
+     "persones": 42
+    },
+    {
+     "pais": "Nigèria",
+     "persones": 27
+    }
+   ]
+  },
+  {
+   "codi": "21",
+   "nom": "Maresme",
+   "serie": {
+    "2000": {
+     "total": 345423,
+     "estrangers": 13370,
+     "pct": 3.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 355714,
+     "estrangers": 17330,
+     "pct": 4.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 366782,
+     "estrangers": 23007,
+     "pct": 6.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 377608,
+     "estrangers": 29209,
+     "pct": 7.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 386573,
+     "estrangers": 33006,
+     "pct": 8.54,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 398502,
+     "estrangers": 39767,
+     "pct": 9.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 409125,
+     "estrangers": 45514,
+     "pct": 11.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 414081,
+     "estrangers": 46259,
+     "pct": 11.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 420521,
+     "estrangers": 49614,
+     "pct": 11.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 426565,
+     "estrangers": 52783,
+     "pct": 12.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 430997,
+     "estrangers": 53902,
+     "pct": 12.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 434897,
+     "estrangers": 54224,
+     "pct": 12.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 436487,
+     "estrangers": 53137,
+     "pct": 12.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 437431,
+     "estrangers": 51904,
+     "pct": 11.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 437919,
+     "estrangers": 49554,
+     "pct": 11.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 439512,
+     "estrangers": 47317,
+     "pct": 10.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 441505,
+     "estrangers": 47228,
+     "pct": 10.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 444046,
+     "estrangers": 47682,
+     "pct": 10.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 447824,
+     "estrangers": 49792,
+     "pct": 11.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 452690,
+     "estrangers": 53210,
+     "pct": 11.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 458626,
+     "estrangers": 57269,
+     "pct": 12.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 460187,
+     "estrangers": 56948,
+     "pct": 12.37,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 461427,
+     "estrangers": 55864,
+     "pct": 12.11,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 467398,
+     "estrangers": 60524,
+     "pct": 12.95,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 472572,
+     "estrangers": 63894,
+     "pct": 13.52,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 477375,
+     "estrangers": 66641,
+     "pct": 13.96,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 14835
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 4824
+    },
+    {
+     "pais": "Xina",
+     "persones": 4143
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 3462
+    },
+    {
+     "pais": "Argentina",
+     "persones": 2577
+    }
+   ]
+  },
+  {
+   "codi": "42",
+   "nom": "Moianès",
+   "serie": {
+    "2015": {
+     "total": 13098,
+     "estrangers": 910,
+     "pct": 6.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 13209,
+     "estrangers": 928,
+     "pct": 7.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 13279,
+     "estrangers": 950,
+     "pct": 7.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 13432,
+     "estrangers": 1021,
+     "pct": 7.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 13603,
+     "estrangers": 1140,
+     "pct": 8.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 13919,
+     "estrangers": 1281,
+     "pct": 9.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 14219,
+     "estrangers": 1326,
+     "pct": 9.33,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 14388,
+     "estrangers": 1320,
+     "pct": 9.17,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 14668,
+     "estrangers": 1478,
+     "pct": 10.08,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 14758,
+     "estrangers": 1477,
+     "pct": 10.01,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 14864,
+     "estrangers": 1532,
+     "pct": 10.31,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Mali",
+     "persones": 207
+    },
+    {
+     "pais": "Índia",
+     "persones": 153
+    },
+    {
+     "pais": "Marroc",
+     "persones": 117
+    },
+    {
+     "pais": "Equador",
+     "persones": 108
+    },
+    {
+     "pais": "Romania",
+     "persones": 105
+    }
+   ]
+  },
+  {
+   "codi": "22",
+   "nom": "Montsià",
+   "serie": {
+    "2000": {
+     "total": 55828,
+     "estrangers": 1497,
+     "pct": 2.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 57584,
+     "estrangers": 3084,
+     "pct": 5.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 59234,
+     "estrangers": 4673,
+     "pct": 7.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 60728,
+     "estrangers": 6370,
+     "pct": 10.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 61989,
+     "estrangers": 7548,
+     "pct": 12.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 64181,
+     "estrangers": 9472,
+     "pct": 14.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 65333,
+     "estrangers": 10278,
+     "pct": 15.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 67834,
+     "estrangers": 12208,
+     "pct": 18.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 71058,
+     "estrangers": 15008,
+     "pct": 21.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 72189,
+     "estrangers": 15808,
+     "pct": 21.9,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 72333,
+     "estrangers": 15758,
+     "pct": 21.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 72261,
+     "estrangers": 15600,
+     "pct": 21.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 72121,
+     "estrangers": 15584,
+     "pct": 21.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 71577,
+     "estrangers": 15025,
+     "pct": 20.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 69613,
+     "estrangers": 13017,
+     "pct": 18.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 68524,
+     "estrangers": 11897,
+     "pct": 17.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 67646,
+     "estrangers": 11048,
+     "pct": 16.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 67491,
+     "estrangers": 11042,
+     "pct": 16.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 67083,
+     "estrangers": 10796,
+     "pct": 16.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 67436,
+     "estrangers": 11197,
+     "pct": 16.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 68263,
+     "estrangers": 11751,
+     "pct": 17.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 68523,
+     "estrangers": 11931,
+     "pct": 17.41,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 69008,
+     "estrangers": 12315,
+     "pct": 17.85,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 70244,
+     "estrangers": 13523,
+     "pct": 19.25,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 71460,
+     "estrangers": 14498,
+     "pct": 20.29,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 72825,
+     "estrangers": 15655,
+     "pct": 21.5,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 4059
+    },
+    {
+     "pais": "Marroc",
+     "persones": 3816
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 1206
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 588
+    },
+    {
+     "pais": "Índia",
+     "persones": 552
+    }
+   ]
+  },
+  {
+   "codi": "23",
+   "nom": "Noguera",
+   "serie": {
+    "2000": {
+     "total": 34727,
+     "estrangers": 705,
+     "pct": 2.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 34972,
+     "estrangers": 907,
+     "pct": 2.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 35225,
+     "estrangers": 1307,
+     "pct": 3.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 35705,
+     "estrangers": 1945,
+     "pct": 5.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 36394,
+     "estrangers": 2658,
+     "pct": 7.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 37565,
+     "estrangers": 3809,
+     "pct": 10.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 38394,
+     "estrangers": 4715,
+     "pct": 12.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 38596,
+     "estrangers": 5058,
+     "pct": 13.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 39507,
+     "estrangers": 6027,
+     "pct": 15.26,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 40213,
+     "estrangers": 6758,
+     "pct": 16.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 40130,
+     "estrangers": 6804,
+     "pct": 16.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 40231,
+     "estrangers": 6956,
+     "pct": 17.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 40200,
+     "estrangers": 7067,
+     "pct": 17.58,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 39828,
+     "estrangers": 6941,
+     "pct": 17.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 39376,
+     "estrangers": 6530,
+     "pct": 16.58,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 39109,
+     "estrangers": 6319,
+     "pct": 16.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 38955,
+     "estrangers": 6310,
+     "pct": 16.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 38726,
+     "estrangers": 6138,
+     "pct": 15.85,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 38708,
+     "estrangers": 6235,
+     "pct": 16.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 38770,
+     "estrangers": 6528,
+     "pct": 16.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 39132,
+     "estrangers": 7061,
+     "pct": 18.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 39143,
+     "estrangers": 7093,
+     "pct": 18.12,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 39188,
+     "estrangers": 7103,
+     "pct": 18.13,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 39567,
+     "estrangers": 7551,
+     "pct": 19.08,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 39727,
+     "estrangers": 7749,
+     "pct": 19.51,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 39957,
+     "estrangers": 8075,
+     "pct": 20.21,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 2058
+    },
+    {
+     "pais": "Marroc",
+     "persones": 1803
+    },
+    {
+     "pais": "Senegal",
+     "persones": 870
+    },
+    {
+     "pais": "Gàmbia",
+     "persones": 498
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 453
+    }
+   ]
+  },
+  {
+   "codi": "24",
+   "nom": "Osona",
+   "serie": {
+    "2000": {
+     "total": 126853,
+     "estrangers": 4936,
+     "pct": 3.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 129455,
+     "estrangers": 6897,
+     "pct": 5.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 132601,
+     "estrangers": 9393,
+     "pct": 7.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 135871,
+     "estrangers": 11869,
+     "pct": 8.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 138630,
+     "estrangers": 13681,
+     "pct": 9.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 142337,
+     "estrangers": 16362,
+     "pct": 11.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 145790,
+     "estrangers": 18504,
+     "pct": 12.69,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 147138,
+     "estrangers": 18717,
+     "pct": 12.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 150139,
+     "estrangers": 20767,
+     "pct": 13.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 152411,
+     "estrangers": 22377,
+     "pct": 14.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 153499,
+     "estrangers": 22894,
+     "pct": 14.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 154204,
+     "estrangers": 22287,
+     "pct": 14.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 154588,
+     "estrangers": 21960,
+     "pct": 14.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 155069,
+     "estrangers": 22027,
+     "pct": 14.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 154897,
+     "estrangers": 20550,
+     "pct": 13.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 154925,
+     "estrangers": 19714,
+     "pct": 12.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 155641,
+     "estrangers": 20494,
+     "pct": 13.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 156572,
+     "estrangers": 20994,
+     "pct": 13.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 158334,
+     "estrangers": 22683,
+     "pct": 14.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 160821,
+     "estrangers": 24588,
+     "pct": 15.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 163702,
+     "estrangers": 26872,
+     "pct": 16.42,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 163867,
+     "estrangers": 26668,
+     "pct": 16.27,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 164779,
+     "estrangers": 26950,
+     "pct": 16.36,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 167506,
+     "estrangers": 29182,
+     "pct": 17.42,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 164006,
+     "estrangers": 29836,
+     "pct": 18.19,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 165946,
+     "estrangers": 30816,
+     "pct": 18.57,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 9594
+    },
+    {
+     "pais": "Ghana",
+     "persones": 3699
+    },
+    {
+     "pais": "Índia",
+     "persones": 2235
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 2094
+    },
+    {
+     "pais": "Romania",
+     "persones": 1668
+    }
+   ]
+  },
+  {
+   "codi": "25",
+   "nom": "Pallars Jussà",
+   "serie": {
+    "2000": {
+     "total": 12442,
+     "estrangers": 265,
+     "pct": 2.13,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 12390,
+     "estrangers": 285,
+     "pct": 2.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 12380,
+     "estrangers": 421,
+     "pct": 3.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 12563,
+     "estrangers": 646,
+     "pct": 5.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 12712,
+     "estrangers": 819,
+     "pct": 6.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 12566,
+     "estrangers": 859,
+     "pct": 6.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 12648,
+     "estrangers": 929,
+     "pct": 7.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 13467,
+     "estrangers": 1426,
+     "pct": 10.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 13715,
+     "estrangers": 1721,
+     "pct": 12.55,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 13840,
+     "estrangers": 1905,
+     "pct": 13.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 13978,
+     "estrangers": 2062,
+     "pct": 14.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 14374,
+     "estrangers": 2108,
+     "pct": 14.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 14113,
+     "estrangers": 1984,
+     "pct": 14.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 13607,
+     "estrangers": 1969,
+     "pct": 14.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 13530,
+     "estrangers": 1835,
+     "pct": 13.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 13609,
+     "estrangers": 1821,
+     "pct": 13.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 13453,
+     "estrangers": 1686,
+     "pct": 12.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 13280,
+     "estrangers": 1566,
+     "pct": 11.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 13091,
+     "estrangers": 1526,
+     "pct": 11.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 13080,
+     "estrangers": 1657,
+     "pct": 12.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 13227,
+     "estrangers": 1860,
+     "pct": 14.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 13112,
+     "estrangers": 1843,
+     "pct": 14.06,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 13254,
+     "estrangers": 1897,
+     "pct": 14.31,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 13409,
+     "estrangers": 2069,
+     "pct": 15.43,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 13383,
+     "estrangers": 2130,
+     "pct": 15.92,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 13593,
+     "estrangers": 2238,
+     "pct": 16.46,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 597
+    },
+    {
+     "pais": "Romania",
+     "persones": 375
+    },
+    {
+     "pais": "Brasil",
+     "persones": 171
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 150
+    },
+    {
+     "pais": "Bulgària",
+     "persones": 102
+    }
+   ]
+  },
+  {
+   "codi": "26",
+   "nom": "Pallars Sobirà",
+   "serie": {
+    "2000": {
+     "total": 6050,
+     "estrangers": 126,
+     "pct": 2.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 6140,
+     "estrangers": 119,
+     "pct": 1.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 6301,
+     "estrangers": 231,
+     "pct": 3.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 6396,
+     "estrangers": 318,
+     "pct": 4.97,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 6666,
+     "estrangers": 431,
+     "pct": 6.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 6883,
+     "estrangers": 576,
+     "pct": 8.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 7067,
+     "estrangers": 728,
+     "pct": 10.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 7191,
+     "estrangers": 825,
+     "pct": 11.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 7446,
+     "estrangers": 1098,
+     "pct": 14.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 7625,
+     "estrangers": 1256,
+     "pct": 16.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 7646,
+     "estrangers": 1227,
+     "pct": 16.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 7548,
+     "estrangers": 1124,
+     "pct": 14.89,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 7457,
+     "estrangers": 1090,
+     "pct": 14.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 7330,
+     "estrangers": 1011,
+     "pct": 13.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 7220,
+     "estrangers": 888,
+     "pct": 12.3,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 7060,
+     "estrangers": 771,
+     "pct": 10.92,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 6986,
+     "estrangers": 716,
+     "pct": 10.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 6947,
+     "estrangers": 696,
+     "pct": 10.02,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 6934,
+     "estrangers": 694,
+     "pct": 10.01,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 6932,
+     "estrangers": 676,
+     "pct": 9.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 6930,
+     "estrangers": 640,
+     "pct": 9.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 7116,
+     "estrangers": 701,
+     "pct": 9.85,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 7217,
+     "estrangers": 721,
+     "pct": 9.99,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 7288,
+     "estrangers": 778,
+     "pct": 10.68,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 7332,
+     "estrangers": 825,
+     "pct": 11.25,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 7332,
+     "estrangers": 821,
+     "pct": 11.2,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 237
+    },
+    {
+     "pais": "Perú",
+     "persones": 84
+    },
+    {
+     "pais": "Marroc",
+     "persones": 75
+    },
+    {
+     "pais": "Brasil",
+     "persones": 51
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 39
+    }
+   ]
+  },
+  {
+   "codi": "27",
+   "nom": "Pla d'Urgell",
+   "serie": {
+    "2000": {
+     "total": 29514,
+     "estrangers": 875,
+     "pct": 2.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 29872,
+     "estrangers": 1080,
+     "pct": 3.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 30393,
+     "estrangers": 1669,
+     "pct": 5.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 30934,
+     "estrangers": 2171,
+     "pct": 7.02,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 31757,
+     "estrangers": 2939,
+     "pct": 9.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 33105,
+     "estrangers": 4173,
+     "pct": 12.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 34171,
+     "estrangers": 5039,
+     "pct": 14.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 34976,
+     "estrangers": 5435,
+     "pct": 15.54,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 36069,
+     "estrangers": 6314,
+     "pct": 17.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 37044,
+     "estrangers": 7060,
+     "pct": 19.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 37371,
+     "estrangers": 7375,
+     "pct": 19.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 37265,
+     "estrangers": 7277,
+     "pct": 19.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 37267,
+     "estrangers": 7350,
+     "pct": 19.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 37249,
+     "estrangers": 7275,
+     "pct": 19.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 37128,
+     "estrangers": 7140,
+     "pct": 19.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 37053,
+     "estrangers": 6969,
+     "pct": 18.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 36711,
+     "estrangers": 6623,
+     "pct": 18.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 36614,
+     "estrangers": 6505,
+     "pct": 17.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 36740,
+     "estrangers": 6681,
+     "pct": 18.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 36693,
+     "estrangers": 6814,
+     "pct": 18.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 36737,
+     "estrangers": 7035,
+     "pct": 19.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 37200,
+     "estrangers": 7501,
+     "pct": 20.16,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 37410,
+     "estrangers": 7714,
+     "pct": 20.62,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 37737,
+     "estrangers": 8030,
+     "pct": 21.28,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 38111,
+     "estrangers": 8381,
+     "pct": 21.99,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 38529,
+     "estrangers": 8842,
+     "pct": 22.95,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 2448
+    },
+    {
+     "pais": "Marroc",
+     "persones": 2295
+    },
+    {
+     "pais": "Senegal",
+     "persones": 858
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 444
+    },
+    {
+     "pais": "Algèria",
+     "persones": 333
+    }
+   ]
+  },
+  {
+   "codi": "28",
+   "nom": "Pla de l'Estany",
+   "serie": {
+    "2000": {
+     "total": 25130,
+     "estrangers": 1356,
+     "pct": 5.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 25577,
+     "estrangers": 1712,
+     "pct": 6.69,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 26114,
+     "estrangers": 2216,
+     "pct": 8.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 26720,
+     "estrangers": 2639,
+     "pct": 9.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 27141,
+     "estrangers": 2864,
+     "pct": 10.55,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 27905,
+     "estrangers": 3388,
+     "pct": 12.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 28557,
+     "estrangers": 3774,
+     "pct": 13.22,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 28893,
+     "estrangers": 3811,
+     "pct": 13.19,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 29645,
+     "estrangers": 4254,
+     "pct": 14.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 30153,
+     "estrangers": 4554,
+     "pct": 15.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 30660,
+     "estrangers": 4832,
+     "pct": 15.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 31169,
+     "estrangers": 5005,
+     "pct": 16.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 31463,
+     "estrangers": 5016,
+     "pct": 15.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 31325,
+     "estrangers": 4657,
+     "pct": 14.87,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 31554,
+     "estrangers": 4590,
+     "pct": 14.55,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 31536,
+     "estrangers": 4481,
+     "pct": 14.21,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 31561,
+     "estrangers": 4365,
+     "pct": 13.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 31738,
+     "estrangers": 4379,
+     "pct": 13.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 32006,
+     "estrangers": 4491,
+     "pct": 14.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 32293,
+     "estrangers": 4735,
+     "pct": 14.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 32637,
+     "estrangers": 4937,
+     "pct": 15.13,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 32817,
+     "estrangers": 4898,
+     "pct": 14.93,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 32893,
+     "estrangers": 4838,
+     "pct": 14.71,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 33194,
+     "estrangers": 4946,
+     "pct": 14.9,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 33564,
+     "estrangers": 5016,
+     "pct": 14.94,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 33828,
+     "estrangers": 5034,
+     "pct": 14.88,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 1266
+    },
+    {
+     "pais": "Hondures",
+     "persones": 618
+    },
+    {
+     "pais": "Gàmbia",
+     "persones": 591
+    },
+    {
+     "pais": "Romania",
+     "persones": 462
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 297
+    }
+   ]
+  },
+  {
+   "codi": "29",
+   "nom": "Priorat",
+   "serie": {
+    "2000": {
+     "total": 9129,
+     "estrangers": 104,
+     "pct": 1.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 9228,
+     "estrangers": 193,
+     "pct": 2.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 9319,
+     "estrangers": 295,
+     "pct": 3.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 9335,
+     "estrangers": 384,
+     "pct": 4.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 9521,
+     "estrangers": 482,
+     "pct": 5.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 9665,
+     "estrangers": 661,
+     "pct": 6.84,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 9796,
+     "estrangers": 865,
+     "pct": 8.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 9785,
+     "estrangers": 888,
+     "pct": 9.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 9869,
+     "estrangers": 1007,
+     "pct": 10.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 10024,
+     "estrangers": 1140,
+     "pct": 11.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 10145,
+     "estrangers": 1202,
+     "pct": 11.85,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 10087,
+     "estrangers": 1256,
+     "pct": 12.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 9971,
+     "estrangers": 1271,
+     "pct": 12.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 9756,
+     "estrangers": 1226,
+     "pct": 12.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 9550,
+     "estrangers": 1099,
+     "pct": 11.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 9547,
+     "estrangers": 1077,
+     "pct": 11.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 9381,
+     "estrangers": 1035,
+     "pct": 11.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 9345,
+     "estrangers": 1037,
+     "pct": 11.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 9296,
+     "estrangers": 1057,
+     "pct": 11.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 9245,
+     "estrangers": 1065,
+     "pct": 11.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 9160,
+     "estrangers": 1068,
+     "pct": 11.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 9283,
+     "estrangers": 1111,
+     "pct": 11.97,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 9311,
+     "estrangers": 1124,
+     "pct": 12.07,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 9360,
+     "estrangers": 1199,
+     "pct": 12.81,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 9420,
+     "estrangers": 1267,
+     "pct": 13.45,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 9415,
+     "estrangers": 1290,
+     "pct": 13.7,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 459
+    },
+    {
+     "pais": "Romania",
+     "persones": 219
+    },
+    {
+     "pais": "Regne Unit",
+     "persones": 63
+    },
+    {
+     "pais": "Senegal",
+     "persones": 42
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 39
+    }
+   ]
+  },
+  {
+   "codi": "30",
+   "nom": "Ribera d'Ebre",
+   "serie": {
+    "2000": {
+     "total": 21993,
+     "estrangers": 250,
+     "pct": 1.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 21951,
+     "estrangers": 447,
+     "pct": 2.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 22151,
+     "estrangers": 812,
+     "pct": 3.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 22464,
+     "estrangers": 1287,
+     "pct": 5.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 22632,
+     "estrangers": 1616,
+     "pct": 7.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 22925,
+     "estrangers": 2125,
+     "pct": 9.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 23046,
+     "estrangers": 2502,
+     "pct": 10.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 23319,
+     "estrangers": 2888,
+     "pct": 12.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 23844,
+     "estrangers": 3462,
+     "pct": 14.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 24004,
+     "estrangers": 3723,
+     "pct": 15.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 24082,
+     "estrangers": 3924,
+     "pct": 16.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 23889,
+     "estrangers": 3977,
+     "pct": 16.65,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 23867,
+     "estrangers": 4062,
+     "pct": 17.02,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 23477,
+     "estrangers": 3859,
+     "pct": 16.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 22925,
+     "estrangers": 3383,
+     "pct": 14.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 22723,
+     "estrangers": 3325,
+     "pct": 14.63,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 22471,
+     "estrangers": 3246,
+     "pct": 14.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 22203,
+     "estrangers": 3172,
+     "pct": 14.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 21964,
+     "estrangers": 3171,
+     "pct": 14.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 21865,
+     "estrangers": 3354,
+     "pct": 15.34,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 21870,
+     "estrangers": 3513,
+     "pct": 16.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 21899,
+     "estrangers": 3612,
+     "pct": 16.49,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 21917,
+     "estrangers": 3647,
+     "pct": 16.64,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 22040,
+     "estrangers": 3951,
+     "pct": 17.93,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 22132,
+     "estrangers": 4123,
+     "pct": 18.63,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 22361,
+     "estrangers": 4415,
+     "pct": 19.74,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 1344
+    },
+    {
+     "pais": "Romania",
+     "persones": 648
+    },
+    {
+     "pais": "Regne Unit",
+     "persones": 510
+    },
+    {
+     "pais": "Senegal",
+     "persones": 153
+    },
+    {
+     "pais": "Països Baixos",
+     "persones": 147
+    }
+   ]
+  },
+  {
+   "codi": "31",
+   "nom": "Ripollès",
+   "serie": {
+    "2000": {
+     "total": 26121,
+     "estrangers": 419,
+     "pct": 1.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 26113,
+     "estrangers": 519,
+     "pct": 1.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 26268,
+     "estrangers": 820,
+     "pct": 3.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 26138,
+     "estrangers": 960,
+     "pct": 3.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 26162,
+     "estrangers": 1100,
+     "pct": 4.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 26400,
+     "estrangers": 1397,
+     "pct": 5.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 26366,
+     "estrangers": 1550,
+     "pct": 5.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 26576,
+     "estrangers": 1837,
+     "pct": 6.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 26831,
+     "estrangers": 2145,
+     "pct": 7.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 26821,
+     "estrangers": 2213,
+     "pct": 8.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 26580,
+     "estrangers": 2221,
+     "pct": 8.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 26393,
+     "estrangers": 2270,
+     "pct": 8.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 26268,
+     "estrangers": 2290,
+     "pct": 8.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 25995,
+     "estrangers": 2186,
+     "pct": 8.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 25700,
+     "estrangers": 2057,
+     "pct": 8.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 25342,
+     "estrangers": 1930,
+     "pct": 7.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 25101,
+     "estrangers": 1923,
+     "pct": 7.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 24999,
+     "estrangers": 1999,
+     "pct": 8.0,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 25000,
+     "estrangers": 2086,
+     "pct": 8.34,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 25087,
+     "estrangers": 2307,
+     "pct": 9.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 25253,
+     "estrangers": 2587,
+     "pct": 10.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 25448,
+     "estrangers": 2618,
+     "pct": 10.29,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 25578,
+     "estrangers": 2703,
+     "pct": 10.57,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 25780,
+     "estrangers": 3114,
+     "pct": 12.08,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 25826,
+     "estrangers": 3078,
+     "pct": 11.92,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 25914,
+     "estrangers": 3270,
+     "pct": 12.62,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 1104
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 543
+    },
+    {
+     "pais": "Hondures",
+     "persones": 348
+    },
+    {
+     "pais": "Romania",
+     "persones": 168
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 138
+    }
+   ]
+  },
+  {
+   "codi": "32",
+   "nom": "Segarra",
+   "serie": {
+    "2000": {
+     "total": 18026,
+     "estrangers": 813,
+     "pct": 4.51,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 18345,
+     "estrangers": 866,
+     "pct": 4.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 19059,
+     "estrangers": 1609,
+     "pct": 8.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 19710,
+     "estrangers": 2356,
+     "pct": 11.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 20166,
+     "estrangers": 2929,
+     "pct": 14.52,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 20996,
+     "estrangers": 3920,
+     "pct": 18.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 21781,
+     "estrangers": 4521,
+     "pct": 20.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 21703,
+     "estrangers": 4475,
+     "pct": 20.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 22337,
+     "estrangers": 5168,
+     "pct": 23.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 22825,
+     "estrangers": 5717,
+     "pct": 25.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 22940,
+     "estrangers": 5888,
+     "pct": 25.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 23191,
+     "estrangers": 6106,
+     "pct": 26.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 23365,
+     "estrangers": 6267,
+     "pct": 26.82,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 22971,
+     "estrangers": 5997,
+     "pct": 26.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 22713,
+     "estrangers": 5619,
+     "pct": 24.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 22647,
+     "estrangers": 5489,
+     "pct": 24.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 22688,
+     "estrangers": 5633,
+     "pct": 24.83,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 22736,
+     "estrangers": 5739,
+     "pct": 25.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 22822,
+     "estrangers": 5939,
+     "pct": 26.02,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 23052,
+     "estrangers": 6212,
+     "pct": 26.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 23318,
+     "estrangers": 6482,
+     "pct": 27.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 23455,
+     "estrangers": 6515,
+     "pct": 27.78,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 23614,
+     "estrangers": 6643,
+     "pct": 28.13,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 23938,
+     "estrangers": 6889,
+     "pct": 28.78,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 22667,
+     "estrangers": 6687,
+     "pct": 29.5,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 22853,
+     "estrangers": 6877,
+     "pct": 30.09,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 1491
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 1308
+    },
+    {
+     "pais": "Marroc",
+     "persones": 882
+    },
+    {
+     "pais": "Senegal",
+     "persones": 849
+    },
+    {
+     "pais": "Mali",
+     "persones": 399
+    }
+   ]
+  },
+  {
+   "codi": "33",
+   "nom": "Segrià",
+   "serie": {
+    "2000": {
+     "total": 165198,
+     "estrangers": 3336,
+     "pct": 2.02,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 166826,
+     "estrangers": 4166,
+     "pct": 2.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 169593,
+     "estrangers": 6746,
+     "pct": 3.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 173092,
+     "estrangers": 9952,
+     "pct": 5.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 176618,
+     "estrangers": 13377,
+     "pct": 7.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 183954,
+     "estrangers": 20449,
+     "pct": 11.12,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 187326,
+     "estrangers": 23606,
+     "pct": 12.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 190558,
+     "estrangers": 26118,
+     "pct": 13.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 197391,
+     "estrangers": 32075,
+     "pct": 16.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 203279,
+     "estrangers": 36939,
+     "pct": 18.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 205724,
+     "estrangers": 38601,
+     "pct": 18.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 207633,
+     "estrangers": 39767,
+     "pct": 19.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 209965,
+     "estrangers": 40997,
+     "pct": 19.53,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 210141,
+     "estrangers": 40924,
+     "pct": 19.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 209768,
+     "estrangers": 39605,
+     "pct": 18.88,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 209324,
+     "estrangers": 38508,
+     "pct": 18.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 208881,
+     "estrangers": 37926,
+     "pct": 18.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 208059,
+     "estrangers": 36779,
+     "pct": 17.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 208638,
+     "estrangers": 37128,
+     "pct": 17.8,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 209818,
+     "estrangers": 38507,
+     "pct": 18.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 211840,
+     "estrangers": 40674,
+     "pct": 19.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 210703,
+     "estrangers": 40666,
+     "pct": 19.3,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 211473,
+     "estrangers": 41717,
+     "pct": 19.73,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 215476,
+     "estrangers": 45019,
+     "pct": 20.89,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 217853,
+     "estrangers": 46577,
+     "pct": 21.38,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 221630,
+     "estrangers": 50099,
+     "pct": 22.6,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 10722
+    },
+    {
+     "pais": "Romania",
+     "persones": 9462
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 3861
+    },
+    {
+     "pais": "Senegal",
+     "persones": 3048
+    },
+    {
+     "pais": "Algèria",
+     "persones": 2460
+    }
+   ]
+  },
+  {
+   "codi": "34",
+   "nom": "Selva",
+   "serie": {
+    "2000": {
+     "total": 115648,
+     "estrangers": 6261,
+     "pct": 5.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 119906,
+     "estrangers": 8374,
+     "pct": 6.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 125515,
+     "estrangers": 11583,
+     "pct": 9.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 131730,
+     "estrangers": 15347,
+     "pct": 11.65,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 136738,
+     "estrangers": 17529,
+     "pct": 12.82,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 144420,
+     "estrangers": 22081,
+     "pct": 15.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 151477,
+     "estrangers": 25859,
+     "pct": 17.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 157674,
+     "estrangers": 28634,
+     "pct": 18.16,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 164646,
+     "estrangers": 33087,
+     "pct": 20.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 169389,
+     "estrangers": 36000,
+     "pct": 21.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 171037,
+     "estrangers": 36617,
+     "pct": 21.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 172280,
+     "estrangers": 36885,
+     "pct": 21.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 173518,
+     "estrangers": 37493,
+     "pct": 21.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 173128,
+     "estrangers": 37023,
+     "pct": 21.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 170249,
+     "estrangers": 33525,
+     "pct": 19.69,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 168555,
+     "estrangers": 31631,
+     "pct": 18.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 167694,
+     "estrangers": 30659,
+     "pct": 18.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 167837,
+     "estrangers": 30535,
+     "pct": 18.19,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 169029,
+     "estrangers": 31612,
+     "pct": 18.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 171617,
+     "estrangers": 33806,
+     "pct": 19.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 174638,
+     "estrangers": 36201,
+     "pct": 20.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 175335,
+     "estrangers": 35246,
+     "pct": 20.1,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 176972,
+     "estrangers": 35652,
+     "pct": 20.15,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 182614,
+     "estrangers": 39609,
+     "pct": 21.69,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 185264,
+     "estrangers": 40784,
+     "pct": 22.01,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 187308,
+     "estrangers": 41128,
+     "pct": 21.96,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 6150
+    },
+    {
+     "pais": "Romania",
+     "persones": 3627
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 3357
+    },
+    {
+     "pais": "Rússia",
+     "persones": 3186
+    },
+    {
+     "pais": "Índia",
+     "persones": 2616
+    }
+   ]
+  },
+  {
+   "codi": "35",
+   "nom": "Solsonès",
+   "serie": {
+    "2000": {
+     "total": 11483,
+     "estrangers": 350,
+     "pct": 3.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 11638,
+     "estrangers": 396,
+     "pct": 3.4,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 11792,
+     "estrangers": 561,
+     "pct": 4.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 12047,
+     "estrangers": 752,
+     "pct": 6.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 12297,
+     "estrangers": 944,
+     "pct": 7.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 12764,
+     "estrangers": 1319,
+     "pct": 10.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 13050,
+     "estrangers": 1519,
+     "pct": 11.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 13401,
+     "estrangers": 1703,
+     "pct": 12.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 13685,
+     "estrangers": 1929,
+     "pct": 14.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 13759,
+     "estrangers": 1970,
+     "pct": 14.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 13730,
+     "estrangers": 1971,
+     "pct": 14.36,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 13808,
+     "estrangers": 1996,
+     "pct": 14.46,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 13676,
+     "estrangers": 1841,
+     "pct": 13.46,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 13621,
+     "estrangers": 1824,
+     "pct": 13.39,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 13497,
+     "estrangers": 1672,
+     "pct": 12.39,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 13414,
+     "estrangers": 1535,
+     "pct": 11.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 13313,
+     "estrangers": 1474,
+     "pct": 11.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 13360,
+     "estrangers": 1393,
+     "pct": 10.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 13392,
+     "estrangers": 1427,
+     "pct": 10.66,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 13469,
+     "estrangers": 1431,
+     "pct": 10.62,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 13513,
+     "estrangers": 1479,
+     "pct": 10.95,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 13648,
+     "estrangers": 1518,
+     "pct": 11.12,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 13685,
+     "estrangers": 1583,
+     "pct": 11.57,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 13725,
+     "estrangers": 1648,
+     "pct": 12.01,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 15323,
+     "estrangers": 2086,
+     "pct": 13.61,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 15578,
+     "estrangers": 2393,
+     "pct": 15.36,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 813
+    },
+    {
+     "pais": "Romania",
+     "persones": 570
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 120
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 108
+    },
+    {
+     "pais": "Bulgària",
+     "persones": 84
+    }
+   ]
+  },
+  {
+   "codi": "36",
+   "nom": "Tarragonès",
+   "serie": {
+    "2000": {
+     "total": 178831,
+     "estrangers": 4807,
+     "pct": 2.69,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 182613,
+     "estrangers": 6620,
+     "pct": 3.63,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 188790,
+     "estrangers": 9907,
+     "pct": 5.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 196387,
+     "estrangers": 14578,
+     "pct": 7.42,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 202662,
+     "estrangers": 18582,
+     "pct": 9.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 212520,
+     "estrangers": 25378,
+     "pct": 11.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 222444,
+     "estrangers": 31515,
+     "pct": 14.17,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 231161,
+     "estrangers": 37046,
+     "pct": 16.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 241549,
+     "estrangers": 45160,
+     "pct": 18.7,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 247827,
+     "estrangers": 49395,
+     "pct": 19.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 249718,
+     "estrangers": 49749,
+     "pct": 19.92,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 250142,
+     "estrangers": 47998,
+     "pct": 19.19,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 251282,
+     "estrangers": 48287,
+     "pct": 19.22,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 251226,
+     "estrangers": 46995,
+     "pct": 18.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 250306,
+     "estrangers": 44079,
+     "pct": 17.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 249939,
+     "estrangers": 41891,
+     "pct": 16.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 249565,
+     "estrangers": 40081,
+     "pct": 16.06,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 250488,
+     "estrangers": 40023,
+     "pct": 15.98,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 252790,
+     "estrangers": 41401,
+     "pct": 16.38,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 256730,
+     "estrangers": 44452,
+     "pct": 17.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 261466,
+     "estrangers": 48162,
+     "pct": 18.42,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 262868,
+     "estrangers": 47811,
+     "pct": 18.19,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 263676,
+     "estrangers": 47069,
+     "pct": 17.85,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 270237,
+     "estrangers": 51158,
+     "pct": 18.93,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 275122,
+     "estrangers": 53767,
+     "pct": 19.54,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 279332,
+     "estrangers": 56345,
+     "pct": 20.17,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 13902
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 6234
+    },
+    {
+     "pais": "Romania",
+     "persones": 4203
+    },
+    {
+     "pais": "Itàlia",
+     "persones": 2658
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 2130
+    }
+   ]
+  },
+  {
+   "codi": "37",
+   "nom": "Terra Alta",
+   "serie": {
+    "2000": {
+     "total": 12189,
+     "estrangers": 35,
+     "pct": 0.29,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 12231,
+     "estrangers": 127,
+     "pct": 1.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 12259,
+     "estrangers": 296,
+     "pct": 2.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 12322,
+     "estrangers": 484,
+     "pct": 3.93,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 12464,
+     "estrangers": 715,
+     "pct": 5.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 12724,
+     "estrangers": 1041,
+     "pct": 8.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 12715,
+     "estrangers": 1202,
+     "pct": 9.45,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 12719,
+     "estrangers": 1283,
+     "pct": 10.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 12885,
+     "estrangers": 1572,
+     "pct": 12.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 12943,
+     "estrangers": 1717,
+     "pct": 13.27,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 12931,
+     "estrangers": 1742,
+     "pct": 13.47,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 12847,
+     "estrangers": 1797,
+     "pct": 13.99,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 12713,
+     "estrangers": 1767,
+     "pct": 13.9,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 12310,
+     "estrangers": 1525,
+     "pct": 12.39,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 12119,
+     "estrangers": 1443,
+     "pct": 11.91,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 11872,
+     "estrangers": 1332,
+     "pct": 11.22,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 11761,
+     "estrangers": 1332,
+     "pct": 11.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 11634,
+     "estrangers": 1317,
+     "pct": 11.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 11483,
+     "estrangers": 1290,
+     "pct": 11.23,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 11490,
+     "estrangers": 1407,
+     "pct": 12.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 11430,
+     "estrangers": 1448,
+     "pct": 12.67,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 11405,
+     "estrangers": 1464,
+     "pct": 12.84,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 11419,
+     "estrangers": 1567,
+     "pct": 13.72,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 11473,
+     "estrangers": 1693,
+     "pct": 14.76,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 11446,
+     "estrangers": 1755,
+     "pct": 15.33,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 11385,
+     "estrangers": 1832,
+     "pct": 16.09,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Romania",
+     "persones": 765
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 144
+    },
+    {
+     "pais": "Pakistan",
+     "persones": 132
+    },
+    {
+     "pais": "Marroc",
+     "persones": 111
+    },
+    {
+     "pais": "Regne Unit",
+     "persones": 72
+    }
+   ]
+  },
+  {
+   "codi": "38",
+   "nom": "Urgell",
+   "serie": {
+    "2000": {
+     "total": 31029,
+     "estrangers": 1317,
+     "pct": 4.24,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 31316,
+     "estrangers": 1489,
+     "pct": 4.75,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 32042,
+     "estrangers": 2167,
+     "pct": 6.76,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 32498,
+     "estrangers": 2781,
+     "pct": 8.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 33038,
+     "estrangers": 3328,
+     "pct": 10.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 34117,
+     "estrangers": 4387,
+     "pct": 12.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 34638,
+     "estrangers": 4889,
+     "pct": 14.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 35015,
+     "estrangers": 5171,
+     "pct": 14.77,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 36064,
+     "estrangers": 6169,
+     "pct": 17.11,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 36670,
+     "estrangers": 6730,
+     "pct": 18.35,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 37322,
+     "estrangers": 7184,
+     "pct": 19.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 37396,
+     "estrangers": 7177,
+     "pct": 19.19,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 36975,
+     "estrangers": 6838,
+     "pct": 18.49,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 36863,
+     "estrangers": 6846,
+     "pct": 18.57,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 36526,
+     "estrangers": 6431,
+     "pct": 17.61,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 36308,
+     "estrangers": 6183,
+     "pct": 17.03,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 36059,
+     "estrangers": 6143,
+     "pct": 17.04,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 36028,
+     "estrangers": 6026,
+     "pct": 16.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 36243,
+     "estrangers": 6362,
+     "pct": 17.55,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 36693,
+     "estrangers": 6768,
+     "pct": 18.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 37116,
+     "estrangers": 7079,
+     "pct": 19.07,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 37239,
+     "estrangers": 7065,
+     "pct": 18.97,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 37370,
+     "estrangers": 7255,
+     "pct": 19.41,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 37960,
+     "estrangers": 7785,
+     "pct": 20.51,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 38531,
+     "estrangers": 8121,
+     "pct": 21.08,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 39294,
+     "estrangers": 8781,
+     "pct": 22.35,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 2841
+    },
+    {
+     "pais": "Romania",
+     "persones": 1878
+    },
+    {
+     "pais": "Ucraïna",
+     "persones": 678
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 549
+    },
+    {
+     "pais": "Senegal",
+     "persones": 510
+    }
+   ]
+  },
+  {
+   "codi": "40",
+   "nom": "Vallès Occidental",
+   "serie": {
+    "2000": {
+     "total": 717181,
+     "estrangers": 12242,
+     "pct": 1.71,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 731844,
+     "estrangers": 18143,
+     "pct": 2.48,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 751049,
+     "estrangers": 28625,
+     "pct": 3.81,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 773800,
+     "estrangers": 42543,
+     "pct": 5.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 790432,
+     "estrangers": 52507,
+     "pct": 6.64,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 815628,
+     "estrangers": 66358,
+     "pct": 8.14,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 836077,
+     "estrangers": 78346,
+     "pct": 9.37,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 845942,
+     "estrangers": 83790,
+     "pct": 9.9,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 862369,
+     "estrangers": 95976,
+     "pct": 11.13,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 878893,
+     "estrangers": 106183,
+     "pct": 12.08,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 886530,
+     "estrangers": 107203,
+     "pct": 12.09,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 892260,
+     "estrangers": 105180,
+     "pct": 11.79,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 898173,
+     "estrangers": 102762,
+     "pct": 11.44,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 898921,
+     "estrangers": 98547,
+     "pct": 10.96,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 899532,
+     "estrangers": 92497,
+     "pct": 10.28,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 900661,
+     "estrangers": 86439,
+     "pct": 9.6,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 904240,
+     "estrangers": 86483,
+     "pct": 9.56,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 910031,
+     "estrangers": 88079,
+     "pct": 9.68,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 917905,
+     "estrangers": 92714,
+     "pct": 10.1,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 925237,
+     "estrangers": 99345,
+     "pct": 10.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 937508,
+     "estrangers": 108265,
+     "pct": 11.55,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 937386,
+     "estrangers": 107737,
+     "pct": 11.49,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 938356,
+     "estrangers": 107631,
+     "pct": 11.47,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 949026,
+     "estrangers": 115878,
+     "pct": 12.21,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 960033,
+     "estrangers": 122896,
+     "pct": 12.8,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 970228,
+     "estrangers": 128586,
+     "pct": 13.25,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 27225
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 10179
+    },
+    {
+     "pais": "Veneçuela",
+     "persones": 6357
+    },
+    {
+     "pais": "Hondures",
+     "persones": 6261
+    },
+    {
+     "pais": "Xina",
+     "persones": 6102
+    }
+   ]
+  },
+  {
+   "codi": "41",
+   "nom": "Vallès Oriental",
+   "serie": {
+    "2000": {
+     "total": 309459,
+     "estrangers": 6819,
+     "pct": 2.2,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2001": {
+     "total": 318434,
+     "estrangers": 10354,
+     "pct": 3.25,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2002": {
+     "total": 329594,
+     "estrangers": 15573,
+     "pct": 4.72,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2003": {
+     "total": 340546,
+     "estrangers": 21516,
+     "pct": 6.32,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2004": {
+     "total": 350566,
+     "estrangers": 25992,
+     "pct": 7.41,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2005": {
+     "total": 361319,
+     "estrangers": 31868,
+     "pct": 8.82,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2006": {
+     "total": 371387,
+     "estrangers": 37323,
+     "pct": 10.05,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2007": {
+     "total": 377198,
+     "estrangers": 38951,
+     "pct": 10.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2008": {
+     "total": 386465,
+     "estrangers": 43796,
+     "pct": 11.33,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2009": {
+     "total": 394061,
+     "estrangers": 47061,
+     "pct": 11.94,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2010": {
+     "total": 396691,
+     "estrangers": 46537,
+     "pct": 11.73,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2011": {
+     "total": 399900,
+     "estrangers": 44591,
+     "pct": 11.15,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2012": {
+     "total": 402632,
+     "estrangers": 43224,
+     "pct": 10.74,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2013": {
+     "total": 402989,
+     "estrangers": 41567,
+     "pct": 10.31,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2014": {
+     "total": 403623,
+     "estrangers": 38711,
+     "pct": 9.59,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2015": {
+     "total": 400375,
+     "estrangers": 35452,
+     "pct": 8.85,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2016": {
+     "total": 401338,
+     "estrangers": 34098,
+     "pct": 8.5,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2017": {
+     "total": 403259,
+     "estrangers": 32984,
+     "pct": 8.18,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2018": {
+     "total": 406289,
+     "estrangers": 34250,
+     "pct": 8.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2019": {
+     "total": 409638,
+     "estrangers": 36285,
+     "pct": 8.86,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2020": {
+     "total": 414570,
+     "estrangers": 39088,
+     "pct": 9.43,
+     "font": "Idescat, a partir del Padró continu de l'INE"
+    },
+    "2021": {
+     "total": 415315,
+     "estrangers": 38537,
+     "pct": 9.28,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2022": {
+     "total": 416758,
+     "estrangers": 38391,
+     "pct": 9.21,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2023": {
+     "total": 422149,
+     "estrangers": 42310,
+     "pct": 10.02,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2024": {
+     "total": 426653,
+     "estrangers": 44864,
+     "pct": 10.52,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    },
+    "2025": {
+     "total": 431351,
+     "estrangers": 47921,
+     "pct": 11.11,
+     "font": "Idescat, a partir del Cens de població anual de l'INE"
+    }
+   },
+   "nacionalitats": [
+    {
+     "pais": "Marroc",
+     "persones": 10005
+    },
+    {
+     "pais": "Colòmbia",
+     "persones": 3486
+    },
+    {
+     "pais": "Senegal",
+     "persones": 3012
+    },
+    {
+     "pais": "Romania",
+     "persones": 2310
+    },
+    {
+     "pais": "Xina",
+     "persones": 1992
+    }
+   ]
+  }
+ ]
+}

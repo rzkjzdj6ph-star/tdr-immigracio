@@ -1,0 +1,420 @@
+{
+ "_instruccions": [
+  "Cada font té: 'apa' (la referència en format APA 7; el text entre *asteriscs* surt en cursiva), 'url' (l'enllaç que s'obre en clicar-la, o buit), 'on' (les seccions de la web on es fa servir) i, si li falta alguna dada, 'pendent' (què falta).",
+  "Valors possibles d'on: inici, mapa, linia-temps, xifres, comparador, mites, reportatge, entrevistes, documental.",
+  "Dins de cada grup, ordena les fonts alfabèticament pel primer element (autor o títol), com demana l'APA.",
+  "Quan omplis una dada PENDENT, treu el text PENDENT de 'apa' i esborra el camp 'pendent'.",
+  "Quan publiquis les entrevistes i el documental, afegeix-los aquí (per exemple, al grup 'Entrevistes i producció pròpia')."
+ ],
+ "treball": "Cañas Vila, B. (2026). *L'impacte de la immigració a Catalunya: dades, percepció i discurs polític* [Treball de recerca de batxillerat, Col·legi La Presentació, Arenys de Mar].",
+ "grups": [
+  {
+   "id": "dades",
+   "titol": "Dades estadístiques oficials",
+   "fonts": [
+    {
+     "apa": "Centre d'Estudis d'Opinió. (2025). [Enquesta sobre la percepció de la immigració]. PENDENT",
+     "url": "",
+     "on": [
+      "mites"
+     ],
+     "pendent": "Falta la referència original de l'enquesta del CEO (ara només es cita a través de l'Ara)."
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-a). *Població a 1 de gener. Per nacionalitat (continents) i sexe* [Conjunt de dades, padró municipal d'habitants 2000–2020, taula pmh/680/690]. Recuperat el 15 de desembre de 2026, de https://www.idescat.cat/dades/taules/",
+     "url": "https://www.idescat.cat/dades/taules/",
+     "on": [
+      "inici",
+      "mapa",
+      "linia-temps",
+      "xifres",
+      "comparador"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-b). *Població. Per nacionalitat (continents)* [Conjunt de dades, cens de població 2021–2025, taula censph/478/502]. Recuperat el 15 de desembre de 2026, de https://www.idescat.cat/dades/taules/",
+     "url": "https://www.idescat.cat/dades/taules/",
+     "on": [
+      "inici",
+      "mapa",
+      "linia-temps",
+      "xifres",
+      "comparador"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-c). *Població estrangera. Per país de nacionalitat i sexe (2021–)* [Conjunt de dades, taula censph/6000/28801]. Recuperat el 15 de desembre de 2026, de https://www.idescat.cat/dades/taules/",
+     "url": "https://www.idescat.cat/dades/taules/",
+     "on": [
+      "xifres",
+      "comparador"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-d). *Població. Per lloc de naixement (continents) i nacionalitat (2021–)* [Conjunt de dades, taula censph/5990/25049]. Recuperat el 15 de desembre de 2026, de https://www.idescat.cat/dades/taules/",
+     "url": "https://www.idescat.cat/dades/taules/",
+     "on": [
+      "xifres"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-e). *Nascuts vius. Per sexe del nadó i nacionalitat de la mare* [Conjunt de dades, taula naix/6393/6383]. Recuperat el 15 de desembre de 2026, de https://www.idescat.cat/dades/taules/",
+     "url": "https://www.idescat.cat/dades/taules/",
+     "on": [
+      "xifres"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-f). *Sèrie de població total i població estrangera* [Conjunt de dades]. Recuperat el 15 de desembre de 2026, de https://www.idescat.cat/poblacioestrangera/?b=0",
+     "url": "https://www.idescat.cat/poblacioestrangera/?b=0",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (s.d.-g). *Estadística de serveis penitenciaris, rehabilitació i mesures penals alternatives* [Conjunt de dades]. Recuperat el 15 de desembre de 2026, de https://idescat.cat/pub/?id=prec",
+     "url": "https://idescat.cat/pub/?id=prec",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (2026a, 25 de febrer). *Cens de població i habitatges. 2025. Població estrangera*. https://www.idescat.cat/novetats/?id=5485",
+     "url": "https://www.idescat.cat/novetats/?id=5485",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (2026b, 16 de juliol). *Estadística de naixements. 2025. Dades provisionals*. https://idescat.cat/novetats/?id=5640",
+     "url": "https://idescat.cat/novetats/?id=5640",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Institut d'Estadística de Catalunya. (2025, 18 de juliol). *Estadística de naixements. Dades provisionals. 2024* [Nota de premsa]. Generalitat de Catalunya. https://govern.cat/govern/docs/2025/07/18/09/35/80eaac93-c37e-4104-80b4-821767dafd54.pdf",
+     "url": "https://govern.cat/govern/docs/2025/07/18/09/35/80eaac93-c37e-4104-80b4-821767dafd54.pdf",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Instituto Nacional de Estadística. (s.d.). *Estadística continua de población. Población residente por fecha, sexo y nacionalidad* [Conjunt de dades, sèries ECP4961 i ECP4901]. Recuperat el 15 de desembre de 2026, de https://www.ine.es/dynt3/inebase/es/index.htm?padre=10358",
+     "url": "https://www.ine.es/dynt3/inebase/es/index.htm?padre=10358",
+     "on": [
+      "xifres"
+     ]
+    },
+    {
+     "apa": "Instituto Nacional de Estadística. (2025). *Estadística de la población condenada adulta. Personas condenadas según sexo y nacionalidad, por comunidad autónoma* [Conjunt de dades, taula 25704]. Recuperat el 16 de desembre de 2026, de https://www.ine.es/jaxiT3/Tabla.htm?t=25704",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=25704",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Ministerio de Inclusión, Seguridad Social y Migraciones. (2026, 16 de gener). *La Seguretat Social suma més de 800.000 afiliats estrangers des de la reforma laboral i tanca 2025 en màxims històrics* [Nota de premsa]. https://inclusion.gob.es/ca/web/guest/w/la-seguridad-social-suma-mas-de-800.000-afiliados-extranjeros-desde-la-reforma-laboral-y-cierra-2025-en-maximos-historicos",
+     "url": "https://inclusion.gob.es/ca/web/guest/w/la-seguridad-social-suma-mas-de-800.000-afiliados-extranjeros-desde-la-reforma-laboral-y-cierra-2025-en-maximos-historicos",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Ministerio de Sanidad. (2026, 1 de juny). *Los migrantes están más sanos y consumen menos recursos sanitarios que los españoles* [Nota de premsa]. https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6924",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6924",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Observatori del Treball i Model Productiu. (2024, 25 d'octubre). *Resum de resultats de l'EPA. 3r trimestre 2024*. Generalitat de Catalunya. https://govern.cat/govern/docs/2024/10/25/14/36/dcbc23fa-1a0c-487c-8579-dc8ac928dd71.pdf",
+     "url": "https://govern.cat/govern/docs/2024/10/25/14/36/dcbc23fa-1a0c-487c-8579-dc8ac928dd71.pdf",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Servicio Público de Empleo Estatal. (2025). *Informe del mercado de trabajo de las personas extranjeras 2025*. https://sepe.es/dctm/informes:09019af4802632ec/RElTRVdFQg==/4481-2.pdf",
+     "url": "https://sepe.es/dctm/informes:09019af4802632ec/RElTRVdFQg==/4481-2.pdf",
+     "on": [
+      "mites"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estudis",
+   "titol": "Estudis i informes",
+   "fonts": [
+    {
+     "apa": "Gálvez-Iniesta, I. (2025). *Inmigración y mercado de trabajo: revisión y evidencia para España* (Estudios sobre la Economía Española 2025/15). Fedea. https://documentos.fedea.net/pubs/eee/2025/eee2025-15.pdf",
+     "url": "https://documentos.fedea.net/pubs/eee/2025/eee2025-15.pdf",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Instituto Santalucía. (2026). *Análisis de algunos efectos económicos de la inmigración en España* [Informe]. https://institutosantalucia.es/wp-content/uploads/2026/03/informe-efectos-economicos-inmigracion-espana.pdf",
+     "url": "https://institutosantalucia.es/wp-content/uploads/2026/03/informe-efectos-economicos-inmigracion-espana.pdf",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Organisation for Economic Co-operation and Development. (2021). *International migration outlook 2021*. OECD Publishing. https://doi.org/10.1787/29f23e9d-en",
+     "url": "https://doi.org/10.1787/29f23e9d-en",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Universidad Carlos III de Madrid. (2026). *Une étude de l'UC3M analyse les niveaux de délinquance par nationalité et démystifie son lien avec l'immigration* [Nota de premsa]. https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/doc_estudio-inmigracion-uc3m_fr/inmigration_uc3m_fr.pdf",
+     "url": "https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/doc_estudio-inmigracion-uc3m_fr/inmigration_uc3m_fr.pdf",
+     "on": [
+      "mites"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "normativa",
+   "titol": "Normativa",
+   "fonts": [
+    {
+     "apa": "Decisión de Ejecución (UE) 2022/382 del Consejo, de 4 de marzo de 2022, por la que se constata la existencia de una afluencia masiva de personas desplazadas procedentes de Ucrania en el sentido del artículo 5 de la Directiva 2001/55/CE y con el efecto de que se inicie la protección temporal. *Diario Oficial de la Unión Europea*, L 71, de 4 de març de 2022. https://eur-lex.europa.eu/eli/dec_impl/2022/382/oj",
+     "url": "https://eur-lex.europa.eu/eli/dec_impl/2022/382/oj",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Ley Orgánica 2/2009, de 11 de diciembre, de reforma de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social. *Boletín Oficial del Estado*, 299, de 12 de desembre de 2009. https://www.boe.es/buscar/act.php?id=BOE-A-2009-19949",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-19949",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social. *Boletín Oficial del Estado*, 10, de 12 de gener de 2000. https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Llei 10/2010, del 7 de maig, d'acollida de les persones immigrades i de les retornades a Catalunya. *Boletín Oficial del Estado*, 139, de 8 de juny de 2010. https://www.boe.es/buscar/act.php?id=BOE-A-2010-9107",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9107",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto 1155/2024, de 19 de noviembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social. *Boletín Oficial del Estado*, 280, de 20 de novembre de 2024. https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto 2393/2004, de 30 de diciembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social. *Boletín Oficial del Estado*, 6, de 7 de gener de 2005. https://www.boe.es/buscar/act.php?id=BOE-A-2005-323",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-323",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto 316/2026, de 14 de abril, por el que se modifica el Real Decreto 1155/2024, de 19 de noviembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social. *Boletín Oficial del Estado*, 92, de 15 d'abril de 2026. https://www.boe.es/buscar/act.php?id=BOE-A-2026-8284",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8284",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionada por el COVID-19. *Boletín Oficial del Estado*, 67, de 14 de març de 2020. https://www.boe.es/buscar/act.php?id=BOE-A-2020-3692",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-3692",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto-ley 16/2012, de 20 de abril, de medidas urgentes para garantizar la sostenibilidad del Sistema Nacional de Salud y mejorar la calidad y seguridad de sus prestaciones. *Boletín Oficial del Estado*, 98, de 24 d'abril de 2012. https://www.boe.es/buscar/act.php?id=BOE-A-2012-5403",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5403",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad en el empleo y la transformación del mercado de trabajo. *Boletín Oficial del Estado*, 313, de 30 de desembre de 2021. https://www.boe.es/buscar/act.php?id=BOE-A-2021-21788",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21788",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Real Decreto-ley 7/2018, de 27 de julio, sobre el acceso universal al Sistema Nacional de Salud. *Boletín Oficial del Estado*, 183, de 30 de juliol de 2018. https://www.boe.es/buscar/act.php?id=BOE-A-2018-10752",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-10752",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Tratado entre los Estados miembros de la Unión Europea y la República de Bulgaria y Rumanía relativo a la adhesión de la República de Bulgaria y de Rumanía a la Unión Europea. *Diario Oficial de la Unión Europea*, L 157, de 21 de juny de 2005. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ:L:2005:157:TOC",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ:L:2005:157:TOC",
+     "on": [
+      "linia-temps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "premsa",
+   "titol": "Articles de premsa",
+   "fonts": [
+    {
+     "apa": "Catalunya trenca la dinàmica negativa de la natalitat per primer cop des del 2008. (2026, 16 de juliol). *Nació Digital*. https://naciodigital.cat/societat/catalunya-trenca-la-dinamica-negativa-de-la-natalitat-per-primer-cop-des-del-2008.html",
+     "url": "https://naciodigital.cat/societat/catalunya-trenca-la-dinamica-negativa-de-la-natalitat-per-primer-cop-des-del-2008.html",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "La criminalitat cau un 7,4% a Catalunya però pugen els assassinats. (2026, 17 de setembre). *Nació Digital*. https://naciodigital.cat/societat/la-criminalitat-cau-un-74-a-catalunya-pero-puja-la-ciberdelinqencia.html",
+     "url": "https://naciodigital.cat/societat/la-criminalitat-cau-un-74-a-catalunya-pero-puja-la-ciberdelinqencia.html",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Datos secretos de los Mossos: 46.996 detenciones en 2024, el 65% de extranjeros. (2025). *El Caso*. https://elcaso.elnacional.cat/es/noticias/datos-secretos-mossos-descubierto-46996-detenciones-en-2024-65-extranjeros_1515532102.html",
+     "url": "https://elcaso.elnacional.cat/es/noticias/datos-secretos-mossos-descubierto-46996-detenciones-en-2024-65-extranjeros_1515532102.html",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "Garrido Granger, G. (2026, 5 de març). Half of Catalans believe there is more immigration than there actually is. *Ara*. https://en.ara.cat/society/half-of-catalans-believe-there-is-more-immigration-than-there-actually-is_1_5669679.html",
+     "url": "https://en.ara.cat/society/half-of-catalans-believe-there-is-more-immigration-than-there-actually-is_1_5669679.html",
+     "on": [
+      "mites"
+     ]
+    },
+    {
+     "apa": "El partit d'extrema dreta Aliança Catalana irromp al Parlament amb 2 diputats. (2024). *3Cat*. https://www.3cat.cat/3catinfo/el-partir-dextrema-dreta-dalianca-catalana-irromp-al-parlament-amb-2-diputats/noticia/3292332/",
+     "url": "https://www.3cat.cat/3catinfo/el-partir-dextrema-dreta-dalianca-catalana-irromp-al-parlament-amb-2-diputats/noticia/3292332/",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "La regularización de extranjeros añade 46.839 afiliados a la Seguridad Social en Cataluña. (2026, 4 d'agost). *Ara*. https://es.ara.cat/economia/mercado-laboral/regularizacion-extranjeros-anade-46-839-afiliados-seguridad-social-cataluna_1_5816470.html",
+     "url": "https://es.ara.cat/economia/mercado-laboral/regularizacion-extranjeros-anade-46-839-afiliados-seguridad-social-cataluna_1_5816470.html",
+     "on": [
+      "linia-temps"
+     ]
+    },
+    {
+     "apa": "Vázquez-Grenno, J. (2025, 12 de desembre). Inmigración y estado del bienestar: un impacto mínimo. *Ara*. https://es.ara.cat/opinion/inmigracion-bienestar-impacto-minimo_129_5590595.html",
+     "url": "https://es.ara.cat/opinion/inmigracion-bienestar-impacto-minimo_129_5590595.html",
+     "on": [
+      "mites"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fotos",
+   "titol": "Fotografies",
+   "fonts": [
+    {
+     "apa": "[Fotografia de l'article «Catalunya, al mirall de la immigració»]. (2015, 12 de novembre). *Blog de Cristianisme i Justícia*. https://blog.cristianismeijusticia.net/ca/2015/11/12/cataluna-ante-el-espejo-de-la-inmigracion",
+     "url": "https://blog.cristianismeijusticia.net/ca/2015/11/12/cataluna-ante-el-espejo-de-la-inmigracion",
+     "on": [
+      "reportatge"
+     ]
+    },
+    {
+     "apa": "[Fotografia de l'article «El alcalde de Badalona pide a Rajoy que impulse una ley para prohibir el burka»]. (2013, 1 d'abril). *El Mundo*. https://www.elmundo.es/elmundo/2013/04/01/barcelona/1364806340.html",
+     "url": "https://www.elmundo.es/elmundo/2013/04/01/barcelona/1364806340.html",
+     "on": [
+      "reportatge"
+     ]
+    },
+    {
+     "apa": "[Fotografia de persones ferides a la Rambla de Barcelona]. (s.d.). *Diario de León*. https://imagenes.diariodeleon.es/files/image_media_main_desktop/uploads/2024/01/20/65aba129eb584.jpeg",
+     "url": "https://imagenes.diariodeleon.es/files/image_media_main_desktop/uploads/2024/01/20/65aba129eb584.jpeg",
+     "on": [
+      "reportatge"
+     ],
+     "pendent": "Falta l'autor, la data i l'article del Diario de León on surt la foto."
+    },
+    {
+     "apa": "Garcia, A. (2025, 30 de setembre). [Fotografia de l'article «Los inmigrantes ya son mayoría entre la población joven de Barcelona»]. *El País*. https://elpais.com/espana/catalunya/2025-09-30/los-inmigrantes-ya-son-mayoria-entre-la-poblacion-joven-de-barcelona.html",
+     "url": "https://elpais.com/espana/catalunya/2025-09-30/los-inmigrantes-ya-son-mayoria-entre-la-poblacion-joven-de-barcelona.html",
+     "on": [
+      "reportatge"
+     ]
+    },
+    {
+     "apa": "Melcion, F. (2026, 8 de juliol). [Fotografia de l'article «Cataluña, nación de inmigrantes»]. *Ara*. https://es.ara.cat/cultura/leer/cataluna-nacion-inmigrantes_129_5792483.html",
+     "url": "https://es.ara.cat/cultura/leer/cataluna-nacion-inmigrantes_129_5792483.html",
+     "on": [
+      "reportatge"
+     ]
+    },
+    {
+     "apa": "Nacions Unides. (s.d.). [Fotografia de la pàgina «Migración internacional»]. https://www.un.org/es/global-issues/migration",
+     "url": "https://www.un.org/es/global-issues/migration",
+     "on": [
+      "reportatge"
+     ]
+    },
+    {
+     "apa": "Solsona, R. (2026, 8 d'abril). [Fotografia de l'article «El Ayuntamiento de València elimina la plaza de abogado de su Centro de Atención a la Inmigración justo antes de la regularización»; Europa Press]. *El País*. https://elpais.com/espana/comunidad-valenciana/2026-04-08/el-ayuntamiento-de-valencia-elimina-la-unica-plaza-de-abogado-de-su-centro-de-atencion-a-la-inmigracion-justo-antes-de-la-regularizacion.html",
+     "url": "https://elpais.com/espana/comunidad-valenciana/2026-04-08/el-ayuntamiento-de-valencia-elimina-la-unica-plaza-de-abogado-de-su-centro-de-atencion-a-la-inmigracion-justo-antes-de-la-regularizacion.html",
+     "on": [
+      "reportatge"
+     ]
+    },
+    {
+     "apa": "Sopena, L. (2026, 25 d'octubre). [Fotografia de l'article «Los disturbios en Barcelona se difundieron a través de TikTok y sorprendieron a los Mossos por su \"violencia extrema\"»; Europa Press]. *RTVE*. https://www.rtve.es/noticias/20261025/disturbios-barcelona-difundieron-tiktok-sorprendieron-mossos-violencia-extrema/17282446.shtml",
+     "url": "https://www.rtve.es/noticias/20261025/disturbios-barcelona-difundieron-tiktok-sorprendieron-mossos-violencia-extrema/17282446.shtml",
+     "on": [
+      "reportatge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartografia",
+   "titol": "Cartografia i programari",
+   "fonts": [
+    {
+     "apa": "Bostock, M. (2019). *TopoJSON Client* (versió 3.1.0) [Programari]. https://github.com/topojson/topojson-client",
+     "url": "https://github.com/topojson/topojson-client",
+     "on": [
+      "mapa"
+     ]
+    },
+    {
+     "apa": "Bostock, M. (2023). *D3.js* (versió 7.9.0) [Programari]. https://d3js.org",
+     "url": "https://d3js.org",
+     "on": [
+      "mapa",
+      "linia-temps",
+      "xifres",
+      "comparador"
+     ]
+    },
+    {
+     "apa": "Institut Cartogràfic i Geològic de Catalunya. (2026). *Divisions administratives v2r2* (escala 1:1.000.000) [Conjunt de dades, llicència CC BY 4.0]. https://datacloud.icgc.cat/datacloud/divisions-administratives/json_unzip/",
+     "url": "https://datacloud.icgc.cat/datacloud/divisions-administratives/json_unzip/",
+     "on": [
+      "mapa",
+      "comparador"
+     ]
+    }
+   ]
+  }
+ ]
+}

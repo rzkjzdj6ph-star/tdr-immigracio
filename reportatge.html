@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reportatge fotogràfic · Immigració a Catalunya</title>
+  <meta name="description" content="Reportatge fotogràfic del treball de recerca sobre la immigració a Catalunya.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="reportatge">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">07 · Reportatge fotogràfic</p>
+    <h1>Reportatge fotogràfic</h1>
+    <p class="entrada" id="rp-intro"></p>
+  </header>
+
+  <section class="contenidor rp-app">
+    <div class="mt-llegenda" id="rp-temes" role="group" aria-label="Filtra per tema"></div>
+    <ul class="rp-galeria" id="rp-galeria"></ul>
+  </section>
+
+  <section class="contenidor">
+    <aside class="rp-nota" aria-labelledby="rp-nota-titol">
+      <h2 id="rp-nota-titol">Sobre aquestes fotos</h2>
+      <p><strong>Fotos de premsa.</strong> Els drets són dels seus autors i mitjans. Es fan servir només per il·lustrar aquest treball escolar, amb el crèdit i l'enllaç a l'article original.</p>
+      <p><strong>Fotos pròpies.</strong> Només es publiquen fotos on es reconegui una persona si aquesta persona hi ha donat permís (si és menor, la mare, el pare o el tutor legal). Les que encara no en tenen es mostren difuminades.</p>
+      <p>Si surts en alguna foto o en tens els drets i vols que la retirem, escriu a l'autor del treball o al centre i la traurem.</p>
+    </aside>
+  </section>
+</main>
+
+<dialog class="rp-visor" id="rp-visor" aria-labelledby="rp-v-titol">
+  <div class="rp-visor__barra">
+    <span class="rp-visor__comptador" id="rp-v-comptador"></span>
+    <button type="button" class="rp-visor__boto" id="rp-v-tanca" aria-label="Tanca el visor">✕</button>
+  </div>
+  <div class="rp-visor__escena" id="rp-v-escena">
+    <button type="button" class="rp-visor__boto rp-visor__ant" id="rp-v-ant" aria-label="Foto anterior">‹</button>
+    <figure class="rp-visor__figura">
+      <img id="rp-v-img" alt="">
+      <p class="rp-visor__avis" id="rp-v-avis" hidden>Foto difuminada: hi surten persones identificables i encara no hi ha el seu permís.</p>
+    </figure>
+    <button type="button" class="rp-visor__boto rp-visor__seg" id="rp-v-seg" aria-label="Foto següent">›</button>
+  </div>
+  <div class="rp-visor__peu">
+    <h2 id="rp-v-titol"></h2>
+    <p id="rp-v-peu"></p>
+    <p class="rp-visor__meta" id="rp-v-meta"></p>
+  </div>
+</dialog>
+
+<script src="js/comu.js"></script>
+<script src="js/reportatge.js"></script>
+</body>
+</html>

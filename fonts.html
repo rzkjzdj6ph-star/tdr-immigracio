@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fonts · Immigració a Catalunya</title>
+  <meta name="description" content="Fonts i referències (APA 7) de la web del treball de recerca sobre la immigració a Catalunya.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="fonts">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">10 · Fonts</p>
+    <h1>Fonts</h1>
+    <p class="entrada">D'on surten totes les dades, les lleis, els articles i les fotografies d'aquesta web. Les referències segueixen l'estil APA (7a edició).</p>
+  </header>
+
+  <section class="contenidor fn-app">
+    <div class="fn-treball">
+      <h2 class="mt-sub">Com citar el treball</h2>
+      <p class="fn-apa" id="fn-treball"></p>
+    </div>
+
+    <div class="fn-eines">
+      <label class="fn-cerca">
+        <span class="visualment-amagat">Cerca una font</span>
+        <input type="search" id="fn-cerca" placeholder="Cerca (Idescat, BOE, Ara…)" autocomplete="off">
+      </label>
+      <div class="mt-llegenda" id="fn-filtres" role="group" aria-label="Filtra per secció de la web"></div>
+    </div>
+    <p class="fn-recompte" id="fn-recompte" aria-live="polite"></p>
+
+    <div id="fn-llista"></div>
+
+    <aside class="rp-nota">
+      <h2>Sobre les dades</h2>
+      <p>Les xifres de població estrangera fins al 2020 provenen del padró continu, i a partir del 2021, del cens de població anual. Per això les dues sèries no són del tot comparables. Les fonts marcades amb <span class="pendent">PENDENT</span> encara s'han de completar.</p>
+    </aside>
+  </section>
+</main>
+
+<script src="js/comu.js"></script>
+<script src="js/fonts.js"></script>
+</body>
+</html>

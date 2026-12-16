@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catalunya en xifres · Immigració a Catalunya</title>
+  <meta name="description" content="Infografia amb les dades principals de la població estrangera a Catalunya: evolució, nacionalitats, territori i comparació amb Espanya.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="xifres">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">04 · Catalunya en xifres</p>
+    <h1>La immigració a Catalunya, en quatre mirades</h1>
+    <p class="entrada">Quanta gent és, com ha canviat, d'on ve, on viu i quin pes té comparat amb Espanya. Passa el dit o el ratolí per sobre dels gràfics per veure'n els valors.</p>
+  </header>
+
+  <!-- Xifres destacades -->
+  <section class="contenidor xf-destacades" aria-label="Xifres destacades" id="destacades"></section>
+
+  <!-- 1. Evolució -->
+  <section class="contenidor xf-bloc revela" aria-labelledby="t-evolucio">
+    <div class="xf-bloc__cap">
+      <p class="avantitol">1 · Evolució</p>
+      <h2 id="t-evolucio">De l'1 de cada 34 a gairebé 1 de cada 5</h2>
+      <p class="xf-bloc__text" id="text-evolucio"></p>
+    </div>
+    <div class="xf-controls">
+      <div class="commutador commutador--petit" role="radiogroup" aria-label="Unitat del gràfic">
+        <button type="button" role="radio" aria-checked="true" data-mode="pct">% de la població</button>
+        <button type="button" role="radio" aria-checked="false" data-mode="abs">Nombre de persones</button>
+      </div>
+    </div>
+    <figure class="xf-figura">
+      <div class="xf-llegenda" id="llegenda-evolucio"></div>
+      <div class="xf-grafic" id="g-evolucio"></div>
+      <figcaption class="xf-peu" id="peu-evolucio"></figcaption>
+      <details class="xf-taula"><summary>Veure les dades en una taula</summary><div id="taula-evolucio"></div></details>
+    </figure>
+  </section>
+
+  <!-- 2. Nacionalitats -->
+  <section class="contenidor xf-bloc revela" aria-labelledby="t-nac">
+    <div class="xf-bloc__cap">
+      <p class="avantitol">2 · D'on venen</p>
+      <h2 id="t-nac">Les deu nacionalitats estrangeres més nombroses</h2>
+      <p class="xf-bloc__text" id="text-nac"></p>
+    </div>
+    <figure class="xf-figura">
+      <div class="xf-grafic" id="g-nac"></div>
+      <figcaption class="xf-peu" id="peu-nac"></figcaption>
+    </figure>
+  </section>
+
+  <!-- 3. Territori -->
+  <section class="contenidor xf-bloc revela" aria-labelledby="t-terr">
+    <div class="xf-bloc__cap">
+      <p class="avantitol">3 · On viuen</p>
+      <h2 id="t-terr">El pes de la població estrangera canvia molt d'una comarca a l'altra</h2>
+      <p class="xf-bloc__text" id="text-terr"></p>
+    </div>
+    <div class="xf-dos">
+      <figure class="xf-figura">
+        <h3 class="xf-subtitol">Les 5 comarques amb més percentatge</h3>
+        <div class="xf-grafic" id="g-mes"></div>
+      </figure>
+      <figure class="xf-figura">
+        <h3 class="xf-subtitol">Les 5 comarques amb menys percentatge</h3>
+        <div class="xf-grafic" id="g-menys"></div>
+      </figure>
+    </div>
+    <p class="xf-peu" id="peu-terr"></p>
+    <p><a class="boto boto--buit" href="mapa.html">Explora-ho al mapa</a></p>
+  </section>
+
+  <!-- 4. Pes demogràfic -->
+  <section class="contenidor xf-bloc revela" aria-labelledby="t-pes">
+    <div class="xf-bloc__cap">
+      <p class="avantitol">4 · Quin pes té</p>
+      <h2 id="t-pes">Catalunya, Espanya i els naixements</h2>
+      <p class="xf-bloc__text">Tres maneres de mesurar el pes de la població d'origen estranger. Cada barra va del 0 al 100%.</p>
+    </div>
+    <div class="xf-pes" id="pes"></div>
+    <p class="xf-peu" id="peu-pes"></p>
+  </section>
+
+  <section class="contenidor mapa-notes">
+    <details>
+      <summary>Com s'han de llegir aquestes dades</summary>
+      <ul id="xf-notes"></ul>
+    </details>
+  </section>
+</main>
+
+<div class="xf-tooltip" id="xf-tooltip" role="status" hidden></div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="js/comu.js"></script>
+<script src="js/xifres.js"></script>
+</body>
+</html>

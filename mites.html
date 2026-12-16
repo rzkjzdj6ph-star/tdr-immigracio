@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mites i dades · Immigració a Catalunya</title>
+  <meta name="description" content="Set afirmacions freqüents sobre la immigració a Catalunya contrastades amb dades oficials, amb la font i les limitacions de cada dada.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="mites">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">06 · Mites i dades</p>
+    <h1>Mites i dades</h1>
+    <p class="entrada">Set afirmacions que se senten sovint sobre la immigració, comparades amb les dades. Cada una té un veredicte, les xifres amb la font i l'any, el context per entendre-les i què no podem saber amb aquestes dades.</p>
+  </header>
+
+  <section class="contenidor mt-intro">
+    <div class="mt-llegenda" id="mt-llegenda" role="group" aria-label="Filtra per veredicte"></div>
+    <p class="mt-avis">Un veredicte no és una opinió sobre ningú: diu què mostren les dades disponibles i fins on arriben. Les dades marcades com a <span class="mt-tipus mt-tipus--filtrat">informe filtrat</span> provenen de documents interns que no s'han publicat oficialment.</p>
+  </section>
+
+  <section class="contenidor mt-llista" id="mt-llista" aria-live="polite"></section>
+
+  <section class="contenidor mapa-notes">
+    <details>
+      <summary>Com s'han triat i valorat aquestes afirmacions</summary>
+      <ul>
+        <li>Són afirmacions que surten al debat públic, a l'enquesta i a les entrevistes del treball de recerca. Cada una s'analitza en l'apartat del treball que s'hi indica.</li>
+        <li>S'han fet servir primer dades oficials (Idescat, INE, ministeris, Generalitat). Quan no n'hi ha, s'indica si la dada ve d'un estudi, d'un mitjà de comunicació o d'un informe filtrat.</li>
+        <li>Quan una dada no s'ha pogut confirmar amb una font fiable, hi posa <span class="pendent">PENDENT</span>.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<script src="js/comu.js"></script>
+<script src="js/mites.js"></script>
+</body>
+</html>

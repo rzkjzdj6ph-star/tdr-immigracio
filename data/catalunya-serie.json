@@ -1,0 +1,537 @@
+{
+ "descripcio": "Població total i població de nacionalitat estrangera a 1 de gener.",
+ "definicio": "Població estrangera = població total menys població de nacionalitat espanyola.",
+ "fonts": {
+  "2000-2020": "Idescat, a partir del Padró continu de l'INE",
+  "2021-2025": "Idescat, a partir del Cens de població anual de l'INE"
+ },
+ "avis_serie": "El 2021 canvia la font (del padró continu al cens anual). Les xifres d'aquell any no són exactament comparables amb les de l'any anterior.",
+ "url": "https://www.idescat.cat/dades/taules/",
+ "descarregat": "2026-12-15",
+ "darrer_any": 2025,
+ "serie": {
+  "2000": {
+   "total": 6261999,
+   "estrangers": 181590,
+   "pct": 2.9,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2001": {
+   "total": 6361365,
+   "estrangers": 257320,
+   "pct": 4.05,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2002": {
+   "total": 6506440,
+   "estrangers": 382020,
+   "pct": 5.87,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2003": {
+   "total": 6704146,
+   "estrangers": 543008,
+   "pct": 8.1,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2004": {
+   "total": 6813319,
+   "estrangers": 642846,
+   "pct": 9.44,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2005": {
+   "total": 6995206,
+   "estrangers": 798904,
+   "pct": 11.42,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2006": {
+   "total": 7134697,
+   "estrangers": 913757,
+   "pct": 12.81,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2007": {
+   "total": 7210508,
+   "estrangers": 972507,
+   "pct": 13.49,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2008": {
+   "total": 7364078,
+   "estrangers": 1103790,
+   "pct": 14.99,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2009": {
+   "total": 7475420,
+   "estrangers": 1189279,
+   "pct": 15.91,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2010": {
+   "total": 7512381,
+   "estrangers": 1198538,
+   "pct": 15.95,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2011": {
+   "total": 7539618,
+   "estrangers": 1185852,
+   "pct": 15.73,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2012": {
+   "total": 7570908,
+   "estrangers": 1186779,
+   "pct": 15.68,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2013": {
+   "total": 7553650,
+   "estrangers": 1158472,
+   "pct": 15.34,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2014": {
+   "total": 7518903,
+   "estrangers": 1089214,
+   "pct": 14.49,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2015": {
+   "total": 7508106,
+   "estrangers": 1028069,
+   "pct": 13.69,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2016": {
+   "total": 7522596,
+   "estrangers": 1023398,
+   "pct": 13.6,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2017": {
+   "total": 7555830,
+   "estrangers": 1041362,
+   "pct": 13.78,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2018": {
+   "total": 7600065,
+   "estrangers": 1082099,
+   "pct": 14.24,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2019": {
+   "total": 7675217,
+   "estrangers": 1159427,
+   "pct": 15.11,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2020": {
+   "total": 7780479,
+   "estrangers": 1260619,
+   "pct": 16.2,
+   "font": "Idescat, a partir del Padró continu de l'INE"
+  },
+  "2021": {
+   "total": 7749896,
+   "estrangers": 1230304,
+   "pct": 15.88,
+   "font": "Idescat, a partir del Cens de població anual de l'INE"
+  },
+  "2022": {
+   "total": 7761823,
+   "estrangers": 1235672,
+   "pct": 15.92,
+   "font": "Idescat, a partir del Cens de població anual de l'INE"
+  },
+  "2023": {
+   "total": 7901963,
+   "estrangers": 1361981,
+   "pct": 17.24,
+   "font": "Idescat, a partir del Cens de població anual de l'INE"
+  },
+  "2024": {
+   "total": 8012231,
+   "estrangers": 1444192,
+   "pct": 18.02,
+   "font": "Idescat, a partir del Cens de població anual de l'INE"
+  },
+  "2025": {
+   "total": 8124126,
+   "estrangers": 1522819,
+   "pct": 18.74,
+   "font": "Idescat, a partir del Cens de població anual de l'INE"
+  }
+ },
+ "nacionalitats": {
+  "any": 2025,
+  "font": "Idescat, a partir del Cens de població anual de l'INE",
+  "llista": [
+   {
+    "pais": "Marroc",
+    "persones": 252843
+   },
+   {
+    "pais": "Colòmbia",
+    "persones": 107178
+   },
+   {
+    "pais": "Itàlia",
+    "persones": 91925
+   },
+   {
+    "pais": "Romania",
+    "persones": 84842
+   },
+   {
+    "pais": "Xina",
+    "persones": 67739
+   },
+   {
+    "pais": "Hondures",
+    "persones": 65502
+   },
+   {
+    "pais": "Pakistan",
+    "persones": 63296
+   },
+   {
+    "pais": "Perú",
+    "persones": 56895
+   },
+   {
+    "pais": "Veneçuela",
+    "persones": 49312
+   },
+   {
+    "pais": "Ucraïna",
+    "persones": 40705
+   }
+  ]
+ },
+ "nascuts_estranger": {
+  "font": "Idescat, a partir del Cens de població anual de l'INE",
+  "serie": {
+   "2021": {
+    "total": 7749896,
+    "nascuts_estranger": 1572896,
+    "pct": 20.3
+   },
+   "2022": {
+    "total": 7761823,
+    "nascuts_estranger": 1609112,
+    "pct": 20.73
+   },
+   "2023": {
+    "total": 7901963,
+    "nascuts_estranger": 1774641,
+    "pct": 22.46
+   },
+   "2024": {
+    "total": 8012231,
+    "nascuts_estranger": 1906832,
+    "pct": 23.8
+   },
+   "2025": {
+    "total": 8124126,
+    "nascuts_estranger": 2039015,
+    "pct": 25.1
+   }
+  }
+ },
+ "naixements": {
+  "font": "Idescat, Estadística de naixements",
+  "nota": "Nascuts vius de mares residents a Catalunya, segons la nacionalitat de la mare.",
+  "serie": {
+   "2000": {
+    "mare_espanyola": 57782,
+    "mare_estrangera": 5707,
+    "total": 63489,
+    "pct_mare_estrangera": 8.99
+   },
+   "2001": {
+    "mare_espanyola": 57545,
+    "mare_estrangera": 7177,
+    "total": 64722,
+    "pct_mare_estrangera": 11.09
+   },
+   "2002": {
+    "mare_espanyola": 58847,
+    "mare_estrangera": 9468,
+    "total": 68315,
+    "pct_mare_estrangera": 13.86
+   },
+   "2003": {
+    "mare_espanyola": 61004,
+    "mare_estrangera": 11976,
+    "total": 72980,
+    "pct_mare_estrangera": 16.41
+   },
+   "2004": {
+    "mare_espanyola": 62120,
+    "mare_estrangera": 14567,
+    "total": 76687,
+    "pct_mare_estrangera": 19.0
+   },
+   "2005": {
+    "mare_espanyola": 62955,
+    "mare_estrangera": 16592,
+    "total": 79547,
+    "pct_mare_estrangera": 20.86
+   },
+   "2006": {
+    "mare_espanyola": 63509,
+    "mare_estrangera": 18568,
+    "total": 82077,
+    "pct_mare_estrangera": 22.62
+   },
+   "2007": {
+    "mare_espanyola": 62262,
+    "mare_estrangera": 21454,
+    "total": 83716,
+    "pct_mare_estrangera": 25.63
+   },
+   "2008": {
+    "mare_espanyola": 63949,
+    "mare_estrangera": 25075,
+    "total": 89024,
+    "pct_mare_estrangera": 28.17
+   },
+   "2009": {
+    "mare_espanyola": 60524,
+    "mare_estrangera": 24325,
+    "total": 84849,
+    "pct_mare_estrangera": 28.67
+   },
+   "2010": {
+    "mare_espanyola": 59624,
+    "mare_estrangera": 24391,
+    "total": 84015,
+    "pct_mare_estrangera": 29.03
+   },
+   "2011": {
+    "mare_espanyola": 58250,
+    "mare_estrangera": 22611,
+    "total": 80861,
+    "pct_mare_estrangera": 27.96
+   },
+   "2012": {
+    "mare_espanyola": 56041,
+    "mare_estrangera": 21397,
+    "total": 77438,
+    "pct_mare_estrangera": 27.63
+   },
+   "2013": {
+    "mare_espanyola": 52384,
+    "mare_estrangera": 19207,
+    "total": 71591,
+    "pct_mare_estrangera": 26.83
+   },
+   "2014": {
+    "mare_espanyola": 53132,
+    "mare_estrangera": 18457,
+    "total": 71589,
+    "pct_mare_estrangera": 25.78
+   },
+   "2015": {
+    "mare_espanyola": 52521,
+    "mare_estrangera": 17929,
+    "total": 70450,
+    "pct_mare_estrangera": 25.45
+   },
+   "2016": {
+    "mare_espanyola": 50681,
+    "mare_estrangera": 18293,
+    "total": 68974,
+    "pct_mare_estrangera": 26.52
+   },
+   "2017": {
+    "mare_espanyola": 48192,
+    "mare_estrangera": 18611,
+    "total": 66803,
+    "pct_mare_estrangera": 27.86
+   },
+   "2018": {
+    "mare_espanyola": 44750,
+    "mare_estrangera": 18816,
+    "total": 63566,
+    "pct_mare_estrangera": 29.6
+   },
+   "2019": {
+    "mare_espanyola": 41731,
+    "mare_estrangera": 19817,
+    "total": 61548,
+    "pct_mare_estrangera": 32.2
+   },
+   "2020": {
+    "mare_espanyola": 39253,
+    "mare_estrangera": 19211,
+    "total": 58464,
+    "pct_mare_estrangera": 32.86
+   },
+   "2021": {
+    "mare_espanyola": 39427,
+    "mare_estrangera": 18207,
+    "total": 57634,
+    "pct_mare_estrangera": 31.59
+   },
+   "2022": {
+    "mare_espanyola": 37959,
+    "mare_estrangera": 18423,
+    "total": 56382,
+    "pct_mare_estrangera": 32.68
+   },
+   "2023": {
+    "mare_espanyola": 35376,
+    "mare_estrangera": 18841,
+    "total": 54217,
+    "pct_mare_estrangera": 34.75
+   },
+   "2024": {
+    "mare_espanyola": 34723,
+    "mare_estrangera": 19079,
+    "total": 53802,
+    "pct_mare_estrangera": 35.46
+   },
+   "2025": {
+    "mare_espanyola": 35406,
+    "mare_estrangera": 18843,
+    "total": 54249,
+    "pct_mare_estrangera": 34.73,
+    "font": "Idescat, Estadística de naixements 2025, dades provisionals (nota de premsa del 16 de juliol de 2026)",
+    "url": "https://idescat.cat/novetats/?id=5640"
+   }
+  }
+ },
+ "espanya": {
+  "font": "INE, Estadística continua de població (població a 1 de gener)",
+  "url": "https://www.ine.es/dynt3/inebase/es/index.htm?padre=10358",
+  "nota": "Font diferent de la de Catalunya (Idescat). Serveix per comparar tendències; les xifres poden no coincidir exactament amb les de l'Idescat.",
+  "serie": {
+   "2002": {
+    "total": 41035271,
+    "estrangers": 1737972,
+    "pct": 4.24
+   },
+   "2003": {
+    "total": 41827836,
+    "estrangers": 2362028,
+    "pct": 5.65
+   },
+   "2004": {
+    "total": 42547454,
+    "estrangers": 2900788,
+    "pct": 6.82
+   },
+   "2005": {
+    "total": 43296335,
+    "estrangers": 3430204,
+    "pct": 7.92
+   },
+   "2006": {
+    "total": 44009969,
+    "estrangers": 3930916,
+    "pct": 8.93
+   },
+   "2007": {
+    "total": 44784659,
+    "estrangers": 4449434,
+    "pct": 9.94
+   },
+   "2008": {
+    "total": 45668938,
+    "estrangers": 5086295,
+    "pct": 11.14
+   },
+   "2009": {
+    "total": 46239271,
+    "estrangers": 5386659,
+    "pct": 11.65
+   },
+   "2010": {
+    "total": 46486621,
+    "estrangers": 5402579,
+    "pct": 11.62
+   },
+   "2011": {
+    "total": 46667175,
+    "estrangers": 5312441,
+    "pct": 11.38
+   },
+   "2012": {
+    "total": 46818216,
+    "estrangers": 5236030,
+    "pct": 11.18
+   },
+   "2013": {
+    "total": 46712650,
+    "estrangers": 5064584,
+    "pct": 10.84
+   },
+   "2014": {
+    "total": 46495744,
+    "estrangers": 4676352,
+    "pct": 10.06
+   },
+   "2015": {
+    "total": 46425722,
+    "estrangers": 4453985,
+    "pct": 9.59
+   },
+   "2016": {
+    "total": 46418884,
+    "estrangers": 4419334,
+    "pct": 9.52
+   },
+   "2017": {
+    "total": 46497393,
+    "estrangers": 4417653,
+    "pct": 9.5
+   },
+   "2018": {
+    "total": 46645070,
+    "estrangers": 4577322,
+    "pct": 9.81
+   },
+   "2019": {
+    "total": 46918951,
+    "estrangers": 4850762,
+    "pct": 10.34
+   },
+   "2020": {
+    "total": 47318050,
+    "estrangers": 5241278,
+    "pct": 11.08
+   },
+   "2021": {
+    "total": 47400798,
+    "estrangers": 5402702,
+    "pct": 11.4
+   },
+   "2022": {
+    "total": 47486727,
+    "estrangers": 5509046,
+    "pct": 11.6
+   },
+   "2023": {
+    "total": 48085361,
+    "estrangers": 6089620,
+    "pct": 12.66
+   },
+   "2024": {
+    "total": 48619695,
+    "estrangers": 6502282,
+    "pct": 13.37
+   },
+   "2025": {
+    "total": 49128297,
+    "estrangers": 6911971,
+    "pct": 14.07
+   }
+  }
+ }
+}

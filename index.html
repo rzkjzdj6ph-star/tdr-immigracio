@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>L'impacte de la immigració a Catalunya · Treball de recerca</title>
+  <meta name="description" content="Web complementària del treball de recerca sobre l'impacte de la immigració a Catalunya: mapa, línia del temps, xifres, mites i dades, entrevistes i documental.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="tipografies/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="inici">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <!-- 1. Portada -->
+  <section class="portada">
+    <div class="contenidor portada__graella">
+      <div>
+        <p class="avantitol">Treball de recerca · <span data-camp="curs"></span></p>
+        <h1 class="portada__titol">
+          <span data-camp="titol"></span>
+          <em data-camp="subtitol"></em>
+        </h1>
+        <p class="portada__lema" data-camp="lema"></p>
+        <a class="doc-destacat" href="documental.html">
+          <span class="doc-destacat__img">
+            <img src="img/documental-portada.jpg" alt="" width="1280" height="720">
+            <span class="doc-destacat__play" aria-hidden="true"></span>
+            <span class="doc-destacat__durada">2:49</span>
+          </span>
+          <span class="doc-destacat__text">
+            <span class="doc-destacat__etiqueta">Documental · Comença per aquí</span>
+            <strong>Mira el treball en menys de 3 minuts</strong>
+            <span>Les dades, el viatge a Ripoll i les dues entrevistes, explicats en vídeo.</span>
+          </span>
+        </a>
+        <div class="portada__accions">
+          <a class="boto boto--ple" href="#recorregut">Comença el recorregut</a>
+          <a class="boto boto--buit" href="mapa.html">Obre el mapa</a>
+        </div>
+        <dl class="portada__autoria">
+          <div><dt>Autor</dt><dd data-camp="autor"></dd></div>
+          <div><dt>Tutor</dt><dd data-camp="tutor"></dd></div>
+          <div><dt>Centre</dt><dd data-camp="centre"></dd></div>
+        </dl>
+      </div>
+
+      <figure class="punts" aria-labelledby="punts-text" style="margin:0">
+        <div class="punts__pestanyes" role="tablist" aria-label="Com es compta la població d'origen estranger"></div>
+        <div class="punts__xifra" aria-hidden="true"><span id="punts-num">0</span></div>
+        <p class="punts__text" id="punts-text" aria-live="polite"></p>
+        <div class="punts__graella" aria-hidden="true"></div>
+        <figcaption class="punts__nota" id="punts-nota"></figcaption>
+      </figure>
+    </div>
+    <a class="portada__baixa" href="#recerca" aria-label="Baixa a la recerca">Desplaça't</a>
+  </section>
+
+  <!-- 2. De què va la recerca -->
+  <section class="seccio seccio--fosca" id="recerca">
+    <div class="contenidor recerca">
+      <div class="revela">
+        <p class="avantitol">Pregunta de recerca</p>
+        <p class="recerca__pregunta" data-camp="pregunta"></p>
+      </div>
+      <div class="recerca__cos revela">
+        <div data-camp-llista="resum"></div>
+        <div class="recerca__hipotesi">
+          <h3>Hipòtesi</h3>
+          <p data-camp="hipotesi"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Accés a les seccions -->
+  <section class="seccio" id="recorregut">
+    <div class="contenidor">
+      <div class="recorregut__cap revela">
+        <div>
+          <p class="avantitol">El recorregut</p>
+          <h2>Nou maneres d'explorar el treball</h2>
+        </div>
+        <p>Pots seguir-les per ordre o anar directament a la que t'interessi. Totes les xifres porten la font i l'any al costat.</p>
+      </div>
+      <ol class="targetes" id="targetes"></ol>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/comu.js"></script>
+<script src="js/inici.js"></script>
+</body>
+</html>

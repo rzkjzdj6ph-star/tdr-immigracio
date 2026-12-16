@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Línia del temps · Immigració a Catalunya</title>
+  <meta name="description" content="La població estrangera a Catalunya any per any des del 2000, amb els fets que ajuden a entendre-la.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="linia-temps">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">03 · Línia del temps</p>
+    <h1>Del 2000 fins avui, any per any</h1>
+    <p class="entrada">Cada barra és un any: com més alta, més pes té la població estrangera. Tria un any per veure'n les xifres i els fets que ajuden a entendre'l.</p>
+  </header>
+
+  <section class="contenidor lt" aria-label="Línia del temps">
+    <div class="lt-cap">
+      <button type="button" class="lt-fletxa" data-pas="-1" aria-label="Any anterior">‹</button>
+      <div class="lt-cap__any" aria-live="polite"><span id="lt-any">—</span></div>
+      <button type="button" class="lt-fletxa" data-pas="1" aria-label="Any següent">›</button>
+    </div>
+
+    <div class="lt-pista-marc">
+      <ol class="lt-pista" id="lt-pista" role="tablist" aria-label="Anys"></ol>
+    </div>
+
+    <ul class="lt-categories" id="lt-categories" aria-label="Tipus d'esdeveniment"></ul>
+
+    <div class="lt-detall" id="lt-detall" role="tabpanel" aria-labelledby="lt-any">
+      <div class="lt-xifres" id="lt-xifres"></div>
+      <div class="lt-fets">
+        <h2 class="lt-fets__titol">Què va passar</h2>
+        <ol class="lt-fets__llista" id="lt-fets"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="contenidor mapa-notes">
+    <details>
+      <summary>Com s'han de llegir aquestes dades</summary>
+      <ul id="lt-notes"></ul>
+    </details>
+  </section>
+</main>
+
+<script src="js/comu.js"></script>
+<script src="js/linia-temps.js"></script>
+</body>
+</html>

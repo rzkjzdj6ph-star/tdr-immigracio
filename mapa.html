@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mapa interactiu de Catalunya · Immigració a Catalunya</title>
+  <meta name="description" content="Percentatge de població de nacionalitat estrangera a cada comarca i municipi de Catalunya, des del 2000.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body data-seccio="mapa">
+
+<main id="contingut">
+  <div class="contenidor" data-error-dades></div>
+
+  <header class="contenidor capcalera-pagina">
+    <p class="avantitol">02 · Mapa</p>
+    <h1>On viu la població estrangera</h1>
+    <p class="entrada">Percentatge de persones amb nacionalitat estrangera sobre el total de la població, a 1 de gener de cada any. Toca una comarca o un municipi per veure'n l'evolució.</p>
+  </header>
+
+  <section class="contenidor mapa-app" aria-label="Mapa interactiu">
+    <div class="mapa-controls">
+      <div class="commutador" role="radiogroup" aria-label="Nivell del mapa">
+        <button type="button" role="radio" aria-checked="true" data-nivell="comarques">Comarques</button>
+        <button type="button" role="radio" aria-checked="false" data-nivell="municipis">Municipis</button>
+      </div>
+
+      <div class="selector-any">
+        <label for="any">Any</label>
+        <button type="button" class="selector-any__pas" data-pas="-1" aria-label="Any anterior">−</button>
+        <input type="range" id="any" min="2000" max="2025" step="1" value="2025">
+        <button type="button" class="selector-any__pas" data-pas="1" aria-label="Any següent">+</button>
+        <output for="any" id="any-valor">2025</output>
+      </div>
+
+      <div class="cercador">
+        <label for="cerca" class="visualment-amagat">Cerca una comarca o un municipi</label>
+        <input type="search" id="cerca" placeholder="Cerca un municipi o una comarca" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="cerca-resultats" aria-autocomplete="list">
+        <ul id="cerca-resultats" class="cercador__resultats" role="listbox" hidden></ul>
+      </div>
+    </div>
+
+    <div class="mapa-cos">
+      <div class="mapa-marc">
+        <svg id="mapa" role="img" aria-labelledby="mapa-titol" viewBox="0 0 600 580">
+          <title id="mapa-titol">Mapa de Catalunya amb el percentatge de població estrangera</title>
+          <defs>
+            <pattern id="sense-dades" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+              <rect width="6" height="6" fill="#f3f0ea"></rect>
+              <line x1="0" y1="0" x2="0" y2="6" stroke="#cfc8bd" stroke-width="2"></line>
+            </pattern>
+          </defs>
+          <g class="mapa-capes"></g>
+        </svg>
+        <div class="mapa-zoom" aria-label="Zoom">
+          <button type="button" data-zoom="in" aria-label="Apropa">+</button>
+          <button type="button" data-zoom="out" aria-label="Allunya">−</button>
+          <button type="button" data-zoom="reset" aria-label="Torna a la vista inicial">⟲</button>
+        </div>
+        <div class="mapa-tooltip" hidden></div>
+      </div>
+
+      <aside class="panell" id="panell" aria-live="polite" aria-label="Detall del territori seleccionat">
+        <button type="button" class="panell__tanca" aria-label="Tanca el detall">×</button>
+        <div class="panell__contingut"></div>
+      </aside>
+    </div>
+
+    <p class="mapa-ajuda">Per apropar el mapa, fes servir dos dits o els botons + i −.</p>
+    <div class="llegenda" id="llegenda" aria-label="Llegenda"></div>
+    <p class="mapa-font" id="mapa-font"></p>
+  </section>
+
+  <section class="contenidor mapa-notes">
+    <h2 class="visualment-amagat">Notes sobre les dades</h2>
+    <details>
+      <summary>Com s'han de llegir aquestes dades</summary>
+      <ul id="notes-dades"></ul>
+    </details>
+  </section>
+</main>
+
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="js/comu.js"></script>
+<script src="js/mapa.js"></script>
+</body>
+</html>

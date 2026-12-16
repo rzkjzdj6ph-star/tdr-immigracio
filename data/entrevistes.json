@@ -1,0 +1,413 @@
+{
+ "_instruccions": [
+  "Hi ha una fitxa per entrevista. Mentre 'publicar' sigui false, la web només mostra el nom, la data i «Pròximament».",
+  "format: 'video' o 'audio'. Mentre l'entrevista no estigui publicada, la web ja mostra el rol, la presentació i el format, amb «Pròximament».",
+  "Posa 'publicar': true només quan la fitxa estigui completa i la persona entrevistada hagi donat permís perquè es publiqui (camp 'permis_publicacio': true). Si no hi ha permís, la fitxa no surt encara que 'publicar' sigui true.",
+  "nom, rol: nom i càrrec o feina de la persona, tal com vulgui que surti (per exemple, només el nom de pila).",
+  "data: format AAAA-MM-DD. lloc i durada: on es va fer i quant va durar (per exemple, '35 minuts').",
+  "foto: nom d'un fitxer de img/entrevistes/ (JPG, uns 800 px), o buit si no n'hi ha. Cal permís per publicar-la.",
+  "presentacio: 2-3 frases que expliquin qui és i per què l'has entrevistada.",
+  "punts_clau: llista de frases curtes amb les idees principals, escrites per tu.",
+  "cites: frases textuals destacades. Copia-les exactament de la transcripció. 'context' explica a quina pregunta responia.",
+  "preguntes: les preguntes i respostes que vulguis publicar. Pots resumir les respostes, però llavors no les posis entre cometes.",
+  "video: enllaç de YouTube (https://www.youtube.com/watch?v=...) o ruta a un MP4 de menys de 50 MB (per exemple, video/entrevista-orriols.mp4), o buit. portada_video: imatge que surt abans de reproduir l'MP4. audio: ruta a un MP3, o buit.",
+  "transcripcio: ruta a un PDF de la transcripció completa (per exemple, docs/transcripcio-orriols.pdf), o buit.",
+  "contrast: enllaços a apartats de la web on es comparen les afirmacions amb dades (per exemple, mites.html#sanitat).",
+  "inici (a cites i preguntes): minut del vídeo o de l'àudio, en format mm:ss. A la web surt un botó que hi salta."
+ ],
+ "introduccio": "Per conèixer el debat sobre la immigració des de punts de vista diferents, el treball inclou dues entrevistes.",
+ "entrevistes": [
+  {
+   "id": "orriols",
+   "publicar": true,
+   "permis_publicacio": true,
+   "format": "video",
+   "nom": "Sílvia Orriols",
+   "rol": "Presidenta d'Aliança Catalana i alcaldessa de Ripoll",
+   "data": "2026-04-24",
+   "lloc": "Ripoll",
+   "durada": "35 minuts",
+   "foto": "",
+   "presentacio": "Sílvia Orriols (Vic, 1984) va fundar el 2020 Aliança Catalana, un partit independentista que posa la immigració al centre del seu programa i que diversos mitjans i politòlegs situen a l'extrema dreta. És alcaldessa de Ripoll des del 2023, i el 2024 el seu partit va entrar al Parlament de Catalunya. L'entrevista recull la seva visió sobre la immigració, el tema central del seu discurs polític.",
+   "punts_clau": [
+    "Considera que la immigració actual té un impacte molt negatiu en els serveis públics, l'educació, la sanitat, el mercat laboral i la seguretat.",
+    "Diu que la immigració no és negativa en si mateixa, i que el problema és l'arribada de molta gent alhora i el seu origen.",
+    "Defensa una immigració regulada: contractació en origen, amb deures i condicions, i sense reagrupament familiar.",
+    "Proposa una moratòria immediata de la immigració i expulsar les persones que delinqueixin, que hagin entrat de manera irregular o que visquin de subsidis.",
+    "Vol limitar l'accés als serveis públics a les persones del país i als immigrants que hi contribueixin.",
+    "Entén la catalanitat com una qüestió de llengua i cultura, no d'orígens, i defensa l'assimilació.",
+    "Atribueix la delinqüència a factors culturals i no econòmics.",
+    "Creu que la situació només es podrà revertir amb un estat català independent."
+   ],
+   "cites": [
+    {
+     "text": "La immigració té un impacte molt gran en tots els àmbits d'aquest país: en l'economia, en els serveis socials, en l'educació i en la sanitat.",
+     "context": "Per què el seu discurs se centra en la immigració.",
+     "inici": "00:33"
+    },
+    {
+     "text": "Si fos una immigració regulada, que vingués aquí amb contracte de treball, amb una sèrie de condicionants i deures, podria generar un benefici, sobretot en l'àmbit econòmic i industrial.",
+     "context": "Sobre els beneficis de la immigració.",
+     "inici": "02:38"
+    },
+    {
+     "text": "No és una qüestió de cognoms o d'orígens. Ningú tria quins són els seus familiars o quin és el seu origen, però sí que escollim en quina llengua vivim i en quina llengua transmetem als nostres fills i néts.",
+     "context": "Sobre què és ser català.",
+     "inici": "03:25"
+    },
+    {
+     "text": "Qualsevol immigrant que cometi el primer delicte damunt casa nostra ha de ser immediatament expulsat, sense donar-li l'oportunitat de reincidir.",
+     "context": "Sobre la multireincidència.",
+     "inici": "16:06"
+    },
+    {
+     "text": "Els pobres no són violents per si mateixos, però aquí el fet és cultural, claríssimament.",
+     "context": "Sobre les causes de la delinqüència.",
+     "inici": "23:18"
+    },
+    {
+     "text": "No tothom ha de creure cegament en el discurs que fem, però sí que volem que tinguin les dades damunt la taula per pensar en conseqüència.",
+     "context": "Sobre els joves i la informació.",
+     "inici": "28:20"
+    },
+    {
+     "text": "Nosaltres, des d'Aliança Catalana, proposem una moratòria immediata en immigració; és a dir, que de moment no n'entri cap més.",
+     "context": "Sobre les mesures que proposa.",
+     "inici": "29:29"
+    }
+   ],
+   "preguntes": [
+    {
+     "pregunta": "Per què el teu discurs se centra en la immigració?",
+     "resposta": "Perquè considera que la immigració té un impacte molt gran en tots els àmbits del país: l'economia, els serveis socials, l'educació i la sanitat.",
+     "inici": "00:20"
+    },
+    {
+     "pregunta": "Com valores l'impacte de la immigració a Catalunya els últims anys?",
+     "resposta": "El valora com a molt negatiu. Parla de saturació dels serveis públics i de discriminació de les persones vulnerables del país a l'hora d'accedir als ajuts; de saturació a les aules, pitjors resultats i més violència escolar; de llistes d'espera sanitàries més llargues, i de més delinqüència i presons saturades.",
+     "inici": "00:53"
+    },
+    {
+     "pregunta": "Quins beneficis té la immigració?",
+     "resposta": "Diu que, tal com es planteja ara, cap. Una immigració regulada, amb contracte de treball i amb deures i condicions, sí que podria aportar beneficis econòmics i cobrir llocs de feina.",
+     "inici": "02:29"
+    },
+    {
+     "pregunta": "Què és, per a tu, ser català?",
+     "resposta": "Considera que no depèn dels cognoms ni dels orígens, sinó de la llengua en què es viu i que es transmet als fills, i de participar de la cultura catalana.",
+     "inici": "03:09"
+    },
+    {
+     "pregunta": "El problema és un col·lectiu concret o la immigració en general?",
+     "resposta": "Diu que la immigració no és negativa en si mateixa. Per a ella, el problema és l'arribada de molta gent alhora i la procedència: atribueix a les persones d'altres continents uns valors i un marc moral diferents i més violència.",
+     "inici": "04:25"
+    },
+    {
+     "pregunta": "I la immigració que arriba parlant castellà?",
+     "resposta": "Ho relaciona amb el «deute colonial» d'Espanya i amb la dependència de Catalunya de l'Estat espanyol. Afirma que fa que les aules passin al castellà i l'associa a incivisme i delinqüència.",
+     "inici": "06:06"
+    },
+    {
+     "pregunta": "Quin impacte té la immigració en el mercat laboral?",
+     "resposta": "El considera negatiu: diu que una part viu de subsidis i que la resta treballa en negre o accepta sous més baixos, cosa que, segons ella, frena els salaris. Proposa contractar en origen per cobrir les feines que calen.",
+     "inici": "07:42"
+    },
+    {
+     "pregunta": "S'hauria d'aplicar a Catalunya la «prioritat nacional» del pacte PP–Vox a Extremadura?",
+     "resposta": "Diu que no ho ha seguit. Defensa que qui no contribueix no hi ha de tenir accés: els serveis públics s'haurien de limitar a les persones del país i als immigrants que hi contribueixin.",
+     "inici": "09:09"
+    },
+    {
+     "pregunta": "Com hauria de ser una integració correcta?",
+     "resposta": "Parlar català, participar de la cultura i assumir el marc moral i les lleis civils del país. Considera que qui vulgui imposar lleis religioses no hi ha de tenir cabuda.",
+     "inici": "10:15"
+    },
+    {
+     "pregunta": "Hi ha risc de pèrdua d'identitat?",
+     "resposta": "Diu que sí: considera que els catalanoparlants són cada cop més minoritaris i que el país es «desnacionalitza» molt de pressa.",
+     "inici": "10:55"
+    },
+    {
+     "pregunta": "Què en penses dels signes d'altres cultures als serveis públics, com el mocador a l'escola o els menús sense porc?",
+     "resposta": "Ho considera inacceptable. Critica sobretot que nenes petites portin mocador a l'escola pública i ho veu contrari a la igualtat entre alumnes.",
+     "inici": "11:33"
+    },
+    {
+     "pregunta": "La promoció de les cultures d'origen ajuda a la integració?",
+     "resposta": "Diu que no. Defensa l'assimilació: segons ella, tothom pot ser català, però ho ha de demostrar.",
+     "inici": "12:50"
+    },
+    {
+     "pregunta": "Per què a les escoles gairebé no es parla d'immigració?",
+     "resposta": "Critica la correcció política i diu que qui qüestiona el model migratori és estigmatitzat. Afirma conèixer casos d'alumnes amonestats per defensar posicions semblants a les d'Aliança Catalana.",
+     "inici": "14:12"
+    },
+    {
+     "pregunta": "Què faries amb les persones estrangeres multireincidents?",
+     "resposta": "Defensa expulsar qualsevol immigrant que cometi un primer delicte, sense esperar que reincideixi.",
+     "inici": "15:48"
+    },
+    {
+     "pregunta": "Què s'hauria de fer amb els infants d'un vídeo que repetien consignes religioses, si no es poden deportar?",
+     "resposta": "Ho atribueix a l'adoctrinament de les famílies i de les comunitats religioses. Proposa tancar les mesquites salafistes, expulsar els imams que prediquen contra Occident i ajudar les famílies que es vulguin integrar.",
+     "inici": "16:43"
+    },
+    {
+     "pregunta": "Com van afectar Ripoll els atemptats del 17 d'agost?",
+     "resposta": "Diu que la convivència amb la comunitat musulmana no havia existit mai de debò i que els atemptats van provocar una gran desconfiança, precisament perquè alguns autors semblaven integrats.",
+     "inici": "19:11"
+    },
+    {
+     "pregunta": "Les estadístiques diuen que a Ripoll un 15 % de la població és de fora. És real?",
+     "resposta": "Diu que la xifra no reflecteix la realitat perquè no compta els fills d'immigrants nascuts aquí. Afirma que a Ripoll entre el 45 i el 50 % dels naixements són de famílies musulmanes (no en cita la font).",
+     "inici": "21:42"
+    },
+    {
+     "pregunta": "Per què hi ha tantes persones estrangeres a les presons (més de la meitat el 2024)?",
+     "resposta": "Rebutja que sigui una qüestió econòmica i ho atribueix a factors culturals.",
+     "inici": "22:48"
+    },
+    {
+     "pregunta": "Què en penses del control de les ajudes socials?",
+     "resposta": "Afirma que no hi ha control de les ajudes, que diverses administracions en donen per als mateixos conceptes i que l'administració subvenciona que les famílies immigrants tinguin més fills.",
+     "inici": "24:36"
+    },
+    {
+     "pregunta": "Per què creus que no es publiquen totes les dades?",
+     "resposta": "Diu que no es publiquen perquè contradirien el relat de la riquesa multicultural, i acusa els mitjans de comunicació de seguir el relat oficial.",
+     "inici": "26:31"
+    },
+    {
+     "pregunta": "L'escola influeix en el que pensaran els joves en el futur?",
+     "resposta": "Considera que la societat és molt manipulable. Diu que vol que tothom tingui les dades per formar-se la seva opinió i critica que a les escoles no hi hagi llibertat de pensament.",
+     "inici": "27:39"
+    },
+    {
+     "pregunta": "Quines mesures proposes per gestionar la immigració?",
+     "resposta": "Una moratòria immediata, revisar la situació de les persones que ja hi són i expulsar les que hagin delinquit o visquin de subsidis, i contractar en origen per a feines concretes, sense reagrupament familiar.",
+     "inici": "29:25"
+    },
+    {
+     "pregunta": "Haurien de venir amb el contracte de treball fet?",
+     "resposta": "Sí. Posa d'exemple països com Nova Zelanda, que demanen acreditar el motiu de l'estada i tenir diners per mantenir-se i per al viatge de tornada.",
+     "inici": "30:19"
+    },
+    {
+     "pregunta": "Com veus l'actuació de l'ICE als Estats Units?",
+     "resposta": "Diu que Trump compleix el programa amb què va guanyar les eleccions i defensa un procediment semblant a Catalunya, tot i admetre que les formes poden ser discutibles en alguns casos.",
+     "inici": "31:29"
+    },
+    {
+     "pregunta": "Com veus Catalunya d'aquí a deu o vint anys?",
+     "resposta": "Creu que, si no es fa res, Catalunya perdrà la seva catalanitat, i que només es podrà revertir amb un estat propi.",
+     "inici": "32:46"
+    }
+   ],
+   "video": "video/entrevista-orriols.mp4",
+   "portada_video": "img/entrevistes/orriols-portada.jpg",
+   "audio": "",
+   "transcripcio": "",
+   "contrast": [
+    {
+     "text": "Mercat laboral: afiliació i atur de la població estrangera",
+     "url": "mites.html#treball"
+    },
+    {
+     "text": "Salaris: què diu la recerca sobre l'efecte de la immigració",
+     "url": "mites.html#salaris"
+    },
+    {
+     "text": "Sanitat: ús dels serveis sanitaris segons l'origen",
+     "url": "mites.html#sanitat"
+    },
+    {
+     "text": "Economia i ajuts: impacte fiscal de la immigració",
+     "url": "mites.html#economia"
+    },
+    {
+     "text": "Natalitat: fills per dona segons la nacionalitat",
+     "url": "mites.html#fills"
+    },
+    {
+     "text": "Delinqüència i presons: dades i context",
+     "url": "mites.html#delinquencia"
+    },
+    {
+     "text": "Percepció: quanta immigració creiem que hi ha i quanta n'hi ha",
+     "url": "mites.html#percepcio"
+    },
+    {
+     "text": "Ripoll i la resta de municipis: dades al mapa",
+     "url": "mapa.html"
+    }
+   ]
+  },
+  {
+   "id": "monica",
+   "publicar": true,
+   "permis_publicacio": true,
+   "format": "audio",
+   "nom": "Mònica Palmieri",
+   "rol": "Integradora social al Maresme",
+   "data": "2026-12-16",
+   "lloc": "Per telèfon",
+   "durada": "47 minuts",
+   "foto": "",
+   "presentacio": "Mònica Palmieri és integradora social al Maresme i fa uns 26 anys que treballa en aquest àmbit. Fa formacions de català per a persones nouvingudes, moltes en situació administrativa irregular, i treballa amb joves en situació de vulnerabilitat o que han deixat els estudis. L'entrevista recull la mirada de qui treballa cada dia en la integració de persones d'origen estranger.",
+   "punts_clau": [
+    "Fa formacions de català per a persones nouvingudes, moltes en situació irregular, i treballa amb joves en situació de vulnerabilitat.",
+    "Creu que la llengua és la clau de la integració i que la majoria de famílies volen que els seus fills estudiïn i tinguin oportunitats.",
+    "Explica que a moltes persones els venen una imatge de la vida aquí que no és real, i que sense papers tenen molt poc accés als ajuts públics.",
+    "Defensa regular millor la immigració, per exemple amb precontractes laborals.",
+    "No creu que la situació irregular porti a delinquir. Relaciona una part de la delinqüència amb la necessitat i, en alguns casos, amb una manera de viure apresa.",
+    "No està d'acord a expulsar des del primer delicte, però sí a endurir les penes per a les persones que reincideixen.",
+    "Pensa que els delictes comesos per persones immigrants criden més l'atenció i que el problema és sobretot la gestió.",
+    "Defensa la igualtat d'oportunitats entre homes i dones i rebutja pràctiques com els matrimonis amb menors."
+   ],
+   "cites": [
+    {
+     "text": "La Generalitat estableix que, per poder obtenir el NIE, han de fer com a mínim 90 hores de català, que és la llengua pròpia de Catalunya.",
+     "context": "Sobre la seva feina.",
+     "inici": "00:01"
+    },
+    {
+     "text": "La cultura ja és més complicada, però amb l'idioma sí que es pot avançar.",
+     "context": "Sobre la integració.",
+     "inici": "02:58"
+    },
+    {
+     "text": "La majoria volen que els seus fills estudiïn i tinguin oportunitats. No volen que els passi el mateix que a ells.",
+     "context": "Sobre les famílies que arriben.",
+     "inici": "04:29"
+    },
+    {
+     "text": "Moltes persones venen pensant que aquí trobaran feina, ajudes i de tot, però la realitat no és aquesta.",
+     "context": "Sobre els joves que arriben sols.",
+     "inici": "08:22"
+    },
+    {
+     "text": "Crec que també passa que determinats actes ens criden més l'atenció que altres.",
+     "context": "Sobre la percepció d'inseguretat.",
+     "inici": "19:40"
+    },
+    {
+     "text": "No crec que s'hagi d'expulsar una persona per qualsevol tipus de delicte.",
+     "context": "Sobre la proposta d'expulsar des del primer delicte.",
+     "inici": "25:13"
+    },
+    {
+     "text": "Arriba un moment en què, si una persona ja ha comès diversos delictes, s'hauria de prendre alguna mesura més important.",
+     "context": "Sobre la multireincidència.",
+     "inici": "32:00"
+    }
+   ],
+   "preguntes": [
+    {
+     "pregunta": "En què consisteix la teva feina i amb quines persones treballes?",
+     "resposta": "Fa formacions de català a persones nouvingudes, moltes en situació administrativa irregular, i treballa amb joves en situació de vulnerabilitat o que han deixat els estudis. Explica que, per obtenir el NIE, la Generalitat exigeix un mínim de 90 hores de català.",
+     "inici": "00:01"
+    },
+    {
+     "pregunta": "Les persones assisteixen de veritat a les classes?",
+     "resposta": "Diu que en les seves formacions hi ha poc abandonament i que intenta fer classes dinàmiques. Per a qui parla llengües africanes, el català és molt diferent. Quan troben feina, de vegades fan menys hores, però els cursos solen ser d'unes 210 hores i han de complir el mínim per obtenir el títol.",
+     "inici": "00:48"
+    },
+    {
+     "pregunta": "Hi ha col·lectius amb menys interès a integrar-se?",
+     "resposta": "Ho compara amb la seva experiència a Dinamarca: al principi tothom es relaciona sobretot amb gent del seu origen, i quan veu que necessita l'idioma, l'aprèn. La cultura és més complicada, però amb la llengua es pot avançar.",
+     "inici": "02:21"
+    },
+    {
+     "pregunta": "Hi ha una part de la immigració que vol imposar els seus costums?",
+     "resposta": "No ho creu. Diu que depèn molt de l'origen i que la majoria de famílies volen que els fills estudiïn i tinguin les oportunitats que elles no van tenir.",
+     "inici": "03:46"
+    },
+    {
+     "pregunta": "Catalunya hauria d'acceptar cultures o religions amb pràctiques contràries a la igualtat de les dones? On és el límit?",
+     "resposta": "Defensa la igualtat d'oportunitats entre homes i dones i diu que no tolera pràctiques com els matrimonis amb menors. Considera que cada dona ha de poder decidir sobre la seva pròpia vida.",
+     "inici": "04:57"
+    },
+    {
+     "pregunta": "Com és la situació dels menors que arriben sols a Catalunya?",
+     "resposta": "Molt difícil. Sovint els venen una imatge de la vida aquí que no és real, com ja va passar amb la immigració dels anys quaranta i cinquanta. Sense papers no poden accedir a la majoria d'ajuts públics, només a l'ajuda d'entitats com Càritas. Explica el cas d'un noi de 15 anys que va sobreviure a una travessa en pastera.",
+     "inici": "07:44"
+    },
+    {
+     "pregunta": "Fins a quin punt s'hauria de regular la immigració?",
+     "resposta": "Creu que caldria regular-la millor, per exemple amb precontractes laborals. També insisteix que les persones tinguin una base mínima de lectura i escriptura, sobretot perquè puguin defensar-se en el dia a dia.",
+     "inici": "11:20"
+    },
+    {
+     "pregunta": "Les estadístiques haurien de recollir també l'origen dels pares, com fan alguns països nòrdics?",
+     "resposta": "Podria ser interessant, però recorda que qui ha nascut aquí és d'aquí i té els mateixos drets. Per a ella, és més important saber fins a quin punt les persones estan integrades.",
+     "inici": "13:00"
+    },
+    {
+     "pregunta": "Les persones en situació irregular tenen més tendència a delinquir?",
+     "resposta": "No ho creu. Diu que en uns 26 anys de feina ha conegut milers de persones i molt pocs casos de delinqüència, i que alguns furts tenen a veure amb la necessitat. També comenta que alguns alumnes sud-americans li han explicat costums que la van sorprendre.",
+     "inici": "15:24"
+    },
+    {
+     "pregunta": "Un 65 % de les 86 persones enquestades per al treball creu que la inseguretat ha augmentat molt. Té a veure amb la immigració?",
+     "resposta": "No ho té clar. Reconeix que hi ha persones immigrants que cometen delictes, però creu que aquests delictes criden més l'atenció i que els joves són els que més es veuen al carrer. Coincideix que el problema és sobretot la gestió, i ho il·lustra amb dos casos molt diferents d'alumnes seus.",
+     "inici": "19:09"
+    },
+    {
+     "pregunta": "Què en penses de les opinions de Sílvia Orriols?",
+     "resposta": "Diu que no hi està d'acord en moltes coses i que la troba molt radical, tot i que reconeix que és una molt bona oradora. Es defineix com a catalanista i independentista.",
+     "inici": "23:50"
+    },
+    {
+     "pregunta": "Què en penses d'expulsar les persones estrangeres des del primer delicte?",
+     "resposta": "No hi està d'acord; potser sí en casos molt greus, com una agressió sexual. Creu que cal analitzar cada cas i tenir en compte les circumstàncies de la persona, sense oblidar les víctimes.",
+     "inici": "25:13"
+    },
+    {
+     "pregunta": "Què s'hauria de fer amb un menor que provoca un accident conduint begut i sense carnet?",
+     "resposta": "Una sanció important, la mateixa que a qualsevol persona sigui d'on sigui, però no l'expulsió. Si reincideix, s'hauria de valorar el perill que representa i prendre una mesura més dura.",
+     "inici": "28:24"
+    },
+    {
+     "pregunta": "Què falla quan una persona reincideix una vegada i una altra?",
+     "resposta": "Creu que de vegades no hi ha les condemnes que caldria i que algunes persones entren i surten del sistema judicial. Considera que s'haurien d'endurir les penes per a qui reincideix.",
+     "inici": "32:00"
+    },
+    {
+     "pregunta": "Fets com els atemptats del 17 d'agost poden augmentar el rebuig cap a un col·lectiu?",
+     "resposta": "Sí, sobretot cap a les persones musulmanes i marroquines, tot i que diu que no s'ha de generalitzar. Creu que un imam pot radicalitzar segons com transmeti el missatge, que les persones vulnerables són més fàcils de manipular i que cal pensament crític davant de qualsevol religió o ideologia.",
+     "inici": "33:38"
+    },
+    {
+     "pregunta": "Com interpretes que les persones estrangeres siguin el 65,5 % de les detencions (segons un informe filtrat) i més de la meitat de la població presa?",
+     "resposta": "Ho relaciona amb la necessitat: les persones amb més necessitats poden acabar cometent més delictes. Afegeix que, en alguns casos, delinquir s'acaba convertint en una manera de viure que es transmet d'una generació a l'altra.",
+     "inici": "41:53"
+    }
+   ],
+   "video": "",
+   "audio": "audio/entrevista-palmieri.m4a",
+   "transcripcio": "",
+   "contrast": [
+    {
+     "text": "Delinqüència i presons: dades i context",
+     "url": "mites.html#delinquencia"
+    },
+    {
+     "text": "Percepció: quanta immigració creiem que hi ha i quanta n'hi ha",
+     "url": "mites.html#percepcio"
+    },
+    {
+     "text": "Economia i ajuts: impacte fiscal de la immigració",
+     "url": "mites.html#economia"
+    },
+    {
+     "text": "Mercat laboral: afiliació i atur de la població estrangera",
+     "url": "mites.html#treball"
+    },
+    {
+     "text": "L'altra entrevista: Sílvia Orriols",
+     "url": "entrevistes.html#orriols"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "_instruccions": [
+  "Posa les fotos a img/reportatge/ (JPG, màxim 1600 px pel costat llarg i uns 300 kB cada una).",
+  "Afegeix un element a 'fotos' per cada foto, en l'ordre en què vols que surtin.",
+  "fitxer: el nom exacte del fitxer (majúscules i minúscules importen a GitHub Pages).",
+  "alt: descripció breu del que es veu, per a persones que no hi veuen.",
+  "titol i peu: què es veu i per què és important per al treball. lloc i data: on i quan es va fer la foto.",
+  "origen: 'propia' si l'has feta tu, 'premsa' si és d'un mitjà o d'una altra web.",
+  "credit: qui ha fet la foto (fotògraf i mitjà). Obligatori en les fotos de premsa.",
+  "font: article d'on surt la foto (mitja, titol, data i url). Obligatori en les fotos de premsa.",
+  "persones_identificables i consentiment: només per a les fotos pròpies. Si a la teva foto es reconeix algú i no tens el seu permís (o el dels pares, si és menor), la web la mostra difuminada.",
+  "sensible: si la foto pot impressionar (ferits, violència...), escriu-hi un avís curt. La foto surt difuminada fins que la persona toca 'Mostra la imatge'. Si no cal, posa null.",
+  "tema: serveix per filtrar la galeria."
+ ],
+ "titol": "Reportatge fotogràfic",
+ "introduccio": "Imatges de la premsa i d'institucions que mostren diferents cares de la immigració i del debat que genera. Cada foto porta el nom del mitjà i l'enllaç a l'article original.",
+ "fotos": [
+  {
+   "fitxer": "ara-catalunya-nacio-immigrants.jpg",
+   "alt": "Un grup nombrós de persones de procedències diverses travessen un carrer arbrat.",
+   "titol": "Catalunya, nació d'immigrants",
+   "peu": "Persones d'orígens diversos travessen un carrer de Barcelona. La foto il·lustra un article d'opinió sobre la llarga història de la immigració a Catalunya.",
+   "lloc": "Barcelona", "data": "PENDENT",
+   "origen": "premsa", "credit": "Francesc Melcion / Ara",
+   "font": { "mitja": "Ara", "titol": "Cataluña, nación de inmigrantes", "data": "8 de juliol de 2026", "url": "https://es.ara.cat/cultura/leer/cataluna-nacion-inmigrantes_129_5792483.html" },
+   "tema": "societat", "persones_identificables": false, "consentiment": false, "sensible": null
+  },
+  {
+   "fitxer": "cj-mirall-immigracio.jpg",
+   "alt": "Fotografia antiga en blanc i negre: homes amb americana drets en fila, amb maletes de fusta a terra.",
+   "titol": "La immigració del segle XX",
+   "peu": "Homes acabats d'arribar, amb les maletes a terra. Il·lustra un article del demògraf Andreu Domingo sobre el paper de la immigració en el creixement de la població catalana durant el segle XX.",
+   "lloc": "PENDENT", "data": "PENDENT",
+   "origen": "premsa", "credit": "Autor desconegut / Blog de Cristianisme i Justícia",
+   "font": { "mitja": "Cristianisme i Justícia (blog)", "titol": "Catalunya, al mirall de la immigració", "data": "12 de novembre de 2015", "url": "https://blog.cristianismeijusticia.net/ca/2015/11/12/cataluna-ante-el-espejo-de-la-inmigracion" },
+   "tema": "història", "persones_identificables": false, "consentiment": false, "sensible": null
+  },
+  {
+   "fitxer": "elpais-joves-barcelona.jpg",
+   "alt": "Dos homes joves i dues dones amb mocador llarg i una nena caminen per una vorera d'un barri de Barcelona.",
+   "titol": "Veïns del Raval",
+   "peu": "Veïns de diferents orígens caminen pel barri del Raval. La foto acompanya una notícia sobre el pes de la població immigrada entre els joves de Barcelona.",
+   "lloc": "El Raval, Barcelona", "data": "PENDENT",
+   "origen": "premsa", "credit": "Albert Garcia / El País",
+   "font": { "mitja": "El País", "titol": "Los inmigrantes ya son mayoría entre la población joven de Barcelona", "data": "30 de setembre de 2025", "url": "https://elpais.com/espana/catalunya/2025-09-30/los-inmigrantes-ya-son-mayoria-entre-la-poblacion-joven-de-barcelona.html" },
+   "tema": "societat", "persones_identificables": false, "consentiment": false, "sensible": null
+  },
+  {
+   "fitxer": "elpais-valencia-padro.jpg",
+   "alt": "Una cua llarga de persones espera dreta al llarg de la façana d'un edifici antic.",
+   "titol": "Cua per empadronar-se",
+   "peu": "Desenes de persones, moltes d'elles immigrants, fan cua davant l'Oficina del Padró de València el 5 de febrer, abans de la regularització extraordinària del 2026.",
+   "lloc": "València", "data": "5 de febrer de 2026",
+   "origen": "premsa", "credit": "Rober Solsona (Europa Press) / El País",
+   "font": { "mitja": "El País", "titol": "El Ayuntamiento de València elimina la plaza de abogado de su Centro de Atención a la Inmigración justo antes de la regularización", "data": "8 d'abril de 2026", "url": "https://elpais.com/espana/comunidad-valenciana/2026-04-08/el-ayuntamiento-de-valencia-elimina-la-unica-plaza-de-abogado-de-su-centro-de-atencion-a-la-inmigracion-justo-antes-de-la-regularizacion.html" },
+   "tema": "administració", "persones_identificables": false, "consentiment": false, "sensible": null
+  },
+  {
+   "fitxer": "elmundo-badalona-burca.jpg",
+   "alt": "Dos homes i dues dones vestides amb niqab negre es fan una foto davant d'una font en un parc.",
+   "titol": "El debat sobre el burca",
+   "peu": "Un grup de persones davant d'una font d'un parc. La foto acompanya una notícia del 2013 en què l'alcalde de Badalona demanava una llei per prohibir el burca.",
+   "lloc": "PENDENT", "data": "PENDENT",
+   "origen": "premsa", "credit": "El Mundo",
+   "font": { "mitja": "El Mundo", "titol": "El alcalde de Badalona pide a Rajoy que impulse una ley para prohibir el burka", "data": "1 d'abril de 2013", "url": "https://www.elmundo.es/elmundo/2013/04/01/barcelona/1364806340.html" },
+   "tema": "política", "persones_identificables": false, "consentiment": false, "sensible": null
+  },
+  {
+   "fitxer": "rtve-disturbis-barcelona.jpg",
+   "alt": "De nit, un noi sense samarreta colpeja l'aparador trencat d'una botiga amb una barra de metall, envoltat d'altres joves.",
+   "titol": "Disturbis al centre de Barcelona",
+   "peu": "Destrosses en un comerç durant els disturbis de la nit del 24 d'octubre de 2026 al voltant de la plaça de Catalunya. La convocatòria es va difondre per TikTok i va acabar amb més de 120 detinguts, 14 agents ferits i 23 comerços malmesos, segons RTVE.",
+   "lloc": "Centre de Barcelona", "data": "24 d'octubre de 2026",
+   "origen": "premsa", "credit": "Lorena Sopena (Europa Press) / RTVE",
+   "font": { "mitja": "RTVE", "titol": "Los disturbios en Barcelona se difundieron a través de TikTok y sorprendieron a los Mossos por su \"violencia extrema\"", "data": "25 d'octubre de 2026", "url": "https://www.rtve.es/noticias/20261025/disturbios-barcelona-difundieron-tiktok-sorprendieron-mossos-violencia-extrema/17282446.shtml" },
+   "tema": "seguretat", "persones_identificables": false, "consentiment": false, "sensible": null
+  },
+  {
+   "fitxer": "diariodeleon-2024-01-20.jpg",
+   "alt": "Un passeig amb arbres on diverses persones jeuen a terra ferides mentre agents de policia i vianants les atenen.",
+   "titol": "La Rambla de Barcelona",
+   "peu": "Agents de policia i vianants atenen persones ferides a la Rambla. PENDENT: confirmar a quin fet correspon la imatge (sembla l'atemptat del 17 d'agost de 2017) i quin article l'acompanyava.",
+   "lloc": "La Rambla, Barcelona", "data": "PENDENT",
+   "origen": "premsa", "credit": "Diario de León (autor PENDENT)",
+   "font": { "mitja": "Diario de León", "titol": "PENDENT", "data": "PENDENT", "url": "https://imagenes.diariodeleon.es/files/image_media_main_desktop/uploads/2024/01/20/65aba129eb584.jpeg" },
+   "tema": "seguretat", "persones_identificables": false, "consentiment": false,
+   "sensible": "Imatge sensible: hi apareixen persones ferides."
+  },
+  {
+   "fitxer": "onu-migracio.jpg",
+   "alt": "Una multitud d'homes caminant per una estació; la majoria surten moguts i només uns quants rostres es veuen nítids.",
+   "titol": "La migració al món",
+   "peu": "Imatge de la pàgina de les Nacions Unides sobre migració internacional, que recorda que mai hi havia hagut tantes persones vivint fora del país on van néixer.",
+   "lloc": "PENDENT", "data": "PENDENT",
+   "origen": "premsa", "credit": "Nacions Unides",
+   "font": { "mitja": "Nacions Unides", "titol": "Migración internacional", "data": "sense data", "url": "https://www.un.org/es/global-issues/migration" },
+   "tema": "context mundial", "persones_identificables": false, "consentiment": false, "sensible": null
+  }
+ ]
+}

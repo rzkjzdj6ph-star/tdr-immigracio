@@ -1,0 +1,192 @@
+{
+ "_instruccions": [
+  "Esdeveniments de la línia del temps. Per afegir-ne un, copia un bloc { ... } sencer, enganxa'l a la llista i canvia'n els camps.",
+  "any: l'any on surt (número, sense cometes). data: text lliure (pot quedar buit).",
+  "categoria: una d'aquestes: llei, economia, societat, politica, dades.",
+  "font: d'on surt la informació. url: enllaç a la font (pot quedar buit \"\").",
+  "Si un camp està per revisar, escriu-hi PENDENT i sortirà marcat a la web.",
+  "Els esdeveniments d'un any que encara no té dades de població (per exemple 2026) també surten a la línia."
+ ],
+ "esdeveniments": [
+  {
+   "any": 2000,
+   "data": "11 de gener",
+   "categoria": "llei",
+   "titol": "Nova llei d'estrangeria",
+   "text": "S'aprova la Llei orgànica 4/2000, sobre drets i llibertats dels estrangers a Espanya i la seva integració social. És la base de la llei d'estrangeria actual, que s'ha reformat diverses vegades. La primera reforma arriba el mateix any, amb la Llei orgànica 8/2000, de 22 de desembre.",
+   "font": "BOE, Llei orgànica 4/2000",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544"
+  },
+  {
+   "any": 2000,
+   "data": "1 de gener",
+   "categoria": "dades",
+   "titol": "Punt de partida: 2,9%",
+   "text": "A l'inici de la sèrie, a Catalunya hi viuen 181.590 persones de nacionalitat estrangera, el 2,9% de la població.",
+   "font": "Idescat, a partir del Padró continu de l'INE",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2003,
+   "data": "",
+   "categoria": "dades",
+   "titol": "L'augment més gran de la sèrie",
+   "text": "La població estrangera creix en 160.988 persones respecte a l'any anterior, el salt més gran de tota la sèrie 2000–2025. Són els anys de creixement econòmic i de molta demanda de mà d'obra en la construcció, l'hostaleria i els serveis.",
+   "font": "Idescat, a partir del Padró continu de l'INE",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2005,
+   "data": "7 de febrer – 7 de maig",
+   "categoria": "llei",
+   "titol": "Procés de normalització (regularització)",
+   "text": "Durant tres mesos, les persones estrangeres sense autorització que estaven empadronades abans de l'agost del 2004, tenien un contracte de treball i no tenien antecedents penals podien demanar el permís de residència i treball. El procés el va establir el nou reglament d'estrangeria (Reial decret 2393/2004).",
+   "font": "BOE, Reial decret 2393/2004 (disposició transitòria tercera)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-323"
+  },
+  {
+   "any": 2007,
+   "data": "1 de gener",
+   "categoria": "societat",
+   "titol": "Romania i Bulgària entren a la Unió Europea",
+   "text": "Els ciutadans romanesos i búlgars passen a ser ciutadans de la UE, amb dret a viure i treballar a qualsevol estat membre. La comunitat romanesa és avui una de les més nombroses de Catalunya.",
+   "font": "Tractat d'adhesió de la República de Bulgària i de Romania a la Unió Europea (DO L 157, 21.6.2005)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ:L:2005:157:TOC"
+  },
+  {
+   "any": 2008,
+   "data": "",
+   "categoria": "economia",
+   "titol": "Comença la crisi econòmica",
+   "text": "L'atur creix, sobretot en sectors com la construcció, on treballaven moltes persones estrangeres. Els anys següents, el creixement de la població estrangera s'alenteix molt, i entre el 2013 i el 2016 la xifra baixa cada any.",
+   "font": "Idescat, a partir del Padró continu de l'INE (sèrie 2008–2016)",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2009,
+   "data": "11 de desembre",
+   "categoria": "llei",
+   "titol": "Reforma de la llei d'estrangeria",
+   "text": "La Llei orgànica 2/2009 reforma la Llei orgànica 4/2000 per adaptar-la a les directives europees. Entre altres canvis, modifica les condicions del reagrupament familiar.",
+   "font": "BOE, Llei orgànica 2/2009",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-19949"
+  },
+  {
+   "any": 2010,
+   "data": "7 de maig",
+   "categoria": "llei",
+   "titol": "Llei catalana d'acollida",
+   "text": "El Parlament aprova la Llei 10/2010, d'acollida de les persones immigrades i de les retornades a Catalunya. Crea el servei de primera acollida, que inclou formació en llengua catalana i coneixement de la societat i del mercat de treball.",
+   "font": "Llei 10/2010, de 7 de maig (DOGC i BOE)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9107"
+  },
+  {
+   "any": 2012,
+   "data": "20 d'abril",
+   "categoria": "llei",
+   "titol": "Restricció de l'accés a la sanitat",
+   "text": "El Reial decret llei 16/2012 limita l'atenció sanitària pública de les persones estrangeres en situació irregular a les urgències, l'embaràs, el part i el postpart, i als menors d'edat.",
+   "font": "BOE, Reial decret llei 16/2012",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5403"
+  },
+  {
+   "any": 2014,
+   "data": "",
+   "categoria": "dades",
+   "titol": "La caiguda més gran",
+   "text": "La població estrangera baixa en 69.258 persones respecte a l'any anterior (−6,0%), el descens més gran de la sèrie. La baixada continua el 2015 i el 2016. Una part d'aquesta caiguda s'explica perquè hi ha persones que obtenen la nacionalitat espanyola i deixen de comptar com a estrangeres.",
+   "font": "Idescat, a partir del Padró continu de l'INE",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2018,
+   "data": "27 de juliol",
+   "categoria": "llei",
+   "titol": "Torna l'accés universal a la sanitat",
+   "text": "El Reial decret llei 7/2018 recupera l'accés universal al Sistema Nacional de Salut, també per a les persones estrangeres en situació irregular.",
+   "font": "BOE, Reial decret llei 7/2018",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-10752"
+  },
+  {
+   "any": 2020,
+   "data": "14 de març",
+   "categoria": "societat",
+   "titol": "Pandèmia de COVID-19",
+   "text": "Es declara l'estat d'alarma i es restringeix la mobilitat. Segons el padró, el 2021 la població estrangera baixa lleugerament (−9.954 persones, −0,8%) després de diversos anys de creixement.",
+   "font": "BOE, Reial decret 463/2020; Idescat, Padró continu (2020–2021)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-3692"
+  },
+  {
+   "any": 2021,
+   "data": "",
+   "categoria": "dades",
+   "titol": "Canvi de font: del padró al cens",
+   "text": "Des del 2021, l'Idescat publica la població a partir del Cens de població anual de l'INE. Per això la diferència entre el 2020 (padró) i el 2021 (cens) barreja dues fonts. Si es compara padró amb padró, el 2021 hi havia 1.250.665 estrangers, 9.954 menys que el 2020.",
+   "font": "Idescat, Padró continu i Cens de població anual",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2022,
+   "data": "28 de desembre de 2021",
+   "categoria": "economia",
+   "titol": "Reforma laboral",
+   "text": "El Reial decret llei 32/2021 entra plenament en vigor el 2022. Limita els contractes temporals i fa del contracte indefinit la norma general.",
+   "font": "BOE, Reial decret llei 32/2021",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21788"
+  },
+  {
+   "any": 2022,
+   "data": "4 de març",
+   "categoria": "societat",
+   "titol": "Protecció temporal per a les persones desplaçades d'Ucraïna",
+   "text": "Després de la invasió russa d'Ucraïna, la UE activa per primera vegada la protecció temporal, que permet a les persones desplaçades residir i treballar als estats membres.",
+   "font": "Decisió d'execució (UE) 2022/382 del Consell",
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2022/382/oj"
+  },
+  {
+   "any": 2023,
+   "data": "",
+   "categoria": "dades",
+   "titol": "El creixement torna a accelerar-se",
+   "text": "La població estrangera augmenta en 126.309 persones respecte a l'any anterior (+10,2%).",
+   "font": "Idescat, a partir del Cens de població anual de l'INE",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2024,
+   "data": "12 de maig",
+   "categoria": "politica",
+   "titol": "Aliança Catalana entra al Parlament",
+   "text": "A les eleccions al Parlament de Catalunya, Aliança Catalana, un partit que fa de la immigració un dels seus temes centrals, obté 2 diputats.",
+   "font": "3Cat (2024)",
+   "url": "https://www.3cat.cat/3catinfo/el-partir-dextrema-dreta-dalianca-catalana-irromp-al-parlament-amb-2-diputats/noticia/3292332/"
+  },
+  {
+   "any": 2024,
+   "data": "19 de novembre",
+   "categoria": "llei",
+   "titol": "Nou reglament d'estrangeria",
+   "text": "El Reial decret 1155/2024 aprova un nou reglament de la llei d'estrangeria, que modifica, entre altres coses, les vies per obtenir la residència per arrelament. Entra en vigor el maig del 2025.",
+   "font": "BOE, Reial decret 1155/2024",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099"
+  },
+  {
+   "any": 2025,
+   "data": "1 de gener",
+   "categoria": "dades",
+   "titol": "Màxim històric",
+   "text": "A Catalunya hi viuen 1.522.819 persones de nacionalitat estrangera (18,7%) i 2.039.015 persones nascudes a l'estranger (25,1%), les xifres més altes de la sèrie.",
+   "font": "Idescat, a partir del Cens de població anual de l'INE",
+   "url": "https://www.idescat.cat/poblacioestrangera/?b=0"
+  },
+  {
+   "any": 2026,
+   "data": "",
+   "categoria": "llei",
+   "titol": "Regularització extraordinària",
+   "text": "Una regularització extraordinària permet a persones estrangeres sense papers obtenir l'autorització de residència i treball. Segons l'Ara, a l'agost havia afegit 46.839 afiliats a la Seguretat Social a Catalunya.",
+   "font": "BOE, Reial decret 316/2026; Ara (4 d'agost de 2026)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8284"
+  }
+ ]
+}

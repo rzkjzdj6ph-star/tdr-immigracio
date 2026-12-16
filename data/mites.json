@@ -1,0 +1,349 @@
+{
+ "_instruccions": [
+  "Cada element de 'mites' és una targeta de la pàgina Mites i dades.",
+  "'veredicte' ha de ser una de les claus de 'veredictes' (no-coincideix, parcial, context, no-comprovat).",
+  "Cada dada de 'dades' ha de tenir xifra, text, font i any. Si no tens l'enllaç, posa \"url\": \"PENDENT\".",
+  "'tipus' pot ser: oficial (organisme públic), estudi (universitat, centre de recerca), premsa (mitjà de comunicació) o filtrat (informe intern no publicat oficialment).",
+  "Si una dada no es pot confirmar amb una font fiable, posa \"xifra\": \"PENDENT\" i explica-ho al text.",
+  "'apartat_tdr' indica l'apartat del treball on s'analitza el tema."
+ ],
+ "veredictes": {
+  "no-coincideix": {
+   "etiqueta": "No coincideix amb les dades",
+   "descripcio": "Les dades oficials disponibles diuen una altra cosa."
+  },
+  "parcial": {
+   "etiqueta": "Parcialment cert",
+   "descripcio": "Hi ha una part que les dades confirmen i una part que no."
+  },
+  "context": {
+   "etiqueta": "Cert en part, però cal context",
+   "descripcio": "Hi ha una dada real, però sense context porta a conclusions equivocades."
+  },
+  "no-comprovat": {
+   "etiqueta": "No comprovat",
+   "descripcio": "No hi ha dades fiables per confirmar-ho ni per desmentir-ho."
+  }
+ },
+ "mites": [
+  {
+   "id": "treball",
+   "afirmacio": "«Els immigrants no treballen i viuen de subsidis.»",
+   "veredicte": "no-coincideix",
+   "resum": "La població estrangera és el 18% de les persones afiliades a la Seguretat Social, gairebé el mateix pes que té en la població (18,7%). Sí que té més atur que la població de nacionalitat espanyola.",
+   "dades": [
+    {
+     "xifra": "697.103",
+     "text": "afiliats estrangers a la Seguretat Social a Catalunya a finals del 2025, la xifra més alta registrada",
+     "font": "Ministeri d'Inclusió, Seguretat Social i Migracions",
+     "any": "desembre 2025",
+     "url": "https://inclusion.gob.es/ca/web/guest/w/la-seguridad-social-suma-mas-de-800.000-afiliados-extranjeros-desde-la-reforma-laboral-y-cierra-2025-en-maximos-historicos",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "18% / 18,7%",
+     "text": "pes dels estrangers entre els afiliats / pes dels estrangers en la població",
+     "font": "Ministeri d'Inclusió (afiliació) i Idescat, a partir del Cens de població anual de l'INE (població)",
+     "any": "2025",
+     "url": "https://www.idescat.cat/novetats/?id=5485",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "13,2% / 7,7%",
+     "text": "taxa d'atur de la població estrangera / de nacionalitat espanyola a Catalunya",
+     "font": "Observatori del Treball i Model Productiu, a partir de l'EPA (INE)",
+     "any": "3r trimestre 2024",
+     "url": "https://govern.cat/govern/docs/2024/10/25/14/36/dcbc23fa-1a0c-487c-8579-dc8ac928dd71.pdf",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "68,5% / 58,5%",
+     "text": "taxa d'activitat de la població estrangera / de la població general (dades de tot Espanya)",
+     "font": "SEPE, Informe del mercat de treball de les persones estrangeres",
+     "any": "2025",
+     "url": "https://sepe.es/dctm/informes:09019af4802632ec/RElTRVdFQg==/4481-2.pdf",
+     "tipus": "oficial"
+    }
+   ],
+   "context": [
+    "La taxa d'activitat dels estrangers és més alta que la mitjana perquè hi ha proporcionalment més persones en edat de treballar i menys jubilats.",
+    "Que tinguin més atur s'explica en part pels sectors on treballen (hostaleria, construcció, agricultura), que són els primers a perdre llocs de feina quan l'economia va malament."
+   ],
+   "limitacions": [
+    "L'afiliació no compta les persones que treballen sense contracte (economia submergida), ni estrangeres ni espanyoles.",
+    "Hi ha diferències importants entre nacionalitats: per exemple, en la població marroquina la taxa d'afiliació és més baixa (apartat 9.2 del treball).",
+    "Nombre de persones que cobren ajuts socials segons la nacionalitat: PENDENT. No he trobat una font oficial que ho publiqui per a Catalunya."
+   ],
+   "apartat_tdr": "6.1 i 6.4"
+  },
+  {
+   "id": "fills",
+   "afirmacio": "«Les famílies immigrants tenen quatre o cinc fills.»",
+   "veredicte": "no-coincideix",
+   "resum": "Les dones estrangeres tenen de mitjana 1,29 fills, una mica més que les espanyoles (1,04), però molt lluny de quatre o cinc. Un de cada tres nadons té mare estrangera sobretot perquè hi ha moltes dones estrangeres en edat de tenir fills.",
+   "dades": [
+    {
+     "xifra": "1,29 / 1,04",
+     "text": "fills per dona de les dones de nacionalitat estrangera / espanyola (indicador conjuntural de fecunditat)",
+     "font": "Idescat, Estadística de naixements 2024, dades provisionals (nota de premsa del 18 de juliol de 2025)",
+     "any": "2024",
+     "url": "https://govern.cat/govern/docs/2025/07/18/09/35/80eaac93-c37e-4104-80b4-821767dafd54.pdf",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "2,1",
+     "text": "fills per dona que caldrien perquè una població es mantingués sense immigració. Cap dels dos grups hi arriba",
+     "font": "Valor de referència demogràfic",
+     "any": "",
+     "url": "",
+     "tipus": "estudi"
+    },
+    {
+     "xifra": "34,7%",
+     "text": "dels nadons del 2025 tenen mare de nacionalitat estrangera (18.843 de 54.249)",
+     "font": "Idescat, Estadística de naixements (dades provisionals)",
+     "any": "2025",
+     "url": "https://idescat.cat/novetats/?id=5640",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "32%",
+     "text": "de les dones d'entre 25 i 40 anys que viuen a Catalunya no tenen la nacionalitat espanyola",
+     "font": "Idescat, recollit per Nació Digital",
+     "any": "2025",
+     "url": "https://naciodigital.cat/societat/catalunya-trenca-la-dinamica-negativa-de-la-natalitat-per-primer-cop-des-del-2008.html",
+     "tipus": "premsa"
+    }
+   ],
+   "context": [
+    "El pes dels nadons de mare estrangera (34,7%) és més alt que el pes de la població estrangera (18,7%) perquè la població estrangera és més jove: la diferència ve sobretot de l'edat, no del nombre de fills per dona.",
+    "Les mares estrangeres també són més joves: 30,8 anys de mitjana, davant de 33,2 les espanyoles (apartat 5.2 del treball)."
+   ],
+   "limitacions": [
+    "La mitjana amaga diferències entre nacionalitats i entre famílies concretes.",
+    "Es classifica per nacionalitat de la mare: una dona nascuda a l'estranger que ja té la nacionalitat espanyola compta com a espanyola."
+   ],
+   "apartat_tdr": "5.2"
+  },
+  {
+   "id": "sanitat",
+   "afirmacio": "«Els immigrants col·lapsen la sanitat.»",
+   "veredicte": "parcial",
+   "resum": "De mitjana, les persones immigrades van menys al metge i prenen menys medicaments que les nascudes a Espanya. Però la població ha crescut molt i això fa pujar la demanda total si no creixen els recursos.",
+   "dades": [
+    {
+     "xifra": "16 de 21",
+     "text": "de les malalties que generen més despesa són més freqüents en la població nascuda a Espanya",
+     "font": "Ministeri de Sanitat",
+     "any": "2026 (dades del 2024)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6924",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "+62%",
+     "text": "medicaments que consumeix la població nascuda a Espanya respecte de la nascuda a l'Àfrica (gairebé +50% respecte de la llatinoamericana)",
+     "font": "Ministeri de Sanitat",
+     "any": "2026 (dades del 2024)",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6924",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "6.261.999 → 8.124.126",
+     "text": "habitants de Catalunya el 2000 i el 2025: més persones a atendre, encara que cadascuna faci servir menys el sistema",
+     "font": "Idescat, a partir del Padró continu (2000) i del Cens de població anual (2025) de l'INE",
+     "any": "2000 i 2025",
+     "url": "https://www.idescat.cat/dades/taules/",
+     "tipus": "oficial"
+    }
+   ],
+   "context": [
+    "Una part de la diferència s'explica per l'edat: la població immigrada és més jove i la gent jove es posa menys malalta.",
+    "Segons el mateix informe, les persones immigrades fan servir més les urgències i tenen més hospitalitzacions, perquè sovint no tenen accés aviat a l'atenció primària.",
+    "L'envelliment de la població autòctona també fa pujar la demanda, perquè les persones grans són les que més fan servir la sanitat."
+   ],
+   "limitacions": [
+    "L'informe del Ministeri és de tot Espanya, no només de Catalunya.",
+    "Dades de llistes d'espera segons la nacionalitat dels pacients: PENDENT. No he trobat cap font oficial que les publiqui."
+   ],
+   "apartat_tdr": "7.2"
+  },
+  {
+   "id": "economia",
+   "afirmacio": "«La immigració no aporta res a l'economia.»",
+   "veredicte": "no-coincideix",
+   "resum": "Els treballadors estrangers expliquen una part important del creixement econòmic recent. El balanç fiscal (el que paguen menys el que reben) és discutit, però la majoria d'estudis el situen a prop de zero.",
+   "dades": [
+    {
+     "xifra": "≈ 47%",
+     "text": "del creixement econòmic d'Espanya entre el 2022 i el 2025 s'atribueix a la incorporació de treballadors estrangers",
+     "font": "Instituto Santalucía",
+     "any": "2026",
+     "url": "https://institutosantalucia.es/wp-content/uploads/2026/03/informe-efectos-economicos-inmigracion-espana.pdf",
+     "tipus": "estudi"
+    },
+    {
+     "xifra": "42,9%",
+     "text": "de l'ocupació creada a Espanya des de la reforma laboral correspon a treballadors estrangers",
+     "font": "Ministeri d'Inclusió, Seguretat Social i Migracions",
+     "any": "2025",
+     "url": "https://inclusion.gob.es/ca/web/guest/w/la-seguridad-social-suma-mas-de-800.000-afiliados-extranjeros-desde-la-reforma-laboral-y-cierra-2025-en-maximos-historicos",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "−0,15% del PIB",
+     "text": "saldo fiscal mitjà de la població immigrada a Espanya entre el 2006 i el 2018 (positiu en anys de creixement, negatiu durant la crisi)",
+     "font": "OCDE, International Migration Outlook 2021, recollit per l'economista Javier Vázquez-Grenno (Ara, 12 de desembre de 2025)",
+     "any": "2006–2018",
+     "url": "https://es.ara.cat/opinion/inmigracion-bienestar-impacto-minimo_129_5590595.html",
+     "tipus": "estudi"
+    }
+   ],
+   "context": [
+    "Que el PIB total creixi no vol dir que creixi el PIB per habitant: si hi ha més gent treballant, l'economia es fa més gran, però la riquesa per persona depèn de la productivitat. És un debat obert.",
+    "Alguns informes, com el de la Fundación Disenso (2025), conclouen que la immigració costa més del que aporta. Diversos experts n'han criticat els supòsits (apartat 6.7 del treball).",
+    "Una persona aporta més a l'Estat quan treballa i en rep més quan es jubila. Com que molts immigrants arriben en edat de treballar, durant uns anys aporten més del que reben (EsadeEcPol)."
+   ],
+   "limitacions": [
+    "Les dades són de tot Espanya; no he trobat un càlcul equivalent només per a Catalunya.",
+    "Són estimacions fetes amb models, i el resultat canvia segons els supòsits de cada estudi."
+   ],
+   "apartat_tdr": "6.5 i 6.7"
+  },
+  {
+   "id": "salaris",
+   "afirmacio": "«Els immigrants fan baixar els salaris.»",
+   "veredicte": "parcial",
+   "resum": "De mitjana, els estudis no troben que la immigració faci baixar els salaris dels treballadors nadius. Sí que pot afectar una mica els grups que competeixen directament per les mateixes feines, sobretot les menys qualificades.",
+   "dades": [
+    {
+     "xifra": "Efecte petit",
+     "text": "o insignificant sobre l'ocupació i els salaris dels treballadors nadius, segons una revisió de la recerca",
+     "font": "I. Gálvez-Iniesta (Universitat de les Illes Balears), «Inmigración y mercado de trabajo: revisión y evidencia para España», Fedea",
+     "any": "2025",
+     "url": "https://documentos.fedea.net/pubs/eee/2025/eee2025-15.pdf",
+     "tipus": "estudi"
+    },
+    {
+     "xifra": "Sense efectes negatius importants",
+     "text": "de mitjana sobre l'ocupació i els salaris dels nadius, tot i que l'efecte no és igual per a tothom",
+     "font": "Instituto Santalucía",
+     "any": "2026",
+     "url": "https://institutosantalucia.es/wp-content/uploads/2026/03/informe-efectos-economicos-inmigracion-espana.pdf",
+     "tipus": "estudi"
+    }
+   ],
+   "context": [
+    "L'efecte pot ser fins i tot positiu quan immigrants i nadius fan feines diferents que es complementen.",
+    "Els treballadors poc qualificats amb un perfil semblant al de part de la població immigrada són els que poden notar més competència."
+   ],
+   "limitacions": [
+    "No hi ha estudis específics per a Catalunya.",
+    "La feina sense contracte no surt a les estadístiques, i per això no es pot mesurar el seu efecte sobre els salaris."
+   ],
+   "apartat_tdr": "6.6"
+  },
+  {
+   "id": "delinquencia",
+   "afirmacio": "«La immigració fa augmentar la delinqüència.»",
+   "veredicte": "context",
+   "resum": "Les persones de nacionalitat estrangera estan sobrerepresentades en les detencions, les condemnes i les presons. Això és real. Però no vol dir que la majoria d'estrangers delinqueixin, ni que l'origen sigui la causa: l'edat, el sexe, la pobresa i el funcionament del sistema penal hi pesen molt. A més, mentre la població estrangera creixia, el total de delictes no ha seguit la mateixa tendència.",
+   "dades": [
+    {
+     "xifra": "65,5%",
+     "text": "de les 46.996 detencions dels Mossos d'Esquadra el 2024 van ser de persones de nacionalitat estrangera (65,8% de 51.063 el 2025)",
+     "font": "Informes interns dels Mossos d'Esquadra publicats per la premsa (ElCaso / El Nacional)",
+     "any": "2024 i 2025",
+     "url": "https://elcaso.elnacional.cat/es/noticias/datos-secretos-mossos-descubierto-46996-detenciones-en-2024-65-extranjeros_1515532102.html",
+     "tipus": "filtrat"
+    },
+    {
+     "xifra": "4 / 14",
+     "text": "persones condemnades per cada 1.000 habitants: de nacionalitat espanyola / estrangera (unes 29.000 i 21.000 persones)",
+     "font": "INE, Estadística de la població condemnada adulta (Catalunya: 28.767 persones de nacionalitat espanyola i 20.659 d'estrangera). Taxes calculades sobre la població total del cens (Idescat); l'INE les calcula sobre els majors de 18 anys",
+     "any": "2024",
+     "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=25704",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "53%",
+     "text": "de la població a les presons catalanes és de nacionalitat estrangera (4.554 de 8.594 persones)",
+     "font": "Departament de Justícia i Idescat, Estadística de serveis penitenciaris",
+     "any": "31/12/2024",
+     "url": "https://idescat.cat/pub/?id=prec",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "−7,4%",
+     "text": "infraccions penals registrades a Catalunya el primer semestre del 2026 respecte del mateix període del 2025",
+     "font": "Balanç de criminalitat del Ministeri de l'Interior, recollit per Nació Digital",
+     "any": "1r semestre 2026",
+     "url": "https://naciodigital.cat/societat/la-criminalitat-cau-un-74-a-catalunya-pero-puja-la-ciberdelinqencia.html",
+     "tipus": "premsa"
+    },
+    {
+     "xifra": "La meitat",
+     "text": "es redueix la diferència entre nacionalitats quan es comparen persones de la mateixa edat i el mateix sexe",
+     "font": "Universidad Carlos III de Madrid",
+     "any": "2026",
+     "url": "https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/doc_estudio-inmigracion-uc3m_fr/inmigration_uc3m_fr.pdf",
+     "tipus": "estudi"
+    }
+   ],
+   "context": [
+    "Detenció no vol dir condemna. Una detenció vol dir que la policia ha arrestat algú, no que sigui culpable. A més, una mateixa persona pot ser detinguda moltes vegades en un any: el 2024, 637 persones van ser detingudes set vegades o més (dada periodística de l'Ara).",
+    "«Estranger» no vol dir «immigrant que viu aquí». Les estadístiques policials compten com a estrangera qualsevol persona sense nacionalitat espanyola, també turistes o persones de pas.",
+    "Edat i sexe. La població estrangera és més jove i té més homes. Els homes joves són el grup que comet més delictes en qualsevol població, sigui quin sigui el seu origen.",
+    "Situació socioeconòmica. La pobresa, l'exclusió i no tenir xarxa familiar són factors de risc, i afecten més alguns col·lectius de població estrangera (CIDOB; Ara).",
+    "Sistema penal. Una persona estrangera sense arrelament té més probabilitats d'anar a presó preventiva o de no rebre permisos (García España, 2024).",
+    "La sobrerepresentació depèn molt del tipus de delicte: és especialment alta en furts i robatoris, segons els mateixos informes interns."
+   ],
+   "limitacions": [
+    "Fins al 2026, els Mossos no publicaven la nacionalitat de les persones detingudes. Les xifres de detencions provenen d'informes interns que no s'havien publicat oficialment i que es van conèixer a través de la premsa. Per això s'han de llegir amb prudència.",
+    "Aquestes dades no permeten saber quina part de la sobrerepresentació s'explica per l'edat, el sexe o la situació econòmica de cada persona.",
+    "Taxa de delinqüència per nacionalitat ajustada per edat i sexe a Catalunya: PENDENT. No he trobat una font oficial que la publiqui."
+   ],
+   "apartat_tdr": "8.1 a 8.5"
+  },
+  {
+   "id": "percepcio",
+   "afirmacio": "«Ja hi ha més immigrants que catalans.»",
+   "veredicte": "no-coincideix",
+   "resum": "De mitjana, els catalans creuen que el 36% de la població ha nascut a l'estranger. La dada real és el 25,1%. Les persones amb nacionalitat estrangera són el 18,7%.",
+   "dades": [
+    {
+     "xifra": "36%",
+     "text": "és el percentatge de població nascuda a l'estranger que creuen de mitjana els catalans; el 40% creu que és la meitat o més",
+     "font": "Centre d'Estudis d'Opinió (CEO), enquesta de 6.706 persones, recollida per l'Ara",
+     "any": "finals del 2025",
+     "url": "https://en.ara.cat/society/half-of-catalans-believe-there-is-more-immigration-than-there-actually-is_1_5669679.html",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "25,1%",
+     "text": "de la població de Catalunya ha nascut a l'estranger (2.039.015 persones)",
+     "font": "Idescat, a partir del Cens de població anual de l'INE",
+     "any": "1 de gener de 2025",
+     "url": "https://www.idescat.cat/novetats/?id=5485",
+     "tipus": "oficial"
+    },
+    {
+     "xifra": "18,7%",
+     "text": "de la població té nacionalitat estrangera (1.522.819 persones)",
+     "font": "Idescat, a partir del Cens de població anual de l'INE",
+     "any": "1 de gener de 2025",
+     "url": "https://www.idescat.cat/novetats/?id=5485",
+     "tipus": "oficial"
+    }
+   ],
+   "context": [
+    "Nascut a l'estranger i nacionalitat estrangera no són el mateix: moltes persones nascudes fora ja tenen la nacionalitat espanyola, i alguns infants nascuts aquí tenen nacionalitat estrangera.",
+    "En alguns municipis el percentatge és molt més alt que la mitjana (per exemple, Guissona supera el 50% de població estrangera), i això pot influir en la percepció de qui hi viu o en sent parlar."
+   ],
+   "limitacions": [
+    "L'enquesta mesura una opinió sobre el total de Catalunya; cada persona pot pensar en el seu entorn més proper.",
+    "La dada real es refereix a l'1 de gener de 2025; l'enquesta es va fer a finals del 2025."
+   ],
+   "apartat_tdr": "7.6"
+  }
+ ]
+}

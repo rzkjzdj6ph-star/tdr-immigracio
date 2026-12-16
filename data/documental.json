@@ -1,0 +1,106 @@
+{
+ "_instruccions": [
+  "El vídeo només es mostra si 'publicar' és true i 'persones_que_hi_surten.permis_de_totes' també és true. Si no, la web mostra «Pròximament» amb el títol i la descripció.",
+  "video: enllaç de YouTube (https://www.youtube.com/watch?v=...) o ruta a un MP4. Només si l'MP4 fa menys de 50 MB, posa'l a la carpeta video/ i escriu 'video/documental.mp4'.",
+  "portada: imatge que surt abans de reproduir un MP4 (img/documental-portada.jpg), o buit.",
+  "subtitols: fitxer .vtt amb els subtítols en català (només per a MP4; a YouTube s'afegeixen des de YouTube Studio), o buit.",
+  "durada: per exemple '12 min'. any: any de realització.",
+  "descripcio: 2-4 frases sobre què explica el documental. Cada element de la llista és un paràgraf.",
+  "capitols: moments del vídeo. 'inici' en format mm:ss o hh:mm:ss. En clicar-los, el vídeo salta a aquell moment.",
+  "credits: qui ha fet què. 'noms' és una llista. Inclou la música i les imatges d'altres autors amb la seva llicència.",
+  "persones_que_hi_surten: recorda tenir el permís de totes les persones que es reconeixen al vídeo."
+ ],
+ "publicar": true,
+ "titol": "L'impacte de la immigració a Catalunya",
+ "durada": "2 min 49 s",
+ "any": "2026",
+ "video": "video/documental.mp4",
+ "portada": "img/documental-portada.jpg",
+ "subtitols": "",
+ "descripcio": [
+  "El treball de recerca resumit en menys de tres minuts. Parteix d'una pregunta, quin impacte té la immigració a Catalunya, i la hipòtesi que l'augment de la immigració ha tingut un impacte significatiu, visible i mesurable.",
+  "El documental combina les tres fonts del treball: les dades oficials (Idescat, INE, Seguretat Social, Justícia i Mossos d'Esquadra), les entrevistes a Sílvia Orriols a Ripoll i a Mònica Palmieri per telèfon, i una enquesta pròpia de 86 respostes. Al final compara on coincideixen les dades, la percepció i el discurs polític, i dona la valoració de l'autor.",
+  "Les xifres i les conclusions es poden comprovar a la resta de seccions d'aquesta web, amb la font i l'any de cada dada."
+ ],
+ "capitols": [
+  {
+   "inici": "00:00",
+   "titol": "Una pregunta"
+  },
+  {
+   "inici": "00:21",
+   "titol": "Per què aquest tema i la hipòtesi"
+  },
+  {
+   "inici": "00:31",
+   "titol": "Tres fonts"
+  },
+  {
+   "inici": "00:41",
+   "titol": "La població estrangera, del 2000 al 2025"
+  },
+  {
+   "inici": "00:54",
+   "titol": "Moren més persones de les que neixen"
+  },
+  {
+   "inici": "01:03",
+   "titol": "Ripoll: entrevista a Sílvia Orriols"
+  },
+  {
+   "inici": "01:45",
+   "titol": "Mònica Palmieri, integradora social"
+  },
+  {
+   "inici": "02:10",
+   "titol": "L'enquesta: 86 respostes"
+  },
+  {
+   "inici": "02:18",
+   "titol": "Dades, percepció i discurs"
+  },
+  {
+   "inici": "02:25",
+   "titol": "La hipòtesi es compleix"
+  },
+  {
+   "inici": "02:34",
+   "titol": "Valoració i què he après"
+  },
+  {
+   "inici": "02:41",
+   "titol": "Crèdits"
+  }
+ ],
+ "credits": [
+  {
+   "rol": "Direcció, guió i muntatge",
+   "noms": [
+    "Biel Cañas Vila"
+   ]
+  },
+  {
+   "rol": "Entrevistes",
+   "noms": [
+    "Sílvia Orriols, presidenta d'Aliança Catalana i alcaldessa de Ripoll",
+    "Mònica Palmieri, integradora social al Maresme"
+   ]
+  },
+  {
+   "rol": "Dades",
+   "noms": [
+    "Idescat, INE, Seguretat Social, Departament de Justícia i Mossos d'Esquadra"
+   ]
+  },
+  {
+   "rol": "Tutor del treball",
+   "noms": [
+    "Enric Lorente"
+   ]
+  }
+ ],
+ "persones_que_hi_surten": {
+  "permis_de_totes": true,
+  "nota": "Hi surten Sílvia Orriols (vídeo de l'entrevista i foto), la veu de Mònica Palmieri i l'autor. Totes dues entrevistades han donat permís per publicar l'entrevista."
+ }
+}
